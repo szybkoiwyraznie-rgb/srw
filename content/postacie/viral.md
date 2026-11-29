@@ -15,8 +15,6 @@ utworzono: 2026-11-27
 ---
 {{skrypt gra=srw-oe
 
-## Opis
-
 Zwierzoczłowiek i przeciwnik [[kamina|Kaminy]], [[simon|Simona]] oraz [[yoko|Yoko]]. W [[srw-oe-ep5-brama-warp|bitwie o Stację Connect]] pojawia się w [[enkidu|Enkidu]] z podporządkowanym rojem [[mucus|Mucus]]. Twierdzi, że walka z dawnymi przeciwnikami wyrzuciła go do tego świata. Widok ludzi panoszących się w kosmosie i prowadzących wojny budzi jego wrogość: chce usunąć ich z powierzchni i ponownie zagnać pod ziemię.
 
 Posłuszeństwo Mucus tłumaczy prawem silniejszego. Według niego chcą się rozmnażać i żywią urazę do ludzi; nie ustępuje prośbom [[himari-yaegaki|Himari]] o oszczędzenie bramy. [[seishiro|Seishirowi]] obiecuje przynajmniej wysłuchanie go, jeżeli ten dowiedzie swojej siły w walce. Gdy rój rusza na [[ark-ship|Ark Ship]], Viral nazywa [[vasage|Vasage]] słabym punktem Connect i przelatuje w stronę statku. Exart i Gurren Lagann podejmują pościg.

@@ -1,5 +1,10 @@
 # Co nowego
 
+## 2026-11-27 21:45
+
+- W [[srw-oe-ep5-brama-warp|bitwie o bramę warp]] przygotowania [[connect-force|Connect Force]] do podróży do układu Frontier przerywa rój [[mucus|Mucus]] pod wodzą [[viral|Virala]] w [[enkidu|Enkidu]]. Zwierzoczłowiek ponownie mierzy się z drużyną Kaminy i tłumaczy posłuszeństwo roju prawem silniejszego.
+- [[vasage|Vasage]], największa tajemnica Connect, okazuje się żywą istotą, której pomoc skraca przygotowania skoku i zmniejsza zużycie energii. [[himari-yaegaki|Himari]] słyszy jego głos, a później wyczuwa nadciągających Mucus szybciej niż czujniki. Gdy główne siły roju ruszają na [[ark-ship|Ark Ship]], [[exart|Exart]] i [[gurren-lagann|Gurren Lagann]] ścigają Virala, pozostawiając obronę stacji oddziałowi [[white-base|White Base]].
+
 ## 2026-11-27 18:22
 
 - Na planecie [[mizun|Mizun]] w układzie [[pentagona|Pentagona]], dawnej siedzibie dynastii Yaman, regularna armia [[oldna-posaydal|Oldny Posaydala]] otacza bazę rebeliantów Little Sei. W [[srw-oe-ep4-lelouch-buntownik|misji 4-4]] [[daba-myroad|Daba Myroad]] z [[lilis-faw|Lilis Faw]] w [[l-gaim|L-Gaimie]] oraz [[gaw-ha-leccee|Gaw Ha Leccee]], dawniej z [[trzynastka-posaydala|Trzynastki Posaydala]], w [[novel-d-sserd|Novel D-Sserdzie]] ściągają na siebie [[bat-shu|Bat-Shu]] [[zolnierz-posaydala|żołnierzy Posaydala]]. W tym czasie [[mirawoo-kyao|Mirawoo Kyao]] i [[fannaria-amm|Fannaria Amm]] ładują rebeliantów na [[turner|Turnera]].

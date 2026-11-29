@@ -16,8 +16,6 @@ utworzono: 2026-11-27
 ---
 {{skrypt gra=srw-oe
 
-## Opis
-
 Maszyna [[viral|Virala]] w [[srw-oe-ep5-brama-warp|bitwie o Stację Connect]]. Zwierzoczłowiek przybywa z rojem [[mucus|Mucus]] i rozpoznaje wśród obrońców dawnych przeciwników: [[kamina|Kaminę]], [[simon|Simona]] i [[yoko|Yoko]]. W starciu z Kaminą żąda zwrotu swojego hełmu.
 
 Gdy Mucus ruszają na [[ark-ship|Ark Ship]], Viral także przelatuje w stronę statku. [[exart|Exart]] i [[gurren-lagann|Gurren Lagann]] ruszają za nim za zgodą [[bright-noa|Brighta]].
