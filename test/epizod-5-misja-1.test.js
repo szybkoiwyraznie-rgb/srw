@@ -94,3 +94,29 @@ test('nowe jednostki 5-1 mają dokładny arsenał z dostawy bez diagnostycznych 
     assert.doesNotMatch(profile.dane, /Brak niezerowego|skryptów/);
   }
 });
+
+test('ilustracje OE 5-1: dwa ujęcia Enkidu i Vasage oraz portret Virala przed parametrami', () => {
+  const manifest = JSON.parse(fs.readFileSync('media/ilustracje.json', 'utf8'));
+  assert.ok(manifest.dostarczono >= '2026-11-27');
+  assert.equal(manifest.weryfikacjaZdalna, false, 'lista kluczy nie potwierdza obejrzenia obrazów');
+  assert.match(manifest.podstawa, /SRW OE 5-1/);
+  assert.match(manifest.uwaga, /46308642824/);
+  const oczekiwane = {
+    enkidu: ['Enkidu.png', 'Enkidu 2.png'],
+    vasage: ['Vasage.png', 'Vasage 2.png'],
+    viral: ['characters/Viral.png'],
+  };
+  for (const [slug, files] of Object.entries(oczekiwane)) {
+    assert.deepEqual(manifest.encje[slug], files);
+    const body = bySlug.get(slug).body;
+    assert.match(body, /\{\{menu gra=srw-oe\n\n## Ilustracje/);
+    assert.ok(body.indexOf('## Ilustracje') < body.indexOf('## Parametry'));
+    const gallery = body.slice(body.indexOf('## Ilustracje')).split('\n}}')[0];
+    assert.equal([...gallery.matchAll(/!\[/g)].length, files.length);
+    for (const [i, file] of files.entries()) {
+      const key = file.split('/').map(encodeURIComponent).join('/');
+      assert.ok(gallery.includes(`${manifest.baseUrl}/${key}`));
+      assert.ok(gallery.includes(`ilustracja ${i + 1} z ${files.length}`));
+    }
+  }
+});

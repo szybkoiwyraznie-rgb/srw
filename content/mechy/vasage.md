@@ -27,6 +27,19 @@ Vasage leci do [[ark-ship|Ark Ship]]. Suol przypuszcza, że chce przyspieszyć s
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+### Ilustracja 1
+
+![Vasage — ilustracja 1 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Vasage.png)
+
+### Ilustracja 2
+
+![Vasage — ilustracja 2 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Vasage%202.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 **Seria:** [[super-robot-wars-original|Super Robot Wars Original]]
