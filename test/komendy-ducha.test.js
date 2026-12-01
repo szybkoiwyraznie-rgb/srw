@@ -29,6 +29,13 @@ const ostatnieUmiejetnosci = ostatnieBlokiUmiejetnosci();
 const ostatnieSP = ostatniePuleSP();
 
 /**
+ * Rekord pilota może opisywać samą jednostkę (np. Vasage w dostawie 5_1).
+ * Zgodnie z PRZEPLYW_EPIZODU §3 nie tworzymy wówczas osobnej postaci:
+ * parametry i komendy sprawdzamy na stronie mecha, bez wyłączania go z kontroli.
+ */
+const stronyPilotow = strony.filter((s) => s.typ === 'postac' || s.typ === 'mech');
+
+/**
  * Blok z dostaw SRW OE dla strony: po tytule albo po pseudonimie, pod którym postać
  * figuruje w tej grze — profil „Zero” z dostawy 4-4 to strona Leloucha (decyzja
  * właściciela o Zero, 2026-11-27).
@@ -45,7 +52,7 @@ const blokParametrowOE = (body) =>
 
 test('tabela Komend Ducha na stronie równa się ostatniemu blokowi z dostaw', () => {
   let porownane = 0;
-  for (const strona of strony.filter((s) => s.typ === 'postac')) {
+  for (const strona of stronyPilotow) {
     const dostawa = dlaStrony(ostatnie, strona);
     if (!dostawa) continue; // postacie bez bloku w dostawach (inne gry, opisy własne)
     const sekcja = sekcjaDuchow(strona.body);
@@ -54,7 +61,8 @@ test('tabela Komend Ducha na stronie równa się ostatniemu blokowi z dostaw', (
     assert.deepEqual(wierszeTabeli(sekcja).map(kluczKomendy), dostawa.wiersze.map(kluczKomendy),
       `${strona.tytul}: tabela musi odpowiadać blokowi z ${dostawa.plik}`);
   }
-  // Strażnik kompletności: każda postać z ostatniego bloku w dostawach musi być sprawdzona.
+  // Strażnik kompletności: każda postać z ostatniego bloku w dostawach musi być
+  // sprawdzona, również gdy jej rekord należy do strony mecha.
   assert.equal(porownane, ostatnie.size,
     `porównano ${porownane} z ${ostatnie.size} postaci z dostaw`);
 });
@@ -62,7 +70,7 @@ test('tabela Komend Ducha na stronie równa się ostatniemu blokowi z dostaw', (
 test('żadna komenda na stronie nie pochodzi ze starszego bloku niż ostatni', () => {
   // Komenda spoza ostatniego bloku to ślad po starym stanie — do usunięcia
   // do następnej dostawy (ADR 0044). Gdy dostawa ją powtórzy, wraca legalnie.
-  for (const strona of strony.filter((s) => s.typ === 'postac')) {
+  for (const strona of stronyPilotow) {
     const sekcja = sekcjaDuchow(strona.body);
     if (!sekcja) continue;
     const dostawa = dlaStrony(ostatnie, strona);
@@ -81,7 +89,7 @@ test('tabela umiejętności pilota na stronie równa się ostatniemu blokowi z d
     return `${slot}|${nazwa.replace(/\*\*/g, '').trim()}|${poz}`;
   };
   let porownane = 0;
-  for (const strona of strony.filter((s) => s.typ === 'postac')) {
+  for (const strona of stronyPilotow) {
     const dostawa = dlaStrony(ostatnieUmiejetnosci, strona);
     if (!dostawa) continue;
     const wiersze = blokUmiejetnosci(blokParametrowOE(strona.body));
@@ -95,7 +103,7 @@ test('tabela umiejętności pilota na stronie równa się ostatniemu blokowi z d
 
 test('pula SP podpilota na stronie równa się ostatniemu blokowi z dostaw', () => {
   let porownane = 0;
-  for (const strona of strony.filter((s) => s.typ === 'postac')) {
+  for (const strona of stronyPilotow) {
     const dostawa = dlaStrony(ostatnieSP, strona);
     if (!dostawa) continue;
     const m = /Pula SP:\*?\*?\s*\*?\*?(\d+)/.exec(blokParametrowOE(strona.body));

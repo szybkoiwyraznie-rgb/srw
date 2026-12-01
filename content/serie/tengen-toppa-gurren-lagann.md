@@ -17,7 +17,7 @@ utworzono: 2026-10-27
 ---
 {{skrypt gra=srw-oe
 
-W [[srw-oe|Super Robot Wars OE]] serię reprezentuje [[gurren-team|drużyna Gurren]] — [[simon|Simon]], [[kamina|Kamina]], [[yoko|Yoko]] oraz [[boota|Boota]] — za sterami [[gunmen|Gunmena]] [[gurren-lagann|Gurren Lagann]]. Po przebiciu skalnej ściany z innego świata w [[srw-oe-ep2-grozba-pod-ziemia|scenie „Groźba pod ziemią”]] załoga poznaje [[connect-force|Connect]] i drużyny [[eldran|Eldrana]], pozostając początkowo na Ziemi, a po wspólnej bitwie w lesie Aokigahara w [[srw-oe-ep2-klasa-obrony-leci-w-kosmos|scenie „Klasa Obrony leci w kosmos”]] odlatuje z [[klasa-obrony-ziemi|Klasą Obrony Ziemi]] na [[stacja-connect|Stację Connect]] przed dalszym pościgiem w kosmosie.
+W [[srw-oe|Super Robot Wars OE]] serię reprezentuje [[gurren-team|drużyna Gurren]] — [[simon|Simon]], [[kamina|Kamina]], [[yoko|Yoko]] oraz [[boota|Boota]] — za sterami [[gunmen|Gunmena]] [[gurren-lagann|Gurren Lagann]]. W [[srw-oe-ep5-brama-warp|scenie „Brama warp”]] reprezentację uzupełniają [[viral|Viral]] i jego [[enkidu|Enkidu]], przybywający na Stację Connect z podporządkowanym rojem [[mucus|Mucus]]. Po przebiciu skalnej ściany z innego świata w [[srw-oe-ep2-grozba-pod-ziemia|scenie „Groźba pod ziemią”]] załoga poznaje [[connect-force|Connect]] i drużyny [[eldran|Eldrana]], pozostając początkowo na Ziemi, a po wspólnej bitwie w lesie Aokigahara w [[srw-oe-ep2-klasa-obrony-leci-w-kosmos|scenie „Klasa Obrony leci w kosmos”]] odlatuje z [[klasa-obrony-ziemi|Klasą Obrony Ziemi]] na [[stacja-connect|Stację Connect]] przed dalszym pościgiem w kosmosie.
 }}
 
 {{zrodlo gra=wspolne

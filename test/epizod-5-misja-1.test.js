@@ -1,0 +1,122 @@
+/** Dostawa 5-1: obrona bramy warp, Viral z Mucus i ujawnienie Vasage. */
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import { createHash } from 'node:crypto';
+import { wczytajStrony } from '../tools/content-loader.mjs';
+import { sprawdzWiernoscSceny, normalizujTekst } from '../src/srw/registry.js';
+
+const pages = wczytajStrony();
+const bySlug = new Map(pages.map((p) => [p.slug, p]));
+const bytes = fs.readFileSync('dostawy/srw-oe/dostawa_5_1.txt');
+const raw = bytes.toString('utf8').replace(/\r\n/g, '\n');
+const delivered = raw.split('---\nSKRYPT\n---\n')[1].split('\n---\nUCZESTNICY\n---')[0]
+  .replace(/^#### Dialogi warunkowe[^\n]*\n\n?/gm, '').trim();
+const archive = fs.readFileSync('episodes/srw-oe/ep005.md', 'utf8');
+const episode = bySlug.get('srw-oe-ep5');
+const scene = bySlug.get('srw-oe-ep5-brama-warp');
+const ETAPY = [
+  'Stacja Connect / Salon', 'White Base / Mostek', 'Zbliżający się głos',
+  'Stacja Connect / Sterownia', 'Obrona Bramy Nadprzestrzennej',
+  'Viral i Mucus', 'Atak na Ark Ship',
+];
+
+test('dostawa 5-1 pozostaje bajt w bajt, a pełny skrypt otwiera epizod 5', () => {
+  assert.equal(bytes.length, 38434);
+  assert.equal(createHash('sha256').update(bytes).digest('hex'),
+    '459308ca1b6f89f71b5faeea238bf32b8180b273e2a78636052247e5d80de69b');
+  assert.equal(fs.existsSync('google_drive'), false, 'katalog roboczy z Drive usunięty');
+  assert.match(raw, /^### Odcinek 5 — Brama warp \(`DL105_11`\)$/m);
+  assert.equal(archive, `# Super Robot Wars OE — Epizod 5\n\n---\n\n${delivered}\n\n---\n`);
+  assert.doesNotMatch(archive, /UCZESTNICY|Entry ID|DL105|Dialogi warunkowe/);
+  assert.equal(episode.numer, 5);
+  assert.equal(episode.skrypt, 'episodes/srw-oe/ep005.md');
+});
+
+test('scena 5-1 cytuje całą dostawę i mapuje siedem etapów analizy', () => {
+  assert.equal(scene.numer_sceny, '5-1');
+  assert.equal(scene.epizod, episode.slug);
+  assert.deepEqual(sprawdzWiernoscSceny(scene, archive), []);
+  const bloki = [...scene.body.matchAll(/:::skrypt\n([\s\S]*?)\n:::/g)].map((m) => m[1]);
+  assert.equal(bloki.length, 8, 'wprowadzenie i siedem etapów');
+  assert.equal(normalizujTekst(bloki.join('\n\n')), normalizujTekst(delivered));
+  assert.deepEqual(scene.sekcje_analizy, ETAPY.map((e) => `${e} → ${e}`));
+  const analiza = scene.body.split('## Analiza')[1].split('\n}}')[0];
+  assert.deepEqual([...analiza.matchAll(/^### (.+)$/gm)].map((m) => m[1]), ETAPY);
+  assert.match(analiza, /Pierwszy głos tej sceny towarzyszy więc pojawieniu się sojusznika/);
+  assert.match(analiza, /ani wynik bitwy, ani uruchomienie bramy nie są jeszcze rozstrzygnięte/);
+});
+
+test('obsada 5-1 obejmuje mówców i pełne załogi, ale Vasage nie jest osobną postacią', () => {
+  const zalogi = {
+    exart: ['seishiro', 'himari-yaegaki'],
+    'gurren-lagann': ['simon', 'kamina', 'yoko', 'boota'],
+    'white-base': ['bright-noa', 'mirai-yashima'],
+    enkidu: ['viral'],
+    'nekton-assault': ['mucus'],
+    'nekton-creek': ['mucus'],
+    vasage: [],
+  };
+  for (const [mech, pilots] of Object.entries(zalogi)) {
+    assert.ok(scene.mechy.includes(mech), `mech sceny: ${mech}`);
+    assert.ok(episode.mechy.includes(mech), `mech epizodu: ${mech}`);
+    assert.deepEqual(bySlug.get(mech).piloci, pilots, `${mech}: załoga z dostawy`);
+    for (const pilot of pilots) {
+      assert.ok(bySlug.get(pilot).mechy.includes(mech), `${pilot}: odwrotna relacja mechy`);
+      assert.ok(scene.postacie.includes(pilot), `postać sceny: ${pilot}`);
+      assert.ok(episode.postacie.includes(pilot), `postać epizodu: ${pilot}`);
+    }
+  }
+  for (const slug of ['alan-igor', 'bobby-margot', 'catherine-glass', 'fraw-bow', 'jeffrey-wilder',
+    'kei', 'kiichi-goto', 'koji-kabuto', 'maria-shiratori', 'mina-roshan', 'monica-lang',
+    'noa-izumi', 'oscar-dublin', 'suol', 'hiroshi-takamori', 'ram-hoa']) {
+    assert.ok(scene.postacie.includes(slug), `mówca w scenie: ${slug}`);
+    assert.ok(episode.postacie.includes(slug), `mówca w epizodzie: ${slug}`);
+  }
+  assert.equal(bySlug.get('vasage').typ, 'mech');
+  assert.ok(!scene.postacie.includes('vasage'));
+  assert.equal(bySlug.get('viral').seria, 'tengen-toppa-gurren-lagann');
+  assert.equal(bySlug.get('enkidu').seria, 'tengen-toppa-gurren-lagann');
+  assert.equal(bySlug.get('vasage').seria, 'super-robot-wars-original');
+});
+
+test('nowe jednostki 5-1 mają dokładny arsenał z dostawy bez diagnostycznych wstawek', () => {
+  for (const [slug, name, next] of [['enkidu', 'Enkidu', 'Exart'], ['vasage', 'Vasage', 'White Base']]) {
+    const page = bySlug.get(slug);
+    const profile = JSON.parse(page.w_gre['srw-oe']);
+    assert.equal(profile.dostawa, 'dostawy/srw-oe/dostawa_5_1.txt');
+    assert.equal(profile.profil, name);
+    const section = raw.split(`\n## ${name}\n`)[1].split(`\n## ${next}\n`)[0];
+    const table = section.slice(section.indexOf('| Miejsce')).replace(/\n+---\s*$/, '').trim();
+    const publicTable = page.body.slice(page.body.indexOf('| Miejsce')).split('\n\n')[0].split('\n}}')[0].trim();
+    assert.equal(publicTable, table, `${name}: wszystkie komórki arsenału zgodne z dostawą`);
+    assert.ok(profile.dane.includes(table), `${name}: tabela również w profilu w_gre`);
+    assert.doesNotMatch(profile.dane, /Brak niezerowego|skryptów/);
+  }
+});
+
+test('ilustracje OE 5-1: dwa ujęcia Enkidu i Vasage oraz portret Virala przed parametrami', () => {
+  const manifest = JSON.parse(fs.readFileSync('media/ilustracje.json', 'utf8'));
+  assert.ok(manifest.dostarczono >= '2026-11-27');
+  assert.equal(manifest.weryfikacjaZdalna, false, 'lista kluczy nie potwierdza obejrzenia obrazów');
+  assert.match(manifest.podstawa, /SRW OE 5-1/);
+  assert.match(manifest.uwaga, /46308642824/);
+  const oczekiwane = {
+    enkidu: ['Enkidu.png', 'Enkidu 2.png'],
+    vasage: ['Vasage.png', 'Vasage 2.png'],
+    viral: ['characters/Viral.png'],
+  };
+  for (const [slug, files] of Object.entries(oczekiwane)) {
+    assert.deepEqual(manifest.encje[slug], files);
+    const body = bySlug.get(slug).body;
+    assert.match(body, /\{\{menu gra=srw-oe\n\n## Ilustracje/);
+    assert.ok(body.indexOf('## Ilustracje') < body.indexOf('## Parametry'));
+    const gallery = body.slice(body.indexOf('## Ilustracje')).split('\n}}')[0];
+    assert.equal([...gallery.matchAll(/!\[/g)].length, files.length);
+    for (const [i, file] of files.entries()) {
+      const key = file.split('/').map(encodeURIComponent).join('/');
+      assert.ok(gallery.includes(`${manifest.baseUrl}/${key}`));
+      assert.ok(gallery.includes(`ilustracja ${i + 1} z ${files.length}`));
+    }
+  }
+});
