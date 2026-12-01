@@ -120,3 +120,40 @@ test('ilustracje OE 5-1: dwa ujęcia Enkidu i Vasage oraz portret Virala przed p
     }
   }
 });
+
+test('wątki 5-1 zachowują kolejność ujawnień z dialogów, od Vasage do pościgu', () => {
+  const motywy = [
+    ['Kamina nazywa zespół Dai-Gurren Team', '**Kamina:** A nie, sorry.'],
+    ['Vasage — żywa istota i sekret Connect', '**Seishiro:** To jest Vasage.'],
+    ['Himari wyczuwa Mucus szybciej niż czujniki', '**Himari:** Ngh...?! Mucus nadlatują!'],
+    ['Podział obrony bramy, statku i stacji', '**Jeffrey:** Macross Quarter będzie osłaniał'],
+    ['Powrót Virala i rywalizacja z Kaminą i Simonem', '**Viral:** Heh... Kto by pomyślał'],
+    ['Enkidu jako maszyna Virala', '**Yoko:** Viral!'],
+    ['Pościg za Viralem w stronę Ark Shipu', '**Seishiro:** Kapitanie Bright, Exart rusza za Viralem!'],
+  ];
+  // Nazwę Enkidu rozstrzyga lista uczestników, nie dokładamy jej do dialogu Yoko.
+  assert.match(raw, /\*\*Enkidu\*\* — pilot główny: Viral/);
+  let poprzedni = -1;
+  for (const [, kwestia] of motywy) {
+    const pozycja = delivered.indexOf(kwestia);
+    assert.ok(pozycja > poprzedni, `kolejność w materiale: ${kwestia}`);
+    poprzedni = pozycja;
+  }
+  for (const page of [episode, scene]) {
+    const naglowek = page.typ === 'epizod' ? '## Wątki fabularne' : '## Wątki w scenie';
+    const tabela = page.body.split(naglowek)[1].split('\n}}')[0];
+    const nazwy = tabela.split('\n').filter((l) => /^\| /.test(l)).slice(1)
+      .map((l) => l.split('|')[1].trim());
+    assert.deepEqual(nazwy, motywy.map(([motyw]) => motyw), page.slug);
+  }
+});
+
+test('Stacja Connect w misji 5-1 oznacza bazę marsjańską, nie bazę przy Ziemi', () => {
+  assert.match(delivered, /bramy warp między Marsem a układem Frontier/);
+  assert.match(bySlug.get('stacja-mars').body, /nazywanej tu także Stacją Connect/);
+  for (const page of [episode, scene]) {
+    assert.ok(page.pojecia.includes('stacja-mars'), page.slug);
+    assert.ok(!page.pojecia.includes('stacja-connect'), `${page.slug}: bez relacji do bazy przy Ziemi`);
+  }
+  assert.ok(episode.body.includes('[[stacja-mars|Stacji Connect w sektorze Marsa]]'));
+});

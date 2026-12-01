@@ -1,5 +1,9 @@
 # Co nowego
 
+## 2026-12-01 22:31
+
+- Podczas [[srw-oe-ep5-brama-warp|przygotowań do warpu]] na [[stacja-mars|Stacji Connect w sektorze Marsa]] [[himari-yaegaki|Himari]] najpierw słyszy [[vasage|Vasage]], sprzymierzeńca organizacji. Dopiero później wyczuwa nadciągających [[mucus|Mucus]], a z kolejną falą pojawia się [[viral|Viral]] w [[enkidu|Enkidu]].
+
 ## 2026-11-27 21:45
 
 - W [[srw-oe-ep5-brama-warp|bitwie o bramę warp]] przygotowania [[connect-force|Connect Force]] do podróży do układu Frontier przerywa rój [[mucus|Mucus]] pod wodzą [[viral|Virala]] w [[enkidu|Enkidu]]. Zwierzoczłowiek ponownie mierzy się z drużyną Kaminy i tłumaczy posłuszeństwo roju prawem silniejszego.
