@@ -246,11 +246,11 @@ test('profile załogi i transformacje są powiązane, ale nie udają sceny fabul
   assert.ok(!bySlug.has('keroro'), 'nazwa wariantu nie przypisuje domyślnego pilota');
 });
 
-test('aktualny materiał nie ujawnia poprzednich spoilerów i nie twierdzi, że Himari wysłała dane', () => {
-  // Nazwę gatunku Mucus Seishiro ujawnia dopiero w dostawa_2_1.txt (scena 2-1);
-  // dalsze wątki (Vasage, Warp Gate, telepatia) nadal pozostają poza rozegranym materiałem.
-  const connect = bySlug.get('connect-force').body;
-  assert.doesNotMatch(connect, /Vasage|Warp Gate|rozumie jej myśli/);
+test('prolog nie ujawnia późniejszych tajemnic i nie przypisuje Himari wysłania danych', () => {
+  // Vasage jest już ujawniony w 5-1: ochrona chronologii dotyczy prologu,
+  // nie całej, rozwijanej z kolejnymi dostawami strony organizacji Connect.
+  const prolog = bySlug.get('prolog-i-trening-w-connect').body;
+  assert.doesNotMatch(prolog, /Vasage|Warp Gate|rozumie jej myśli/);
   assert.doesNotMatch(bySlug.get('himari-yaegaki').body, /wsiada do Exert razem|wysyła dane do zespołu/);
 });
 

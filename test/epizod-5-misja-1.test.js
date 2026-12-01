@@ -209,3 +209,20 @@ test('drużyna Gurren ma na swoich stronach relacje z powrotu Virala w 5-1', () 
     }
   }
 });
+
+test('Seishiro i Connect opisują ujawnienie sojusznika i spotkanie z Viralem', () => {
+  for (const kwestia of [
+    '**Seishiro:** Nie, nic nie słyszałem...',
+    '**Seishiro:** To jest Vasage. Sprzymierzeniec Connect.',
+    '**Seishiro:** Jeśli dowiodę swojej siły, porozmawiasz ze mną?!',
+    '**Viral:** Przynajmniej cię wysłucham...',
+    '**Seishiro:** Kapitanie Bright, Exart rusza za Viralem!',
+  ]) assert.ok(delivered.includes(kwestia), kwestia);
+  for (const slug of ['seishiro', 'connect-force']) {
+    const blok = /\{\{skrypt gra=srw-oe\n([\s\S]*?)\n\}\}/.exec(bySlug.get(slug).body)?.[1];
+    assert.ok(blok?.includes(`[[${scene.slug}|`), `${slug}: powiązanie z 5-1 na poziomie skryptu`);
+    for (const cel of ['vasage', 'himari-yaegaki', 'viral', 'mucus', 'ark-ship', 'exart', 'bright-noa']) {
+      assert.ok(blok.includes(`[[${cel}|`) || blok.includes(`[[${cel}]]`), `${slug} → ${cel}`);
+    }
+  }
+});

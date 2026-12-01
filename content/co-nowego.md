@@ -1,5 +1,9 @@
 # Co nowego
 
+## 2026-12-01 22:39
+
+- [[seishiro|Seishiro]] zna tajnego sprzymierzeńca [[connect-force|Connect]], [[vasage|Vasage]], zanim poznaje go [[himari-yaegaki|Himari]], ale nie słyszy zapowiadającego go głosu. W starciu z [[viral|Viralem]] szuka możliwości rozmowy o [[mucus|Mucus]] i przyjmuje jego wyzwanie, by zasłużyć na wysłuchanie siłą. Później, podejrzewając atak na Vasage, uzyskuje zgodę [[bright-noa|Brighta]] na pościg [[exart|Exarta]] ku [[ark-ship|Ark Shipowi]].
+
 ## 2026-12-01 22:37
 
 - [[kamina|Kamina]] zalicza całe [[connect-force|Connect Force]] do Dai-Gurren Teamu, ale [[seishiro|Seishiro]] prostuje nazwę organizacji. Powrót [[viral|Virala]] odnawia rywalizację z [[gurren-team|drużyną Gurren]]: [[simon|Simon]] przezwycięża niepewność dzięki wsparciu Kaminy i [[yoko|Yoko]], a po ataku na [[ark-ship|Ark Ship]] drużyna rusza za przeciwnikiem za zgodą [[bright-noa|Brighta]].
