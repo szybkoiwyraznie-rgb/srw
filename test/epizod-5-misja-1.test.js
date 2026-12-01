@@ -186,3 +186,26 @@ test('ujawnienie Vasage łączy bramę, Ark Ship, Stację Mars i Suola w opisach
       `${slug}: uzupełnienie w dotychczasowym boksie, bez dublowania opisu gry`);
   }
 });
+
+test('drużyna Gurren ma na swoich stronach relacje z powrotu Virala w 5-1', () => {
+  for (const kwestia of [
+    '**Seishiro:** Właściwie to nie Gurren Team, tylko Connect Force...',
+    '**Kamina:** A nie, sorry. Od teraz powinienem mówić "Dai-Gurren Team".',
+    '**Yoko:** Simon, dasz radę!',
+    '**Yoko:** A kto będzie tu bronił?!',
+    '**Bright:** Nie szkodzi. Wy też lećcie! Priorytetem jest pokonanie Virala!',
+  ]) assert.ok(delivered.includes(kwestia), kwestia);
+  const cele = {
+    'gurren-team': ['connect-force', 'seishiro', 'viral', 'mucus', 'exart'],
+    kamina: ['connect-force', 'viral', 'simon', 'exart'],
+    simon: ['himari-yaegaki', 'viral', 'kamina', 'yoko'],
+    yoko: ['simon', 'kamina', 'seishiro', 'viral'],
+  };
+  for (const [slug, linki] of Object.entries(cele)) {
+    const blok = /\{\{skrypt gra=srw-oe\n([\s\S]*?)\n\}\}/.exec(bySlug.get(slug).body)?.[1];
+    assert.ok(blok?.includes(`[[${scene.slug}|`), `${slug}: wydarzenia 5-1 w opisie OE`);
+    for (const cel of [...linki, 'ark-ship', 'bright-noa', 'gurren-lagann']) {
+      assert.ok(blok.includes(`[[${cel}|`) || blok.includes(`[[${cel}]]`), `${slug} → ${cel}`);
+    }
+  }
+});

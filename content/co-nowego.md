@@ -1,5 +1,9 @@
 # Co nowego
 
+## 2026-12-01 22:37
+
+- [[kamina|Kamina]] zalicza całe [[connect-force|Connect Force]] do Dai-Gurren Teamu, ale [[seishiro|Seishiro]] prostuje nazwę organizacji. Powrót [[viral|Virala]] odnawia rywalizację z [[gurren-team|drużyną Gurren]]: [[simon|Simon]] przezwycięża niepewność dzięki wsparciu Kaminy i [[yoko|Yoko]], a po ataku na [[ark-ship|Ark Ship]] drużyna rusza za przeciwnikiem za zgodą [[bright-noa|Brighta]].
+
 ## 2026-12-01 22:33
 
 - [[brama-warp|Połączenie Marsa z układem Frontier]] powstaje dzięki współpracy [[connect-force|Connect]] i floty Frontier. Według [[suol|Suola]] pomoc żywego [[vasage|Vasage]] skraca obliczenia i zmniejsza energię potrzebną do przygotowania skoku. Kiedy rój [[mucus|Mucus]] uderza na [[ark-ship|Ark Ship]], [[macross-quarter|Macross Quarter]] osłania statek i bramę, a oddział [[white-base|White Base]] broni [[stacja-mars|stacji marsjańskiej]].
