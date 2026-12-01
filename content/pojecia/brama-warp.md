@@ -14,4 +14,8 @@ Urządzenie [[connect-force|Connect]] sztucznie odtwarzające zdolność [[mucus
 Materiały, które pokazuje załodze, wyjaśniają rolę dwóch elementów: chroniony polem [[ark-ship|Ark Ship]] przenosi ładunek nietknięty przez przekrój czasoprzestrzeni, a największym urządzeniem jest pierścień warp wielkości kolonii kosmicznej. Gigantyczna brama stoi na [[stacja-mars|Stacji Mars]] — to właśnie tam Connect Force ma wyruszyć w daleki kosmos po odparciu ataku [[grados|Gradosu]].
 
 Himari pyta, czy przez bramę dałoby się odesłać ludzi z innych światów tam, skąd przyszli; odpowiedź brzmi, że nie jest to takie proste.
+
+W [[srw-oe-ep5-brama-warp|„Bramie warp”]] po oczyszczeniu okolic Marsa ruszają przygotowania do podróży do układu Frontier, gdzie znajduje się baza floty Macross Frontier. Budowa i obrona połączenia między oboma układami są wspólnym przedsięwzięciem tej floty i Connect. [[suol|Suol]] ujawnia, że możliwości bramy zależą od pomocy [[vasage|Vasage]], żywej istoty i sprzymierzeńca organizacji. Dzięki niemu obliczanie współrzędnych, kontrola energii i pozostałe przygotowania każdego warpu pochłaniają znacznie mniej czasu i energii.
+
+Uruchomienie przerywa atak [[mucus|Mucus]]. [[macross-quarter|Macross Quarter]] osłania bramę oraz Ark Ship, a oddział [[white-base|White Base]] broni [[stacja-mars|Stacji Connect w sektorze Marsa]]. Posiłki [[earth-federation|Federacji]] i [[sily-kolonii|sił kolonii]], które mają przejąć obronę po odlocie Connect Force, dopiero wyruszyły z okolic Ziemi. [[bright-noa|Bright]] nie liczy więc na ich przybycie na czas.
 }}

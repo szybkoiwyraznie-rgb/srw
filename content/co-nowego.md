@@ -1,5 +1,9 @@
 # Co nowego
 
+## 2026-12-01 22:33
+
+- [[brama-warp|Połączenie Marsa z układem Frontier]] powstaje dzięki współpracy [[connect-force|Connect]] i floty Frontier. Według [[suol|Suola]] pomoc żywego [[vasage|Vasage]] skraca obliczenia i zmniejsza energię potrzebną do przygotowania skoku. Kiedy rój [[mucus|Mucus]] uderza na [[ark-ship|Ark Ship]], [[macross-quarter|Macross Quarter]] osłania statek i bramę, a oddział [[white-base|White Base]] broni [[stacja-mars|stacji marsjańskiej]].
+
 ## 2026-12-01 22:31
 
 - Podczas [[srw-oe-ep5-brama-warp|przygotowań do warpu]] na [[stacja-mars|Stacji Connect w sektorze Marsa]] [[himari-yaegaki|Himari]] najpierw słyszy [[vasage|Vasage]], sprzymierzeńca organizacji. Dopiero później wyczuwa nadciągających [[mucus|Mucus]], a z kolejną falą pojawia się [[viral|Viral]] w [[enkidu|Enkidu]].

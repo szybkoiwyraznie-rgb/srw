@@ -157,3 +157,32 @@ test('Stacja Connect w misji 5-1 oznacza bazę marsjańską, nie bazę przy Ziem
   }
   assert.ok(episode.body.includes('[[stacja-mars|Stacji Connect w sektorze Marsa]]'));
 });
+
+test('ujawnienie Vasage łączy bramę, Ark Ship, Stację Mars i Suola w opisach OE', () => {
+  // Źródłem uzupełnień są słowa Suola oraz rozkazy Jeffreya/Brighta w 5-1.
+  for (const kwestia of [
+    '**Szef Suol:** Dzięki jego pomocy obliczanie współrzędnych, kontrola energii',
+    '**Szef Suol:** Zgadza się. I jeden z nas.',
+    '**Szef Suol:** Vasage poleciał do Ark Ship. Być może chce przyspieszyć warp.',
+    '**Jeffrey:** Macross Quarter będzie osłaniał bramę warp i Ark Ship.',
+    '**Bright:** Zgoda! Tutaj poradzimy sobie sami!',
+  ]) assert.ok(delivered.includes(kwestia), `ustalenie obecne w dostawie: ${kwestia}`);
+
+  const powiazania = {
+    'brama-warp': ['vasage', 'suol', 'ark-ship', 'stacja-mars', 'macross-quarter', 'white-base'],
+    'ark-ship': ['vasage', 'suol', 'viral', 'macross-quarter', 'exart', 'gurren-lagann'],
+    'stacja-mars': ['vasage', 'suol', 'brama-warp', 'ark-ship', 'bright-noa'],
+    suol: ['vasage', 'himari-yaegaki', 'brama-warp', 'ark-ship', 'stacja-mars'],
+  };
+  for (const [slug, cele] of Object.entries(powiazania)) {
+    const page = bySlug.get(slug);
+    const blok = /\{\{skrypt gra=srw-oe\n([\s\S]*?)\n\}\}/.exec(page.body)?.[1];
+    assert.ok(blok, `${slug}: opis OE na poziomie skryptu`);
+    assert.ok(blok.includes(`[[${scene.slug}|`), `${slug}: przejście do wydarzeń 5-1`);
+    for (const cel of cele) {
+      assert.ok(blok.includes(`[[${cel}|`) || blok.includes(`[[${cel}]]`), `${slug} → ${cel}`);
+    }
+    assert.equal([...page.body.matchAll(/\{\{skrypt gra=srw-oe\n/g)].length, 1,
+      `${slug}: uzupełnienie w dotychczasowym boksie, bez dublowania opisu gry`);
+  }
+});

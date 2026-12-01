@@ -31,6 +31,8 @@ W [[srw-oe-ep3-skradajacy-sie-cien|scenie „Skradający się cień”]] wyjaśn
 
 
 W [[srw-oe-ep4-szpony-invaderow|scenie „Szpony Invaderów”]] Suol prowadzi odprawę w sterowni [[stacja-mars|Stacji Connect w sektorze Marsa]]: wyjaśnia, że sonar sprzężony z biosensorami rozpoznaje [[invaderzy|Invaderów]] po wzorcu z ostatniego ataku, i prostuje obawę [[maria-shiratori|Marii]] — bramy [[mucus|Mucus]] nie celują w stację, tylko dryfują w czasoprzestrzeni i rozsiewają się jak pyłki. Dzieli potem siły: desant [[white-base|White Base]] na Marsa i [[macross-quarter|Macross Quarter]] przy stacji.
+
+Podczas [[srw-oe-ep5-brama-warp|alarmu przed warpem]] w sterowni [[stacja-mars|Stacji Connect w sektorze Marsa]] Suol ujawnia istnienie [[vasage|Vasage]], największej tajemnicy organizacji. Potwierdza przeczucie [[himari-yaegaki|Himari]]: to żywa istota i sprzymierzeniec Connect, którego pomoc skraca przygotowania [[brama-warp|warpu]] oraz zmniejsza zużycie energii. Kiedy Vasage leci do [[ark-ship|Ark Ship]], Suol przypuszcza, że chce przyspieszyć skok, ale z powodu zbliżającego się wroga odkłada dalsze wyjaśnienia.
 }}
 
 {{zrodlo gra=wspolne
