@@ -31,6 +31,8 @@ W [[srw-oe-ep2-w-poscigu-za-zanzibarem|„W pościgu za Zanzibarem”]] zapowied
 Przed [[srw-oe-ep5-brama-warp|skokiem do układu Frontier]] Connect współpracuje z flotą Macross Frontier przy budowie i obronie [[brama-warp|bramy między Marsem a układem Frontier]]. [[suol|Suol]] ujawnia sojusznikom największą tajemnicę organizacji: żywy [[vasage|Vasage]] pomaga przygotowywać warp, ograniczając czas obliczeń i zużycie energii. [[seishiro|Seishiro]] znał już tego sprzymierzeńca, ale dla [[himari-yaegaki|Himari]] jego istnienie jest nowością.
 
 Nazywanie całej formacji Dai-Gurren Teamem jest pomysłem [[kamina|Kaminy]], nie zmianą jej nazwy — Seishiro przypomina mu, że należy do Connect Force. Atak [[mucus|Mucus]] pod wodzą [[viral|Virala]] wymusza rozdzielenie zadań: [[macross-quarter|Macross Quarter]] chroni bramę i [[ark-ship|Ark Ship]], a oddział [[white-base|White Base]] broni [[stacja-mars|stacji marsjańskiej]]. Kiedy Viral rusza ku statkowi, [[exart|Exart]] i [[gurren-lagann|Gurren Lagann]] podejmują pościg za zgodą [[bright-noa|Brighta]].
+
+W [[srw-oe-ep5-viral-zwierzoczlowiek|kolejnej walce o bramę]] pakt z [[sily-kolonii|siłami kolonii]] sprowadza na pomoc [[gundam-exia|Exię]] [[setsuna-f-seiei|Setsuny]]. Ocalenie infrastruktury wymaga jednak wyładowania [[vasage|Vasage]], po którym sprzymierzeniec zasypia, a termin podróży przesuwa się o kilka dni. Federacja i siły kolonii przysyłają w tym czasie obrońców bramy; Exia obejmuje obronę ziemskiego oddziału Connect, nie dołączając bezpośrednio do sił wyprawy. Przed wymarszem [[suol|Suol]] zachęca członków formacji do poznawania nowych ludzi i światów, a [[yoko|Yoko]] oficjalnie obejmuje opiekę nad [[klasa-obrony-ziemi|Klasą Obrony Ziemi]].
 }}
 
 {{zrodlo gra=srw-oe

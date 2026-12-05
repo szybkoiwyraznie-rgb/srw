@@ -5,12 +5,14 @@ tytul: Epizod 5
 gra: srw-oe
 numer: 5
 skrypt: episodes/srw-oe/ep005.md
-postacie: [simon, kamina, yoko, boota, seishiro, himari-yaegaki, viral, mucus, bright-noa, mirai-yashima, noa-izumi, kei, shinobu-fujiwara, koji-kabuto, kiichi-goto, oscar-dublin, fraw-bow, maria-shiratori, hiroshi-takamori, jeffrey-wilder, mina-roshan, ram-hoa, catherine-glass, monica-lang, bobby-margot, alan-igor, suol]
-mechy: [gurren-lagann, exart, white-base, enkidu, nekton-assault, nekton-creek, vasage]
-pojecia: [connect-force, stacja-mars, brama-warp, ark-ship]
-serie: [tengen-toppa-gurren-lagann, super-robot-wars-original, mobile-suit-gundam-1979, super-beast-machine-god-dancouga, mobile-police-patlabor, getter-robo-armageddon, mazinger-edition-z-the-impact, matchless-raijin-oh, macross-frontier]
+postacie: [simon, kamina, yoko, boota, seishiro, himari-yaegaki, viral, mucus, bright-noa, mirai-yashima, noa-izumi, kei, shinobu-fujiwara, koji-kabuto, kiichi-goto, oscar-dublin, fraw-bow, maria-shiratori, hiroshi-takamori, jeffrey-wilder, mina-roshan, ram-hoa, catherine-glass, monica-lang, bobby-margot, alan-igor, suol, remy-shimada, killy-gagley, shingo-hojo, alto-saotome, luca-angeloni, setsuna-f-seiei, ryo-shiba, masato-shikibu, sara-yuki, michael-blanc, asuma-shinohara, akira-imamura, koji-hoshiyama, jin-hyuga, asuka-tsukishiro, tsutomu-kojima, aiko-shimada, kirara-haruno, miki-mano, isao-ota, kanuka-clancy, seitaro-sakaki, shigeo-shiba, mikiyasu-shinshi, hiromi-yamazaki, albatro-null-eiji-asuka, hayato-kobayashi, michel-ninorich, shiro-amada, karen-joshua, amuro-ray, sayla-mass, kai-shiden]
+mechy: [gurren-lagann, exart, white-base, enkidu, nekton-assault, nekton-creek, vasage, final-dancouga, goshogun-robo, gundam-exia, macross-quarter, vf-25f-messiah, mucus-gate-s, nekton-hauser]
+pojecia: [connect-force, stacja-mars, brama-warp, ark-ship, lordgenome, shinoda, klasa-obrony-ziemi, sily-kolonii, earth-federation]
+serie: [tengen-toppa-gurren-lagann, super-robot-wars-original, mobile-suit-gundam-1979, super-beast-machine-god-dancouga, mobile-police-patlabor, getter-robo-armageddon, mazinger-edition-z-the-impact, matchless-raijin-oh, macross-frontier, goshogun, mobile-suit-gundam-00, blue-comet-spt-layzner, mobile-suit-gundam-08th-ms-team]
 pochodzenie: skrypt
 zrodla:
+  - https://gurrenlagann.fandom.com/wiki/Episode_21
+  - https://gurrenlagann.fandom.com/wiki/Episode_15
   - https://en.wikipedia.org/wiki/List_of_Gurren_Lagann_episodes
   - https://gurrenlagann.fandom.com/wiki/Episode_6
   - https://gurrenlagann.fandom.com/wiki/Viral
@@ -31,7 +33,17 @@ W chwili alarmu Himari słyszy zbliżający się głos. [[seishiro|Seishiro]] ro
 
 Nadlatują [[mucus|Mucus]], a Himari określa ich kierunek i odległość szybciej niż czujniki. [[jeffrey-wilder|Jeffrey]] wyznacza Macross Quarter do ochrony bramy i Ark Shipu; [[bright-noa|Bright]] kieruje oddziałem [[white-base|White Base]] broniącym stacji. Z kolejną falą przybywa [[viral|Viral]] w [[enkidu|Enkidu]]. Zwierzoczłowiek twierdzi, że rój podlega mu na prawie silniejszego, i odrzuca prośbę Himari o oszczędzenie bramy.
 
-Główne siły Mucus ruszają na Ark Ship. Seishiro wskazuje Vasage jako prawdopodobny cel, a Viral nazywa go słabym punktem Connect i przelatuje w stronę statku. Himari odbiera wezwanie Vasage. Bright pozwala [[exart|Exartowi]] i [[gurren-lagann|Gurren Lagannowi]] na pościg za Viralem, pozostając przy obronie stacji. Bitwa i sam warp pozostają nierozstrzygnięte.
+Główne siły Mucus ruszają na Ark Ship. Seishiro wskazuje Vasage jako prawdopodobny cel, a Viral nazywa go słabym punktem Connect i przelatuje w stronę statku. Himari odbiera wezwanie Vasage. Bright pozwala [[exart|Exartowi]] i [[gurren-lagann|Gurren Lagannowi]] na pościg za Viralem, pozostając przy obronie stacji. Na tym etapie bitwa i sam warp pozostają nierozstrzygnięte.
+
+### [[srw-oe-ep5-viral-zwierzoczlowiek|Misja 2: Viral, zwierzoczłowiek]]
+
+Pościg dociera do obrońców bramy i Ark Shipu. [[gundam-exia|Gundam Exia]] z [[setsuna-f-seiei|Setsuną]] przybywa przed terminem, by na mocy paktu bronić bazy Connect. Setsuna informuje o osobnym oddziale wysłanym ku planetoidom, a Suol przypomina Seishirowi o uzgodnionych ograniczeniach pytań.
+
+Viral ujawnia dar [[lordgenome|Lordgenome’a]] — nieśmiertelne ciało — i wyjaśnia, że Enkidu regeneruje się, pochłaniając siłę życiową Mucus. Kolejne posiłki uniemożliwiają proste odcięcie go od roju. Himari odbiera ostrzeżenie Vasage, po czym wielki wybuch energii niszczy przednią grupę wrogów i znaczną część dalszych sił. Suol wnioskuje, że sprzymierzeniec zużył energię przygotowaną do warpu. Viral uznaje porażkę i wycofuje się, zapowiadając odwet.
+
+Wyczerpany Vasage zasypia. Seishiro wyjaśnia Himari, że nikt w Connect dotąd z nim nie rozmawiał, a bez jego pomocy obsługa bramy przynosi zbyt duże straty energii. Podróż zostaje odsunięta o kilka dni. Federacja i siły kolonii dostarczają obrońców bramy; Exia nie dołącza bezpośrednio do wyprawy, lecz obejmuje obronę ziemskiego oddziału Connect.
+
+Przy pożegnaniu [[yoko|Yoko]] ogłasza, że na prośbę [[shinoda|Shinody]] została kosmiczną wychowawczynią [[klasa-obrony-ziemi|Klasy Obrony Ziemi]]. [[albatro-null-eiji-asuka|Eiji]] mówi o nabytym przekonaniu, że Ziemianie i Gradosjanie mogą się porozumieć. Bright zarządza mocowanie White Base do Ark Shipu; Macross Quarter jest już gotowy. Rozpoczyna się podejście do bramy, rozwijanie antypola i pierścieni warp — bez pokazania przybycia do Frontier.
 
 ## Wątki fabularne
 
@@ -44,12 +56,25 @@ Główne siły Mucus ruszają na Ark Ship. Seishiro wskazuje Vasage jako prawdop
 | Powrót Virala i rywalizacja z Kaminą i Simonem | [[tengen-toppa-gurren-lagann\|Tengen Toppa Gurren Lagann]] | odc. 3 „Who Do You Think You Are, Having Two Faces?!” | Osobista wrogość trwa, ale w obcym świecie Viral dowodzi Mucus. |
 | Enkidu jako maszyna Virala | [[tengen-toppa-gurren-lagann\|Tengen Toppa Gurren Lagann]] | odc. 6 „Sit in the Hot Tub 'Til You're Sick!!” | Maszyna debiutująca pod koniec odcinka zostaje przeciwnikiem obrońców Stacji Connect. |
 | Pościg za Viralem w stronę Ark Shipu | [[srw-oe\|Super Robot Wars OE]] | n/d | Exart i Gurren Lagann ruszają za Viralem, pozostawiając obronę stacji oddziałowi White Base. |
+| Walka na wyczerpanie i powrót pościgu | [[srw-oe\|Super Robot Wars OE]] | n/d | Macross Quarter zapewnia zapasy, lecz rój może zablokować ich uzupełnianie. Exart i Gurren Lagann doganiają Virala. |
+| Exia broni Connect na mocy paktu | [[srw-oe\|Super Robot Wars OE]] | n/d | Setsuna przybywa przed terminem; oddzielny oddział ruszył ku planetoidom. |
+| Nieśmiertelność Virala | [[tengen-toppa-gurren-lagann\|Tengen Toppa Gurren Lagann]] | odc. 15 „I Will Head Towards Tomorrow” | Dar Lordgenome’a zostaje ujawniony podczas obrony bramy, przy obecnym Kaminie i Enkidu. Regeneracja maszyny korzysta z siły życiowej Mucus. |
+| Wyładowanie Vasage i odwrót Virala | [[srw-oe\|Super Robot Wars OE]] | n/d | Energia przygotowana do warpu niszczy wielką część roju i zmusza Virala do odwrotu. |
+| Himari chce porozmawiać z Vasage | [[srw-oe\|Super Robot Wars OE]] | n/d | Odbiera ostrzeżenie przed atakiem, ale nie rozumie dokładnie głosu. Po walce zamierza spróbować rozmowy po jego przebudzeniu. |
+| Opóźnienie wyprawy i odrębna rola Exii | [[srw-oe\|Super Robot Wars OE]] | n/d | Connect czeka kilka dni; nadchodzą obrońcy bramy, a Exia ma chronić ziemski oddział, nie lecieć z Connect Force. |
+| Yoko wychowawczynią Klasy Obrony | [[tengen-toppa-gurren-lagann\|Tengen Toppa Gurren Lagann]] | odc. 21 „You Are Someone Who Ought to Survive” | Zamiast pracy pod imieniem Yomako w innej szkole Yoko opiekuje się Klasą Obrony Ziemi w kosmosie na prośbę Shinody. |
+| Mocowanie okrętów do Ark Shipu | [[srw-oe\|Super Robot Wars OE]] | n/d | Macross Quarter jest gotowy, White Base otrzymuje rozkaz mocowania. Ark Ship podchodzi do bramy; dotarcie do Frontier nie jest jeszcze pokazane. |
 
 ## Komentarz
 
 Obrona bramy jest sprawdzianem współpracy sojuszu. Posiłki Federacji i kolonii miały przejąć posterunek dopiero po odlocie Connect Force; teraz są za daleko, by Bright mógł na nie liczyć. Jeffrey i Bright dzielą zadania pomiędzy ochronę Ark Shipu, bramy i stacji. Kolejne fale Mucus wymuszają jednak następny podział: obrońcy muszą pozostać na miejscu, a Exart i Gurren Lagann ścigać Virala.
 
 Najważniejsze ujawnienie dotyczy Vasage: za sprawnością technicznej infrastruktury stoi pomoc żywej istoty. Równolegle rośnie znaczenie Himari, która odbiera zarówno jego głos, jak i obecność Mucus. Viral również potrafi wpływać na rój, ale tłumaczy to siłą i podporządkowaniem. Próba rozmowy Himari zderza się z jego żądaniem dowodu przewagi w walce. Osobisty konflikt drużyny Kaminy z przeciwnikiem z jej świata splata się z tajemnicą Vasage, Mucus i bram Connect.
+
+Druga walka odwraca sytuację na dwóch poziomach: pakt z siłami kolonii daje Connect niespodziewanego obrońcę, lecz to Vasage przerywa impas wynikający z regeneracji Enkidu i napływu Mucus. Cena ratunku dotyka całej wyprawy, bo energia przygotowana do podróży zostaje zużyta w walce. Dalsza pomoc Federacji i kolonii pozwala obsadzić bramę, ale Setsuna otrzymuje odrębne zadanie na Ziemi. Sojusz nie oznacza wcielenia każdego sprzymierzeńca do jednego oddziału.
+
+Nowa rola Yoko odpowiada cywilnemu charakterowi części załóg. Obok spraw wojskowych wyprawa wymaga opieki nad uczniami i miejsca dla ludzi o odmiennych zwyczajach. Himari tymczasem staje przed zadaniem, którego doświadczeni członkowie Connect dotąd nie wykonali: próbą świadomej rozmowy z Vasage. Jego głos nie jest jeszcze dla niej w pełni zrozumiały.
+
 }}
 
 {{zrodlo gra=wspolne
@@ -59,4 +84,9 @@ Najważniejsze ujawnienie dotyczy Vasage: za sprawnością technicznej infrastru
 *Tengen Toppa Gurren Lagann* to dwudziestosiedmioodcinkowy serial studia Gainax emitowany od 1 kwietnia do 30 września 2007 roku. Viral debiutuje w trzecim odcinku, „Who Do You Think You Are, Having Two Faces?!”, a Enkidu — zmodernizowany Enki — pojawia się pod koniec szóstego, „Sit in the Hot Tub 'Til You're Sick!!”. Nazwa Dai-Gurren Team również pochodzi z anime. Tutaj rywalizacja Virala z drużyną Kaminy trwa w otoczeniu Connect i Mucus, z dala od serialowego miejsca starcia ([Wikipedia, *Gurren Lagann*](https://en.wikipedia.org/wiki/Gurren_Lagann); [Wikipedia, *List of Gurren Lagann episodes*](https://en.wikipedia.org/wiki/List_of_Gurren_Lagann_episodes); [Gurren Lagann Wiki, *Viral*](https://gurrenlagann.fandom.com/wiki/Viral); [Gurren Lagann Wiki, *Episode 6*](https://gurrenlagann.fandom.com/wiki/Episode_6); sprawdzono 2026-11-27).
 
 Vasage i Exart należą do oryginalnych jednostek *Super Robot Wars Operation Extend*, a nie do któregoś z połączonych tu seriali ([Akurasu Wiki, *Units List/Banpresto Originals*](https://akurasu.net/wiki/Units_List/Banpresto_Originals); sprawdzono 2026-11-27).
+}}
+
+{{zrodlo gra=wspolne
+
+Nieśmiertelne ciało Virala ma odpowiednik w **odcinku 15 „I Will Head Towards Tomorrow”**, w którym Lordgenome potwierdza swój dar. Tutaj ujawnienie wiąże się z regeneracją Enkidu dzięki Mucus, przy nadal obecnym Kaminie. Nauczycielska rola Yoko nawiązuje do **odcinka 21 „You Are Someone Who Ought to Survive”**, gdzie pracuje ona pod imieniem Yomako; w wyprawie Connect zostaje natomiast wychowawczynią Klasy Obrony Ziemi na prośbę Shinody ([Gurren Lagann Wiki, *Episode 15*](https://gurrenlagann.fandom.com/wiki/Episode_15); [Gurren Lagann Wiki, *Episode 21*](https://gurrenlagann.fandom.com/wiki/Episode_21); sprawdzono 2026-12-01).
 }}

@@ -18,6 +18,10 @@ utworzono: 2026-11-27
 Żywa istota i sprzymierzeniec [[connect-force|Connect]], którego istnienie stanowi największą tajemnicę organizacji. Dzięki jego pomocy obliczanie współrzędnych, kontrola energii i pozostałe przygotowania [[brama-warp|warpu]] wymagają znacznie mniej czasu i energii. [[seishiro|Seishiro]] zna Vasage, natomiast [[himari-yaegaki|Himari]] dowiaduje się o nim dopiero podczas [[srw-oe-ep5-brama-warp|alarmu na stacji]]. Słyszy jego głos, a [[suol|Suol]] potwierdza jej przypuszczenie, że nie jest zwykłą maszyną.
 
 Vasage leci do [[ark-ship|Ark Ship]]. Suol przypuszcza, że chce przyspieszyć skok, lecz nadciągający wróg przerywa wyjaśnienia. Gdy główne siły [[mucus|Mucus]] ruszają na statek, Seishiro domyśla się, że celem jest właśnie Vasage; [[viral|Viral]] nazywa go piętą achillesową przeciwników. Himari odbiera jego wezwanie, a [[exart|Exart]] oraz [[gurren-lagann|Gurren Lagann]] ruszają za Viralem.
+
+W [[srw-oe-ep5-viral-zwierzoczlowiek|dalszej obronie bramy]] [[himari-yaegaki|Himari]] odbiera głos Vasage i uznaje, że lepiej nie wysuwać się naprzód. Następnie Vasage uwalnia ogromną ilość energii i niszczy wielką część roju. [[suol|Suol]] wnioskuje, że skupił energię zgromadzoną na warp. Pozbawiony znacznej części zaplecza [[viral|Viral]] uznaje porażkę i wycofuje się.
+
+Wysiłek wyczerpuje Vasage, który po bitwie zasypia. [[seishiro|Seishiro]] przyznaje, że nie znał tej zdolności i że nikt w Connect dotąd nie zamienił ze sprzymierzeńcem ani słowa. Bez jego pomocy obsługa bramy przynosi zbyt duże straty energii, więc podróż zostaje odłożona o kilka dni. Himari zamierza spróbować rozmowy, gdy Vasage się obudzi.
 }}
 
 {{zrodlo gra=wspolne

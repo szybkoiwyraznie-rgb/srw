@@ -27,7 +27,8 @@ test('dostawa 5-1 pozostaje bajt w bajt, a pełny skrypt otwiera epizod 5', () =
     '459308ca1b6f89f71b5faeea238bf32b8180b273e2a78636052247e5d80de69b');
   assert.equal(fs.existsSync('google_drive'), false, 'katalog roboczy z Drive usunięty');
   assert.match(raw, /^### Odcinek 5 — Brama warp \(`DL105_11`\)$/m);
-  assert.equal(archive, `# Super Robot Wars OE — Epizod 5\n\n---\n\n${delivered}\n\n---\n`);
+  assert.ok(archive.startsWith(`# Super Robot Wars OE — Epizod 5\n\n---\n\n${delivered}\n\n---\n`),
+    'misja 5-1 pozostaje niezmienionym początkiem archiwum po dopisaniu 5-2');
   assert.doesNotMatch(archive, /UCZESTNICY|Entry ID|DL105|Dialogi warunkowe/);
   assert.equal(episode.numer, 5);
   assert.equal(episode.skrypt, 'episodes/srw-oe/ep005.md');
@@ -144,7 +145,8 @@ test('wątki 5-1 zachowują kolejność ujawnień z dialogów, od Vasage do poś
     const tabela = page.body.split(naglowek)[1].split('\n}}')[0];
     const nazwy = tabela.split('\n').filter((l) => /^\| /.test(l)).slice(1)
       .map((l) => l.split('|')[1].trim());
-    assert.deepEqual(nazwy, motywy.map(([motyw]) => motyw), page.slug);
+    assert.deepEqual(page.typ === 'epizod' ? nazwy.slice(0, motywy.length) : nazwy,
+      motywy.map(([motyw]) => motyw), page.slug);
   }
 });
 

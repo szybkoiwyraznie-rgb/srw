@@ -39,6 +39,8 @@ W [[srw-oe-ep2-w-poscigu-za-zanzibarem|„W pościgu za Zanzibarem”]] zdąża 
 W [[srw-oe-ep5-brama-warp|„Bramie warp”]] Seishiro powstrzymuje [[kamina|Kaminę]] przed atakiem na [[vasage|Vasage]] i przedstawia go jako sprzymierzeńca [[connect-force|Connect]]. W przeciwieństwie do [[himari-yaegaki|Himari]] znał już jego istnienie, objęte ścisłą tajemnicą. Sam nie słyszy głosu, który zapowiada Himari pojawienie się przybysza. Później porównuje jej wyczuwanie [[mucus|Mucus]] z odczytami czujników i dopytuje, czy odbiera więcej niż aparatura.
 
 W spotkaniu z [[viral|Viralem]] chce ustalić, jak zwierzoczłowiek podporządkował sobie rój. Wraz z Himari próbuje skłonić go do rozmowy. Gdy Viral uzależnia wysłuchanie przeciwnika od pokazania siły, Seishiro przyjmuje wyzwanie jako człowiek dążący do mistrzostwa miecza. Podczas natarcia na [[ark-ship|Ark Ship]] podejrzewa, że rzeczywistym celem jest Vasage. Po odebranym przez Himari wezwaniu sprzymierzeńca zgłasza pościg [[exart|Exarta]] za Viralem i uzyskuje zgodę [[bright-noa|Brighta]].
+
+W [[srw-oe-ep5-viral-zwierzoczlowiek|kolejnym starciu z Viralem]] Seishiro dostrzega, że samo przetrwanie do posiłków nie wystarczy bez przerwania napływu Mucus. [[setsuna-f-seiei|Setsuna]] informuje o oddziale wysłanym ku planetoidom, lecz [[suol|Suol]] prosi Seishira, by nie wypytywał ponad ustalenia paktu. Po wyładowaniu [[vasage|Vasage]] Seishiro rozmawia z [[himari-yaegaki|Himari]] o jej niepokoju: nikt w Connect dotąd nie rozmawiał z tym sprzymierzeńcem, a on sam nie znał jego wielkiej siły ognia. Wyjaśnia konieczność czekania na przebudzenie Vasage i zachęca partnerkę do spróbowania kontaktu, zapewniając ją o swoim wsparciu.
 }}
 
 {{zrodlo gra=srw-oe

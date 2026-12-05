@@ -19,6 +19,8 @@ utworzono: 2026-11-27
 Maszyna [[viral|Virala]] w [[srw-oe-ep5-brama-warp|bitwie o Stację Connect]]. Zwierzoczłowiek przybywa z rojem [[mucus|Mucus]] i rozpoznaje wśród obrońców dawnych przeciwników: [[kamina|Kaminę]], [[simon|Simona]] i [[yoko|Yoko]]. W starciu z Kaminą żąda zwrotu swojego hełmu.
 
 Gdy Mucus ruszają na [[ark-ship|Ark Ship]], Viral także przelatuje w stronę statku. [[exart|Exart]] i [[gurren-lagann|Gurren Lagann]] ruszają za nim za zgodą [[bright-noa|Brighta]].
+
+W [[srw-oe-ep5-viral-zwierzoczlowiek|dalszej walce o bramę]] [[viral|Viral]] wyjaśnia, że Enkidu może odnawiać się przez pochłanianie siły życiowej [[mucus|Mucus]]. Ten mechanizm jest odrębny od nieśmiertelnego ciała samego pilota, które przypisuje on [[lordgenome|Lordgenome’owi]]. Wyładowanie [[vasage|Vasage]] niszczy znaczną część roju, a Viral uznaje straty za zbyt wielkie i wycofuje się.
 }}
 
 {{zrodlo gra=wspolne

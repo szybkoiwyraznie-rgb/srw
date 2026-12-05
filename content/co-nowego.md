@@ -1,5 +1,11 @@
 # Co nowego
 
+## 2026-12-01 22:40
+
+- W [[srw-oe-ep5-viral-zwierzoczlowiek|„Viralu, zwierzoczłowieku”]] [[gundam-exia|Exia]] [[setsuna-f-seiei|Setsuny]] wspiera obronę bramy na mocy paktu. [[viral|Viral]] ujawnia dar nieśmiertelności od [[lordgenome|Lordgenome’a]], a [[enkidu|Enkidu]] regeneruje się dzięki [[mucus|Mucus]]. Dopiero wielkie wyładowanie [[vasage|Vasage]] zmusza rój do odwrotu, kosztem opóźnienia podróży.
+- Obok [[nekton-assault|Nekton Assault]] i [[nekton-creek|Nekton Creek]] bramę atakuje [[nekton-hauser|Nekton Hauser]]. [[mucus-gate-s|Mucus Gate S]] jest nieruchomą, nieuzbrojoną bramą, a nie pilotowaną maszyną.
+- [[yoko|Yoko]] zostaje kosmiczną wychowawczynią [[klasa-obrony-ziemi|Klasy Obrony Ziemi]] na prośbę [[shinoda|Shinody]]. Po kilku dniach oczekiwania [[white-base|White Base]] i [[macross-quarter|Macross Quarter]] przygotowują się do transportu [[ark-ship|Ark Shipem]] przez [[brama-warp|bramę warp]].
+
 ## 2026-12-01 22:39
 
 - [[seishiro|Seishiro]] zna tajnego sprzymierzeńca [[connect-force|Connect]], [[vasage|Vasage]], zanim poznaje go [[himari-yaegaki|Himari]], ale nie słyszy zapowiadającego go głosu. W starciu z [[viral|Viralem]] szuka możliwości rozmowy o [[mucus|Mucus]] i przyjmuje jego wyzwanie, by zasłużyć na wysłuchanie siłą. Później, podejrzewając atak na Vasage, uzyskuje zgodę [[bright-noa|Brighta]] na pościg [[exart|Exarta]] ku [[ark-ship|Ark Shipowi]].

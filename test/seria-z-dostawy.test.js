@@ -34,6 +34,12 @@ import {
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const strony = wczytajStrony({ root: ROOT });
 const postacie = strony.filter((s) => s.typ === 'postac');
+// Jednostka bez osobnego pilota może sama zabrać głos (Vasage w 5-2).
+// Musi mieć istniejącą stronę mecha we właściwej grze i puste pole piloci.
+const jednostkiMowiace = (etykieta, gra) => strony.filter((p) =>
+  p.typ === 'mech' && (p.gry ?? []).includes(gra)
+  && (p.piloci ?? []).length === 0 && normalizujNazwe(p.tytul) === normalizujNazwe(etykieta));
+
 const epizody = strony.filter((s) => s.typ === 'epizod');
 
 /** Głosy bez imienia: nie są postaciami i nie mają stron (ADR 0013). */
@@ -213,13 +219,13 @@ test('Szef Suol to pseudonim Suola Douglasa, nie osobna etykieta w teście', () 
   assert.deepEqual(stronyMowcy('Szef Suol', 'srw-oe').map((p) => p.slug), ['suol']);
 });
 
-test('każdy mówca skryptu prowadzi do strony postaci swojej gry', () => {
+test('każdy mówca skryptu prowadzi do postaci albo samej jednostki swojej gry', () => {
   assert.ok(skrypty.length > 0);
   for (const { plik, gra, mowcy } of skrypty) {
     assert.ok(gra, `${plik}: skrypt bez epizodu`);
     for (const etykieta of mowcy) {
       if (GLOSY_BEZIMIENNE.has(etykieta)) continue;
-      assert.ok(stronyMowcy(etykieta, gra).length > 0,
+      assert.ok(stronyMowcy(etykieta, gra).length > 0 || jednostkiMowiace(etykieta, gra).length > 0,
         `${plik}: mówca „${etykieta}” nie prowadzi do żadnej strony postaci — strona ma nosić imię i nazwisko z listy uczestników, a przezwisko pole \`pseudonim\` (ADR 0037)`);
     }
   }
@@ -287,7 +293,18 @@ test('każdy mówca w scenie należy do jej obsady i obsady epizodu', () => {
     const mowcy = new Set([...tekst.matchAll(/^(?:>\s*)?\*\*([^*\n:]+):\*\*/gm)].map((m) => m[1].trim()));
     for (const etykieta of mowcy) {
       if (GLOSY_BEZIMIENNE.has(etykieta)) continue;
-      const kandydaci = dopasuj(etykieta, epizod.gra);
+      const osoby = dopasuj(etykieta, epizod.gra);
+      if (osoby.length === 0) {
+        const jednostki = jednostkiMowiace(etykieta, epizod.gra);
+        if (jednostki.length > 0) {
+          for (const jednostka of jednostki) {
+            if (!(scena.mechy ?? []).includes(jednostka.slug)) problemy.push(`${scena.slug}: mówiąca jednostka ${jednostka.slug} poza mechy sceny`);
+            if (!(epizod.mechy ?? []).includes(jednostka.slug)) problemy.push(`${epizod.slug}: mówiąca jednostka ${jednostka.slug} poza mechy epizodu`);
+          }
+          continue;
+        }
+      }
+      const kandydaci = osoby;
       if (!kandydaci.some((k) => obsadaSceny.has(k.slug))) {
         problemy.push(`${scena.slug}: mówca „${etykieta}” poza postacie sceny (${kandydaci.map((k) => k.slug).join(', ')})`);
       }
