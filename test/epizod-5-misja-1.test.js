@@ -48,7 +48,7 @@ test('scena 5-1 cytuje całą dostawę i mapuje siedem etapów analizy', () => {
   assert.match(analiza, /ani wynik bitwy, ani uruchomienie bramy nie są jeszcze rozstrzygnięte/);
 });
 
-test('obsada 5-1 obejmuje mówców i pełne załogi, ale Vasage nie jest osobną postacią', () => {
+test('obsada 5-1 obejmuje mówców i pełne załogi, a jednostka Vasage nie otrzymuje fikcyjnego pilota', () => {
   const zalogi = {
     exart: ['seishiro', 'himari-yaegaki'],
     'gurren-lagann': ['simon', 'kamina', 'yoko', 'boota'],

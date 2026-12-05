@@ -15,13 +15,9 @@ utworzono: 2026-11-27
 ---
 {{skrypt gra=srw-oe
 
-Żywa istota i sprzymierzeniec [[connect-force|Connect]], którego istnienie stanowi największą tajemnicę organizacji. Dzięki jego pomocy obliczanie współrzędnych, kontrola energii i pozostałe przygotowania [[brama-warp|warpu]] wymagają znacznie mniej czasu i energii. [[seishiro|Seishiro]] zna Vasage, natomiast [[himari-yaegaki|Himari]] dowiaduje się o nim dopiero podczas [[srw-oe-ep5-brama-warp|alarmu na stacji]]. Słyszy jego głos, a [[suol|Suol]] potwierdza jej przypuszczenie, że nie jest zwykłą maszyną.
+Bojowa postać żywego [[vasage-postac|Vasage]], sprzymierzeńca [[connect-force|Connect]] pomagającego obsługiwać [[brama-warp|bramę warp]]. Jej arsenał obejmuje Emperion Glanz, odpychający trafionych przeciwników, oraz Vario Reflect.
 
-Vasage leci do [[ark-ship|Ark Ship]]. Suol przypuszcza, że chce przyspieszyć skok, lecz nadciągający wróg przerywa wyjaśnienia. Gdy główne siły [[mucus|Mucus]] ruszają na statek, Seishiro domyśla się, że celem jest właśnie Vasage; [[viral|Viral]] nazywa go piętą achillesową przeciwników. Himari odbiera jego wezwanie, a [[exart|Exart]] oraz [[gurren-lagann|Gurren Lagann]] ruszają za Viralem.
-
-W [[srw-oe-ep5-viral-zwierzoczlowiek|dalszej obronie bramy]] [[himari-yaegaki|Himari]] odbiera głos Vasage i uznaje, że lepiej nie wysuwać się naprzód. Następnie Vasage uwalnia ogromną ilość energii i niszczy wielką część roju. [[suol|Suol]] wnioskuje, że skupił energię zgromadzoną na warp. Pozbawiony znacznej części zaplecza [[viral|Viral]] uznaje porażkę i wycofuje się.
-
-Wysiłek wyczerpuje Vasage, który po bitwie zasypia. [[seishiro|Seishiro]] przyznaje, że nie znał tej zdolności i że nikt w Connect dotąd nie zamienił ze sprzymierzeńcem ani słowa. Bez jego pomocy obsługa bramy przynosi zbyt duże straty energii, więc podróż zostaje odłożona o kilka dni. Himari zamierza spróbować rozmowy, gdy Vasage się obudzi.
+W [[srw-oe-ep5-brama-warp|pierwszej obronie bramy]] Vasage leci do [[ark-ship|Ark Shipu]], a [[viral|Viral]] wskazuje go jako słaby punkt obrońców. W [[srw-oe-ep5-viral-zwierzoczlowiek|dalszej walce]] ogromne wyładowanie niszczy znaczną część [[mucus|roju]] i zmusza Virala do odwrotu. [[himari-yaegaki|Himari]] wcześniej odbiera jego głos i uznaje, że lepiej nie wysuwać się naprzód. [[suol|Suol]] przypuszcza, że Vasage skupił energię przygotowaną na warp; [[seishiro|Seishiro]] nie znał wcześniej tej siły ognia. Wysiłek wyczerpuje sprzymierzeńca, a podróż zostaje opóźniona. Wyładowanie nie zostaje nazwane jednym z ataków arsenału.
 }}
 
 {{zrodlo gra=wspolne
@@ -58,13 +54,4 @@ Wysiłek wyczerpuje Vasage, który po bitwie zasypia. [[seishiro|Seishiro]] przy
 |         |                |            |        |           |     |        |                 |   Zderzenie Obraż.500 Obraż. od upadku 1000             |
 |         |                |            |        |           |     |        |                 |   Ignoruje Osłonę; bez wsparcia                         |
 |       1 | Vario Reflect  |       5000 |  1–5   |       +30 |  40 |    130 | Brak w tym polu | Brak odwołania w dwóch polach efektów broni             |
-
-**Pula SP:** 80
-
-### Komendy Ducha
-
-| Slot | Duch      | Poz. nauki | Koszt SP | Efekt bazowy                                                            |
-| ---: | --------- | ---------: | -------: | ----------------------------------------------------------------------- |
-|    1 | **Wiatr** |          1 |       20 | Cel: sojusznicy 1 jedn. (Ruch w górę) — Zasięg 3 +'Pęd'                 |
-|    2 | **Więź**  |          8 |       15 | Cel: sojusznicy 1 jedn. (Celność w górę) — Zasięg 4+'Celny strzał Lv 1' |
 }}

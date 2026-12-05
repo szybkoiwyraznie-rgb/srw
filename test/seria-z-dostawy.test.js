@@ -155,7 +155,7 @@ test('załoga z listy jednostek misji jest załogą strony — pilot główny i 
   assert.equal(raport.zgodnych, raport.par);
 });
 
-test('rekord pilota o nazwie jednostki (także z przydomkiem) nie daje strony pilota', () => {
+test('sama nazwa jednostki nie daje strony pilota bez rozpoznania postaci', () => {
   // W SRW Y wrogie maszyny mają w silniku techniczny rekord pilota, którego nazwa
   // powtarza jednostkę: „Insector — pilot główny: Insector”, a dla kaiju podtytuł
   // dokłada się do nazwy — „Shalbandes — pilot główny: Hard Fall Kaiju Shalbandes”.
@@ -168,8 +168,12 @@ test('rekord pilota o nazwie jednostki (także z przydomkiem) nie daje strony pi
   for (const rekord of rekordy) {
     const trafione = strony.filter((s) => s.typ === 'postac'
       && normalizujNazwe(s.tytul) === normalizujNazwe(rekord.pilot));
-    assert.deepEqual(trafione.map((s) => s.slug), [],
-      `„${rekord.pilot}” (${rekord.plik}:${rekord.wiersz}) to techniczny rekord pilota, nie osoba — strony postaci nie zakładamy`);
+    // Wyjątek wynika z jawnej identyfikacji właściciela przy portrecie,
+    // nie z odgadnięcia osoby na podstawie powtórzonej nazwy w silniku.
+    const rozpoznane = rekord.gra === 'srw-oe' && rekord.pilot === 'Vasage'
+      ? ['vasage-postac'] : [];
+    assert.deepEqual(trafione.map((s) => s.slug), rozpoznane,
+      `„${rekord.pilot}” (${rekord.plik}:${rekord.wiersz}): wyłącznie postać rozpoznana niezależnie od nazwy rekordu`);
   }
   assert.deepEqual(strony.find((s) => s.slug === 'shalbandes').piloci, [],
     'Shalbandes: kaiju bez osobowego pilota');

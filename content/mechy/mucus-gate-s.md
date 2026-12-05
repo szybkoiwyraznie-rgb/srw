@@ -15,7 +15,7 @@ utworzono: 2026-12-01
 
 Mała brama [[mucus|Mucus]] towarzysząca natarciu [[viral|Virala]] w [[srw-oe-ep5-viral-zwierzoczlowiek|obronie bramy warp]]. Jest nieruchomym obiektem bez uzbrojenia: nie unika ataków, odnawia energię i wytrzymałość. [[seishiro|Seishiro]] wskazuje zniszczenie Mucus Gate jako warunek przerwania napływu wrogów, a [[setsuna-f-seiei|Setsuna]] informuje o osobnym oddziale wysłanym ku planetoidom. Nie melduje jednak zniszczenia celu.
 
-Inne małe bramy to [[mucus-gate-s-in|Mucus Gate S IN]] i [[mucus-gate-s-mc|Mucus Gate S MC]], związane odpowiednio z Invaderami i Imperium Mechanizacji.
+Do tej samej rodziny małych bram należą znane z wcześniejszych starć [[mucus-gate-s-in|Mucus Gate S IN]] i [[mucus-gate-s-mc|Mucus Gate S MC]], związane odpowiednio z Invaderami i Imperium Mechanizacji.
 }}
 
 {{menu gra=srw-oe

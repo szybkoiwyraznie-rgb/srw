@@ -53,7 +53,7 @@ test('wszystkie etapy 5-2 mają odrębną analizę i mapę do właściwych dialo
   assert.ok(analiza.includes('nie pokazuje jeszcze dotarcia do układu Frontier'));
 });
 
-test('obsada 5-2 zawiera jednostki i pełne załogi bez tworzenia osoby Vasage', () => {
+test('obsada 5-2 zawiera jednostki i pełne załogi z odrębną stroną rozpoznanej postaci Vasage', () => {
   const zalogi = {
     exart: ['seishiro', 'himari-yaegaki'],
     'final-dancouga': ['shinobu-fujiwara', 'sara-yuki', 'ryo-shiba', 'masato-shikibu', 'alan-igor'],
@@ -78,6 +78,8 @@ test('obsada 5-2 zawiera jednostki i pełne załogi bez tworzenia osoby Vasage',
   }
   assert.equal(bySlug.get('vasage').typ, 'mech');
   assert.ok(!scene.postacie.includes('vasage'));
+  assert.ok(scene.postacie.includes('vasage-postac'));
+  assert.ok(episode.postacie.includes('vasage-postac'));
   for (const slug of ['lordgenome', 'shinoda']) {
     assert.equal(bySlug.get(slug).typ, 'pojecie', `${slug}: osoba tylko wspominana`);
     assert.ok(scene.pojecia.includes(slug));
@@ -121,7 +123,7 @@ test('kluczowe ujawnienia 5-2 trafiają na strony encji z właściwymi relacjami
     for (const cel of cele) assert.ok(opis.includes(`[[${cel}|`), `${slug} → ${cel}`);
   }
   assert.match(opisOE('setsuna-f-seiei'), /nie dołącza bezpośrednio do Connect Force/);
-  assert.match(opisOE('vasage'), /nikt w Connect dotąd nie zamienił ze sprzymierzeńcem ani słowa/);
+  assert.match(opisOE('vasage-postac'), /nikt w Connect dotąd nie zamienił ze sprzymierzeńcem ani słowa/);
 });
 
 test('wątki 5-2 zachowują kolejność ujawnień i udokumentowane odniesienia do anime', () => {

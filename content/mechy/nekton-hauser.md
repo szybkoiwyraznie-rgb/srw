@@ -18,6 +18,16 @@ Jednostka [[mucus|Mucus]] uczestnicząca w [[srw-oe-ep5-viral-zwierzoczlowiek|na
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+### Ilustracja 1
+
+![Nekton Hauser — ilustracja 1 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Nekton%20Hauser.png)
+
+### Ilustracja 2
+
+![Nekton Hauser — ilustracja 2 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Nekton%20Hauser%202.png)
+
 ## Parametry
 
 **Seria:** Super Robot Wars Original
