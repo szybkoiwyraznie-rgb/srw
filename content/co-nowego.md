@@ -1,5 +1,27 @@
 # Co nowego
 
+## 2026-12-01 22:40
+
+- W [[srw-oe-ep5-viral-zwierzoczlowiek|„Viralu, zwierzoczłowieku”]] [[gundam-exia|Exia]] [[setsuna-f-seiei|Setsuny]] wspiera obronę bramy na mocy paktu. [[viral|Viral]] ujawnia dar nieśmiertelności od [[lordgenome|Lordgenome’a]], a [[enkidu|Enkidu]] regeneruje się dzięki [[mucus|Mucus]]. Dopiero wielkie wyładowanie [[vasage|Vasage]] zmusza rój do odwrotu, kosztem opóźnienia podróży.
+- Obok [[nekton-assault|Nekton Assault]] i [[nekton-creek|Nekton Creek]] bramę atakuje [[nekton-hauser|Nekton Hauser]]. [[mucus-gate-s|Mucus Gate S]] jest nieruchomą, nieuzbrojoną bramą, a nie pilotowaną maszyną.
+- [[yoko|Yoko]] zostaje kosmiczną wychowawczynią [[klasa-obrony-ziemi|Klasy Obrony Ziemi]] na prośbę [[shinoda|Shinody]]. Po kilku dniach oczekiwania [[white-base|White Base]] i [[macross-quarter|Macross Quarter]] przygotowują się do transportu [[ark-ship|Ark Shipem]] przez [[brama-warp|bramę warp]].
+
+## 2026-12-01 22:39
+
+- [[seishiro|Seishiro]] zna tajnego sprzymierzeńca [[connect-force|Connect]], [[vasage|Vasage]], zanim poznaje go [[himari-yaegaki|Himari]], ale nie słyszy zapowiadającego go głosu. W starciu z [[viral|Viralem]] szuka możliwości rozmowy o [[mucus|Mucus]] i przyjmuje jego wyzwanie, by zasłużyć na wysłuchanie siłą. Później, podejrzewając atak na [[vasage-postac|Vasage]], uzyskuje zgodę [[bright-noa|Brighta]] na pościg [[exart|Exarta]] ku [[ark-ship|Ark Shipowi]].
+
+## 2026-12-01 22:37
+
+- [[kamina|Kamina]] zalicza całe [[connect-force|Connect Force]] do Dai-Gurren Teamu, ale [[seishiro|Seishiro]] prostuje nazwę organizacji. Powrót [[viral|Virala]] odnawia rywalizację z [[gurren-team|drużyną Gurren]]: [[simon|Simon]] przezwycięża niepewność dzięki wsparciu Kaminy i [[yoko|Yoko]], a po ataku na [[ark-ship|Ark Ship]] drużyna rusza za przeciwnikiem za zgodą [[bright-noa|Brighta]].
+
+## 2026-12-01 22:33
+
+- [[brama-warp|Połączenie Marsa z układem Frontier]] powstaje dzięki współpracy [[connect-force|Connect]] i floty Frontier. Według [[suol|Suola]] pomoc żywego [[vasage|Vasage]] skraca obliczenia i zmniejsza energię potrzebną do przygotowania skoku. Kiedy rój [[mucus|Mucus]] uderza na [[ark-ship|Ark Ship]], [[macross-quarter|Macross Quarter]] osłania statek i bramę, a oddział [[white-base|White Base]] broni [[stacja-mars|stacji marsjańskiej]].
+
+## 2026-12-01 22:31
+
+- Podczas [[srw-oe-ep5-brama-warp|przygotowań do warpu]] na [[stacja-mars|Stacji Connect w sektorze Marsa]] [[himari-yaegaki|Himari]] najpierw słyszy [[vasage|Vasage]], sprzymierzeńca organizacji. Dopiero później wyczuwa nadciągających [[mucus|Mucus]], a z kolejną falą pojawia się [[viral|Viral]] w [[enkidu|Enkidu]].
+
 ## 2026-11-27 21:45
 
 - W [[srw-oe-ep5-brama-warp|bitwie o bramę warp]] przygotowania [[connect-force|Connect Force]] do podróży do układu Frontier przerywa rój [[mucus|Mucus]] pod wodzą [[viral|Virala]] w [[enkidu|Enkidu]]. Zwierzoczłowiek ponownie mierzy się z drużyną Kaminy i tłumaczy posłuszeństwo roju prawem silniejszego.

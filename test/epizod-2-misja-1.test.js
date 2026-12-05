@@ -217,8 +217,13 @@ test('dwadzieścia jeden nowych postaci ma właściwe role, parametry i brak spo
     assert.doesNotMatch(p.body, /## Parametry/, `${slug}: bez tabeli parametrów`);
   }
 
-  // Ochrona przed spoilerami z dalszych odcinków pierwowzorów i nieogranych rozdziałów SRW OE.
-  const zakazaneSpoilery = /Anti-Spiral|Antyspiral|Lordgenome|Teppelin|(?<![\p{L}])Nia(?![\p{L}])|Kittan|Rossiu|sztuczn[\p{L}]+ człowie|Tsubasa Nishikiori|Kenzo Kabuto|Kedora|Stinger|Cowen|Vasage|Recoral/iu;
+  // Lordgenome i Vasage są już ujawnieni w epizodzie 5; ich brak chronimy
+  // w opisie historycznej misji 2-1, nie na rozwijanych stronach encji.
+  for (const slug of ['srw-oe-ep2', 'srw-oe-ep2-grozba-pod-ziemia']) {
+    assert.doesNotMatch(bySlug.get(slug).body, /Lordgenome|Vasage/);
+  }
+  // Pozostałe, nadal nieujawnione zwroty nie należą do obecnego materiału.
+  const zakazaneSpoilery = /Anti-Spiral|Antyspiral|Teppelin|(?<![\p{L}])Nia(?![\p{L}])|Kittan|Rossiu|sztuczn[\p{L}]+ człowie|Tsubasa Nishikiori|Kenzo Kabuto|Kedora|Stinger|Cowen|Recoral/iu;
   for (const slug of [
     'srw-oe-ep2', 'srw-oe-ep2-grozba-pod-ziemia',
     'tengen-toppa-gurren-lagann', 'gurren-team', 'gunmen', 'gurren-lagann', 'simon', 'kamina', 'yoko', 'boota',

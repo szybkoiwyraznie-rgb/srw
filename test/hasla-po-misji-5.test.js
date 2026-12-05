@@ -56,7 +56,10 @@ test('Federacja i Connect Force przyjmują rozkaz Revila o przynęcie', () => {
   const connect = haslo('connect-force');
   assert.match(connect.body, /zamierza przekazać Connect Force więcej sił/);
   assert.match(connect.body, /\[\[white-base\|White Base\]\] zadanie przynęty/);
-  assert.doesNotMatch(connect.body, /Vasage|Warp Gate|rozumie jej myśli/);
+  // Strona organizacji rozwija się także po epizodzie 2. Ujawnienie Vasage
+  // ma już podstawę w 5-1; nie blokujemy go dawnym zakazem na całej stronie.
+  assert.ok(connect.body.includes('[[srw-oe-ep5-brama-warp|'));
+  assert.ok(connect.body.includes('[[vasage|Vasage]]'));
 });
 
 test('08. Pluton MS wchodzi na pokład White Base przed wylotem w kosmos', () => {

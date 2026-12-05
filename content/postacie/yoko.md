@@ -17,6 +17,10 @@ utworzono: 2026-10-27
 Strzelczyni [[gurren-team|drużyny Gurren]] wspierająca [[simon|Simona]] i [[kamina|Kaminę]] w [[gurren-lagann|Gurren Lagannie]]. W [[srw-oe-ep2-grozba-pod-ziemia|scenie „Groźba pod ziemią”]] po przebiciu się przez skałę do podziemnej jaskini uznaje walczącą tam maszynę za [[gunmen|Gunmena]] i towarzyszy przyjaciołom w odkryciu, że z wielkiego obiektu wyłażą kolejne potwory, a po wyjściu na powierzchnię z osłupieniem patrzy na tętniące życiem miasto i szkołę pełną ludzi mieszkających pod gołym niebem bez strachu przed zwierzoludźmi.
 
 W sali [[akademia-hinobori|Akademii Hinobori]] wymienia nazwę swojej rodzinnej wioski Littner — której nie ma w ziemskich bazach — po czym uważnie dopytuje [[seishiro|Seishira]] o naturę połączenia światów i możliwość powrotu do domu; przysłuchuje się też, jak [[himari-yaegaki|Himari]] sprawdza w danych centrali [[connect-force|Connect]] ślady [[gurren-lagann|Gurren Laganna]]. Gdy Seishiro gwarantuje jej ludziom opiekę, stwierdza: „Chyba mogę ci zaufać”, a jeszcze w klasie obiecuje mu, że wszystko wytłumaczy Kaminie i reszcie.
+
+W [[srw-oe-ep5-brama-warp|„Bramie warp”]] Yoko rozumie obawy [[simon|Simona]] przed kolejną podróżą lepiej niż podekscytowany [[kamina|Kamina]]. Przestrzega też [[seishiro|Seishira]], żeby nie dał się zbytnio ponieść atmosferze drużyny. Podczas walki z [[viral|Viralem]] wspiera Simona słowami otuchy. Kiedy Kamina uznaje ruch przeciwnika za ucieczkę, Yoko prostuje, że poleciał on ku [[ark-ship|Ark Shipowi]]. Przed pościgiem pyta, kto zostanie bronić stacji; dopiero [[bright-noa|Bright]] rozstrzyga, że załoga [[gurren-lagann|Gurren Laganna]] ma ruszyć za Viralem, a on zajmie się obroną.
+
+Przy [[srw-oe-ep5-viral-zwierzoczlowiek|wymarszu do układu Frontier]] Yoko ogłasza, że została wychowawczynią [[klasa-obrony-ziemi|Klasy Obrony Ziemi]] na czas pobytu w kosmosie. Poprosił ją o to [[shinoda|Shinoda]], kiedy mieszkała na Ziemi, a przed odlotem funkcja stała się oficjalna. [[aiko-shimada|Love]] zauważa, że na razie uczniowie sami często ją uczą; Yoko prosi ich o wyrozumiałość. [[simon|Simon]] reaguje zaskoczeniem na jej nowe zajęcie.
 }}
 
 {{zrodlo gra=wspolne

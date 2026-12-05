@@ -167,12 +167,12 @@ test('filtr listy scen zawęża po maszynie, postaci i serii obsady', () => {
   assert.deepEqual(sceny(renderListe('scena', { postac: 'noa-izumi' })),
     ['srw-oe-ep1-szalejacy-prototyp-labora', 'srw-oe-ep1-szalejacy-labor-powraca', 'srw-oe-ep1-sledztwo-pod-przykrywka', 'srw-oe-ep2-grozba-pod-ziemia', 'srw-oe-ep2-czarny-labor', 'srw-oe-ep2-ryk-dziczy',
       'srw-oe-ep3-interwencja-gundamow', 'srw-oe-ep3-skradajacy-sie-cien', 'srw-oe-ep3-zielony-najezdzca',
-      'srw-oe-ep3-kryjowka-piratow', 'srw-oe-ep3-napasc-na-baze-marsjanska', 'srw-oe-ep5-brama-warp']);
+      'srw-oe-ep3-kryjowka-piratow', 'srw-oe-ep3-napasc-na-baze-marsjanska', 'srw-oe-ep5-brama-warp', 'srw-oe-ep5-viral-zwierzoczlowiek']);
   // Scena nie ma pola `seria` — świat bierze z obsady.
   assert.deepEqual(sceny(renderListe('scena', { seria: 'matchless-raijin-oh' })),
     ['srw-oe-ep1-trening-klasy-obrony', 'srw-oe-ep1-szalejacy-labor-powraca', 'srw-oe-ep2-grozba-pod-ziemia', 'srw-oe-ep2-klasa-obrony-leci-w-kosmos',
-      'srw-oe-ep3-skradajacy-sie-cien', 'srw-oe-ep3-kryjowka-piratow', 'srw-oe-ep4-szpony-invaderow', 'srw-oe-ep4-przybysz-z-innego-czasu', 'srw-oe-ep5-brama-warp']);
-  assert.equal(sceny(renderListe('scena', { gra: 'srw-oe' })).length, 28, 'wszystkie sceny są z jednej gry');
+      'srw-oe-ep3-skradajacy-sie-cien', 'srw-oe-ep3-kryjowka-piratow', 'srw-oe-ep4-szpony-invaderow', 'srw-oe-ep4-przybysz-z-innego-czasu', 'srw-oe-ep5-brama-warp', 'srw-oe-ep5-viral-zwierzoczlowiek']);
+  assert.equal(sceny(renderListe('scena', { gra: 'srw-oe' })).length, 29, 'sceny OE obejmują także misję 5-2');
 
   const epizody = (html) => [...new Set([...html.matchAll(/href="#\/epizod\/([^"]+)"/g)].map((m) => m[1]))];
   assert.deepEqual(epizody(renderListe('epizod', { mech: 'raijin-oh' })), ['srw-oe-ep1', 'srw-oe-ep2', 'srw-oe-ep4']);
@@ -204,7 +204,7 @@ test('sceny: grupują się najpierw po grze w domyślnie zwiniętych details', (
   const grupy = [...html.matchAll(/<details class="grupa-scen-gry">([\s\S]*?)<\/details>/g)].map((m) => m[1]);
   assert.equal(grupy.length, 2, 'dwie gry mają osobne grupy');
   assert.doesNotMatch(html, /<details class="grupa-scen-gry"[^>]*open/);
-  assert.match(grupy[0], /Super Robot Wars OE[\s\S]*(28 scen)/, 'pierwsza jest gra z pierwszymi scenami');
+  assert.match(grupy[0], /Super Robot Wars OE[\s\S]*(29 scen)/, 'pierwsza jest gra z pierwszymi scenami');
   assert.match(grupy[1], /Super Robot Wars Y[\s\S]*\(4 sceny\)/, 'druga jest gra z nowymi scenami');
   assert.match(grupy[0], /href="#\/epizod\/srw-oe-ep1"/, 'rozwinięta grupa pokazuje epizod');
   assert.match(grupy[0], /href="#\/scena\/srw-oe-ep1-szalejacy-prototyp-labora"/, 'rozwinięta grupa pokazuje scenę');
@@ -244,8 +244,8 @@ test('selektory list fabularnych zawężają się nawzajem', () => {
     // Misja 4-2 ma w obsadzie pilotów Raijin-Oha; 4-3 wnosi GoShoguna, Dark Go-Saurera i Keroro Robo.
     'macross-quarter', 'mazinger-z',
     'metal-beast-muszla',
-    'mucus-gate-s-in', 'mucus-gate-s-mc', 'nekton-assault', 'nekton-creek',
-    'perfect-daiteioh', 'raijin-oh', 'rick-dom', 'shin-getter-1', 'vasage', 'white-base', 'wing-gundam-zero',
+    'mucus-gate-s', 'mucus-gate-s-in', 'mucus-gate-s-mc', 'nekton-assault', 'nekton-creek', 'nekton-hauser',
+    'perfect-daiteioh', 'raijin-oh', 'rick-dom', 'shin-getter-1', 'vasage', 'vf-25f-messiah', 'white-base', 'wing-gundam-zero',
     'zaku-ii-bazooka', 'zaku-ii-karabin-maszynowy',
   ]);
   assert.ok(!opcje(poSerii, 'postac').includes('char-aznable'), 'postacie spoza tych scen znikają');

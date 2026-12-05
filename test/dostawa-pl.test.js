@@ -246,11 +246,11 @@ test('profile załogi i transformacje są powiązane, ale nie udają sceny fabul
   assert.ok(!bySlug.has('keroro'), 'nazwa wariantu nie przypisuje domyślnego pilota');
 });
 
-test('aktualny materiał nie ujawnia poprzednich spoilerów i nie twierdzi, że Himari wysłała dane', () => {
-  // Nazwę gatunku Mucus Seishiro ujawnia dopiero w dostawa_2_1.txt (scena 2-1);
-  // dalsze wątki (Vasage, Warp Gate, telepatia) nadal pozostają poza rozegranym materiałem.
-  const connect = bySlug.get('connect-force').body;
-  assert.doesNotMatch(connect, /Vasage|Warp Gate|rozumie jej myśli/);
+test('prolog nie ujawnia późniejszych tajemnic i nie przypisuje Himari wysłania danych', () => {
+  // Vasage jest już ujawniony w 5-1: ochrona chronologii dotyczy prologu,
+  // nie całej, rozwijanej z kolejnymi dostawami strony organizacji Connect.
+  const prolog = bySlug.get('prolog-i-trening-w-connect').body;
+  assert.doesNotMatch(prolog, /Vasage|Warp Gate|rozumie jej myśli/);
   assert.doesNotMatch(bySlug.get('himari-yaegaki').body, /wsiada do Exert razem|wysyła dane do zespołu/);
 });
 
@@ -301,14 +301,14 @@ test('opisy encji mówią o świecie, nie o rekordach gry (ADR 0018, 0020)', () 
   }
 });
 
-test('ilustracje właściciela: 345 plików przy 270 encjach, w tym postacie i mechy bez dostawy tekstowej', () => {
+test('ilustracje właściciela: 348 plików przy 272 encjach, w tym postacie i mechy bez dostawy tekstowej', () => {
   const manifest = JSON.parse(fs.readFileSync('media/ilustracje.json', 'utf8'));
   assert.equal(manifest.weryfikacjaZdalna, false, 'nie deklarujemy obejrzenia ilustracji');
   // Bieżący stan manifestu jest przypięty tylko tutaj. Testy poszczególnych dostaw sprawdzają
   // własne klucze i to, że manifest nie jest starszy od nich — kolejna dostawa zmienia ten jeden test.
-  assert.equal(Object.keys(manifest.encje).length, 270);
-  assert.equal(Object.values(manifest.encje).flat().length, 345);
-  assert.equal(manifest.dostarczono, '2026-11-27', 'data ostatniej dostawy ilustracji');
+  assert.equal(Object.keys(manifest.encje).length, 272);
+  assert.equal(Object.values(manifest.encje).flat().length, 348);
+  assert.equal(manifest.dostarczono, '2026-12-01', 'data ostatniej dostawy ilustracji');
   // Pole „uwaga” ma opisywać bieżący stan, a nie liczby sprzed kolejnych dostaw.
   const wszystkie = Object.values(manifest.encje).flat();
   assert.equal(new Set(wszystkie).size, wszystkie.length, 'plik należy do jednej encji');
