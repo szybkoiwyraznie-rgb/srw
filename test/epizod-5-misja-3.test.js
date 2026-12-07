@@ -19,7 +19,7 @@ const archive = fs.readFileSync('episodes/srw-oe/ep005.md', 'utf8');
 const scene = bySlug.get('srw-oe-ep5-chlopiec-z-planety-zi');
 const episode = bySlug.get('srw-oe-ep5');
 const characters = ['van-flyheight', 'fiona-elisi-linette', 'zeke', 'irvine', 'moonbay', 'viola', 'pilot-zoida'];
-const machines = ['shield-liger', 'command-wolf-black-upgraded', 'gustav-moonbay-special', 'molga', 'redler'];
+const machines = ['shield-liger', 'command-wolf-black-upgraded', 'gustav-moonbay-special', 'molga', 'redler', 'redler-viola'];
 const stages = ['Chłopiec z planety Zi', 'Pustkowie', 'Wartość Organoida', 'Bandyci',
   'Przebudzenie Shield Ligera', 'Odwrót bandytów', 'Pustkowie — po bitwie', 'Wspólny wymarsz'];
 
@@ -55,7 +55,7 @@ test('obsada 5-3: pełne załogi i siedem postaci, Zeke bez zmyślonego profilu 
     'shield-liger': ['van-flyheight', 'fiona-elisi-linette'],
     'command-wolf-black-upgraded': ['irvine'],
     'gustav-moonbay-special': ['moonbay'],
-    molga: ['pilot-zoida'], redler: ['pilot-zoida', 'viola'],
+    molga: ['pilot-zoida'], redler: ['pilot-zoida'], 'redler-viola': ['viola'],
   };
   for (const [slug, crew] of Object.entries(crews)) {
     assert.deepEqual(bySlug.get(slug).piloci, crew);
@@ -75,11 +75,11 @@ test('obsada 5-3: pełne załogi i siedem postaci, Zeke bez zmyślonego profilu 
   assert.doesNotMatch(bySlug.get('zeke').body, /## Parametry|Pula SP|Komendy Ducha/);
 });
 
-test('pełne sześć profili uzbrojenia: Redler i Redler Violi na jednej stronie, bez uśredniania', () => {
+test('pełne sześć profili uzbrojenia: osobne malowania Redlera, bez uśredniania', () => {
   const names = {
     'command-wolf-black-upgraded': ['Command Wolf (Command Wolf/Black/Upgraded)'],
     'gustav-moonbay-special': ['Gustav MS (Gustav/Moonbay Special)'],
-    molga: ['Molga'], redler: ['Redler', 'Redler (Redler (Viola))'], 'shield-liger': ['Shield Liger'],
+    molga: ['Molga'], redler: ['Redler'], 'redler-viola': ['Redler (Redler (Viola))'], 'shield-liger': ['Shield Liger'],
   };
   for (const [slug, profiles] of Object.entries(names)) {
     const p = bySlug.get(slug);
@@ -93,12 +93,18 @@ test('pełne sześć profili uzbrojenia: Redler i Redler Violi na jednej stronie
     }
   }
   const redler = bySlug.get('redler');
-  assert.equal(pages.filter((p) => p.typ === 'mech' && p.tytul.startsWith('Redler')).length, 1);
-  assert.deepEqual(stronyUczestnika('Redler (Viola)', 'srw-oe', pages, { typ: 'mech' }).map((p) => p.slug), ['redler']);
-  assert.match(redler.body, /## Parametry — Pilot Zoida/);
-  assert.match(redler.body, /## Parametry — Viola/);
+  assert.equal(pages.filter((p) => p.typ === 'mech' && p.tytul.startsWith('Redler')).length, 2);
+  assert.deepEqual(stronyUczestnika('Redler (Viola)', 'srw-oe', pages, { typ: 'mech' }).map((p) => p.slug), ['redler-viola']);
+  const viola = bySlug.get('redler-viola');
+  assert.equal(redler.w_gre_dodatkowe, undefined);
+  assert.equal(viola.w_gre_dodatkowe, undefined);
+  assert.deepEqual(bySlug.get('viola').mechy, ['redler-viola']);
+  assert.deepEqual(bySlug.get('pilot-zoida').mechy, ['molga', 'redler']);
+  assert.match(redler.body, /\[\[redler-viola\|/);
+  assert.match(viola.body, /\[\[redler\|/);
+  assert.match(viola.body, /inne malowanie/);
   assert.match(JSON.parse(redler.w_gre['srw-oe']).dane, /1200/);
-  assert.match(JSON.parse(redler.w_gre_dodatkowe[0]).dane, /2400/);
+  assert.match(JSON.parse(viola.w_gre['srw-oe']).dane, /2400/);
   assert.match(bySlug.get('shield-liger').body, /Fuzja z Org\./);
   assert.match(bySlug.get('gustav-moonbay-special').body, /Zaopatrzenie EN/);
 });

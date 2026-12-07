@@ -138,7 +138,7 @@ test('maszyny bez podanej klasy świadomie nie dostają tagu rodzaju jednostki',
     'braver', 'command-wolf-black-upgraded', 'cybird', 'cybuster', 'daljan', 'enh-layzner', 'enkidu', 'exart', 'gandoppler',
     'gawain', 'goshogun-robo', 'guntank', 'insector',
     'invader-air', 'invader-ground', 'keroro-jet', 'keroro-robo-mk-ii', 'l-gaim', 'metal-beast-muszla', 'molga',
-    'nekton-assault', 'nekton-creek', 'nekton-hauser', 'novel-d-sserd', 'real-pg-gundam', 'redler', 'rvf-25-messiah-battroid', 'shalbandes', 'shield-liger',
+    'nekton-assault', 'nekton-creek', 'nekton-hauser', 'novel-d-sserd', 'real-pg-gundam', 'redler', 'redler-viola', 'rvf-25-messiah-battroid', 'shalbandes', 'shield-liger',
     'vasage', 'vf-25f-messiah-battroid', 'vf-25g-messiah-battroid', 'zordo-xx',
   ]);
 });

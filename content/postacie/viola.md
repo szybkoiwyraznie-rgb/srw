@@ -5,14 +5,14 @@ tytul: Viola
 rola: antagonista
 seria: zoids-chaotic-century
 gry: [srw-oe]
-mechy: [redler]
+mechy: [redler-viola]
 pochodzenie: skrypt
 tagi: [antagonista, zoids, planeta-zi]
 utworzono: 2026-12-01
 ---
 {{skrypt gra=srw-oe
 
-Przywódczyni napastników spotkanych na pustkowiach [[planeta-zi|Zi]], pilotująca [[redler|Redlera]]. W [[srw-oe-ep5-chlopiec-z-planety-zi|starciu z Vanem]] zauważa rzadkiego srebrnego [[zeke|Zeke’a]] i rozkazuje swoim [[pilot-zoida|pilotom Zoidów]] go zabrać.
+Przywódczyni napastników spotkanych na pustkowiach [[planeta-zi|Zi]], pilotująca [[redler-viola|Redlera]]. W [[srw-oe-ep5-chlopiec-z-planety-zi|starciu z Vanem]] zauważa rzadkiego srebrnego [[zeke|Zeke’a]] i rozkazuje swoim [[pilot-zoida|pilotom Zoidów]] go zabrać.
 
 Gdy [[organoid|Organoid]] ożywia [[shield-liger|Shield Ligera]], napad przeradza się w walkę. Viola uznaje, że przeciwnik nie jest zwykłym Zoidem, i nakazuje odwrót. Nie zostaje w tej bitwie sojuszniczką Vana.
 }}

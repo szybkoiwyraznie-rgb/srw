@@ -14,7 +14,7 @@ utworzono: 2026-12-01
 ---
 {{skrypt gra=srw-oe
 
-Opowieść o metalicznych formach życia z [[planeta-zi|planety Zi]], wykorzystywanych jako broń w wojnie Imperium z Republiką. [[srw-oe-ep5-chlopiec-z-planety-zi|Początek podróży]] przedstawia [[van-flyheight|Vana Flyheighta]], [[fiona-elisi-linette|Fionę Elisi Linette]], [[zeke|Zeke’a]], [[irvine|Irvine’a]] i [[moonbay|Moonbay]], którym zagraża [[viola|Viola]]. [[pilot-zoida|Piloci bandytów]] prowadzą [[molga|Molgi]] i [[redler|Redlery]]; podróżni dysponują [[shield-liger|Shield Ligerem]], [[command-wolf-black-upgraded|Command Wolfem]] i [[gustav-moonbay-special|Gustavem]]. Tajemnicza zdolność [[organoid|Organoida]] ożywia zniszczonego Zoida.
+Opowieść o metalicznych formach życia z [[planeta-zi|planety Zi]], wykorzystywanych jako broń w wojnie Imperium z Republiką. [[srw-oe-ep5-chlopiec-z-planety-zi|Początek podróży]] przedstawia [[van-flyheight|Vana Flyheighta]], [[fiona-elisi-linette|Fionę Elisi Linette]], [[zeke|Zeke’a]], [[irvine|Irvine’a]] i [[moonbay|Moonbay]], którym zagraża [[viola|Viola]]. [[pilot-zoida|Piloci bandytów]] prowadzą [[molga|Molgi]] i [[redler|Redlery]] oraz [[redler-viola|osobno malowany Redler Violi]]; podróżni dysponują [[shield-liger|Shield Ligerem]], [[command-wolf-black-upgraded|Command Wolfem]] i [[gustav-moonbay-special|Gustavem]]. Tajemnicza zdolność [[organoid|Organoida]] ożywia zniszczonego Zoida.
 }}
 
 {{zrodlo gra=wspolne

@@ -1,5 +1,9 @@
 # Co nowego
 
+## 2026-12-01 22:42
+
+- [[redler|Redler szeregowych bandytów]] i [[redler-viola|Redler Violi]] różnią się malowaniem. Maszyna [[viola|Violi]] ma też silniejsze uzbrojenie i dalszy zasięg ostrza laserowego niż [[zoidy|Zoidy]] [[pilot-zoida|jej podwładnych]].
+
 ## 2026-12-01 22:41
 
 - W [[srw-oe-ep5-chlopiec-z-planety-zi|„Chłopcu z planety Zi”]] [[zeke|Zeke]] ożywia [[shield-liger|Shield Ligera]], a [[van-flyheight|Van]] z [[fiona-elisi-linette|Fioną]] odpierają bandytów [[viola|Violi]]. [[irvine|Irvine]] i [[moonbay|Moonbay]] pomagają, choć spierają się z chłopcem o cennego [[organoid|Organoida]]. Decyzja o podróży chroni wioskę przed kolejnym napadem.

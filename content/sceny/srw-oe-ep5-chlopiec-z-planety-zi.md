@@ -6,7 +6,7 @@ epizod: srw-oe-ep5
 numer_sceny: "5-3"
 streszczenie: Zeke ożywia wrak Shield Ligera, pozwalając Vanowi odeprzeć bandytów Violi. Spotkanie z Irvine’em i Moonbay prowadzi do decyzji o wspólnej podróży, bez sprowadzania zagrożenia do wioski.
 postacie: [van-flyheight, fiona-elisi-linette, zeke, irvine, moonbay, viola, pilot-zoida]
-mechy: [shield-liger, command-wolf-black-upgraded, gustav-moonbay-special, molga, redler]
+mechy: [shield-liger, command-wolf-black-upgraded, gustav-moonbay-special, molga, redler, redler-viola]
 pojecia: [planeta-zi, zoidy, organoid]
 pochodzenie: skrypt
 zrodla:
