@@ -172,7 +172,7 @@ test('filtr listy scen zawęża po maszynie, postaci i serii obsady', () => {
   assert.deepEqual(sceny(renderListe('scena', { seria: 'matchless-raijin-oh' })),
     ['srw-oe-ep1-trening-klasy-obrony', 'srw-oe-ep1-szalejacy-labor-powraca', 'srw-oe-ep2-grozba-pod-ziemia', 'srw-oe-ep2-klasa-obrony-leci-w-kosmos',
       'srw-oe-ep3-skradajacy-sie-cien', 'srw-oe-ep3-kryjowka-piratow', 'srw-oe-ep4-szpony-invaderow', 'srw-oe-ep4-przybysz-z-innego-czasu', 'srw-oe-ep5-brama-warp', 'srw-oe-ep5-viral-zwierzoczlowiek']);
-  assert.equal(sceny(renderListe('scena', { gra: 'srw-oe' })).length, 29, 'sceny OE obejmują także misję 5-2');
+  assert.equal(sceny(renderListe('scena', { gra: 'srw-oe' })).length, 30, 'sceny OE obejmują także misję 5-3');
 
   const epizody = (html) => [...new Set([...html.matchAll(/href="#\/epizod\/([^"]+)"/g)].map((m) => m[1]))];
   assert.deepEqual(epizody(renderListe('epizod', { mech: 'raijin-oh' })), ['srw-oe-ep1', 'srw-oe-ep2', 'srw-oe-ep4']);
@@ -204,7 +204,7 @@ test('sceny: grupują się najpierw po grze w domyślnie zwiniętych details', (
   const grupy = [...html.matchAll(/<details class="grupa-scen-gry">([\s\S]*?)<\/details>/g)].map((m) => m[1]);
   assert.equal(grupy.length, 2, 'dwie gry mają osobne grupy');
   assert.doesNotMatch(html, /<details class="grupa-scen-gry"[^>]*open/);
-  assert.match(grupy[0], /Super Robot Wars OE[\s\S]*(29 scen)/, 'pierwsza jest gra z pierwszymi scenami');
+  assert.match(grupy[0], /Super Robot Wars OE[\s\S]*(30 scen)/, 'pierwsza jest gra z pierwszymi scenami');
   assert.match(grupy[1], /Super Robot Wars Y[\s\S]*\(4 sceny\)/, 'druga jest gra z nowymi scenami');
   assert.match(grupy[0], /href="#\/epizod\/srw-oe-ep1"/, 'rozwinięta grupa pokazuje epizod');
   assert.match(grupy[0], /href="#\/scena\/srw-oe-ep1-szalejacy-prototyp-labora"/, 'rozwinięta grupa pokazuje scenę');

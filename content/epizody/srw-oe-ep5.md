@@ -5,12 +5,16 @@ tytul: Epizod 5
 gra: srw-oe
 numer: 5
 skrypt: episodes/srw-oe/ep005.md
-postacie: [simon, kamina, yoko, boota, seishiro, himari-yaegaki, viral, mucus, bright-noa, mirai-yashima, noa-izumi, kei, shinobu-fujiwara, koji-kabuto, kiichi-goto, oscar-dublin, fraw-bow, maria-shiratori, hiroshi-takamori, jeffrey-wilder, mina-roshan, ram-hoa, catherine-glass, monica-lang, bobby-margot, alan-igor, suol, remy-shimada, killy-gagley, shingo-hojo, alto-saotome, luca-angeloni, setsuna-f-seiei, ryo-shiba, masato-shikibu, sara-yuki, michael-blanc, asuma-shinohara, akira-imamura, koji-hoshiyama, jin-hyuga, asuka-tsukishiro, tsutomu-kojima, aiko-shimada, kirara-haruno, miki-mano, isao-ota, kanuka-clancy, seitaro-sakaki, shigeo-shiba, mikiyasu-shinshi, hiromi-yamazaki, albatro-null-eiji-asuka, hayato-kobayashi, michel-ninorich, shiro-amada, karen-joshua, amuro-ray, sayla-mass, kai-shiden, vasage-postac]
-mechy: [gurren-lagann, exart, white-base, enkidu, nekton-assault, nekton-creek, vasage, final-dancouga, goshogun-robo, gundam-exia, macross-quarter, vf-25f-messiah, mucus-gate-s, nekton-hauser]
-pojecia: [connect-force, stacja-mars, brama-warp, ark-ship, lordgenome, shinoda, klasa-obrony-ziemi, sily-kolonii, earth-federation]
-serie: [tengen-toppa-gurren-lagann, super-robot-wars-original, mobile-suit-gundam-1979, super-beast-machine-god-dancouga, mobile-police-patlabor, getter-robo-armageddon, mazinger-edition-z-the-impact, matchless-raijin-oh, macross-frontier, goshogun, mobile-suit-gundam-00, blue-comet-spt-layzner, mobile-suit-gundam-08th-ms-team]
+postacie: [simon, kamina, yoko, boota, seishiro, himari-yaegaki, viral, mucus, bright-noa, mirai-yashima, noa-izumi, kei, shinobu-fujiwara, koji-kabuto, kiichi-goto, oscar-dublin, fraw-bow, maria-shiratori, hiroshi-takamori, jeffrey-wilder, mina-roshan, ram-hoa, catherine-glass, monica-lang, bobby-margot, alan-igor, suol, remy-shimada, killy-gagley, shingo-hojo, alto-saotome, luca-angeloni, setsuna-f-seiei, ryo-shiba, masato-shikibu, sara-yuki, michael-blanc, asuma-shinohara, akira-imamura, koji-hoshiyama, jin-hyuga, asuka-tsukishiro, tsutomu-kojima, aiko-shimada, kirara-haruno, miki-mano, isao-ota, kanuka-clancy, seitaro-sakaki, shigeo-shiba, mikiyasu-shinshi, hiromi-yamazaki, albatro-null-eiji-asuka, hayato-kobayashi, michel-ninorich, shiro-amada, karen-joshua, amuro-ray, sayla-mass, kai-shiden, vasage-postac, van-flyheight, fiona-elisi-linette, zeke, irvine, moonbay, viola, pilot-zoida]
+mechy: [gurren-lagann, exart, white-base, enkidu, nekton-assault, nekton-creek, vasage, final-dancouga, goshogun-robo, gundam-exia, macross-quarter, vf-25f-messiah, mucus-gate-s, nekton-hauser, shield-liger, command-wolf-black-upgraded, gustav-moonbay-special, molga, redler]
+pojecia: [connect-force, stacja-mars, brama-warp, ark-ship, lordgenome, shinoda, klasa-obrony-ziemi, sily-kolonii, earth-federation, planeta-zi, zoidy, organoid]
+serie: [tengen-toppa-gurren-lagann, super-robot-wars-original, mobile-suit-gundam-1979, super-beast-machine-god-dancouga, mobile-police-patlabor, getter-robo-armageddon, mazinger-edition-z-the-impact, matchless-raijin-oh, macross-frontier, goshogun, mobile-suit-gundam-00, blue-comet-spt-layzner, mobile-suit-gundam-08th-ms-team, zoids-chaotic-century]
 pochodzenie: skrypt
 zrodla:
+  - https://zoids.fandom.com/wiki/Zoids:_Chaotic_Century_Episode_1
+  - https://zoids.fandom.com/wiki/Zoids:_Chaotic_Century_Episode_2
+  - https://zoids.fandom.com/wiki/Zoids:_Chaotic_Century_Episode_3
+  - https://zoids.fandom.com/wiki/Zoids:_Chaotic_Century_Episode_5
   - https://gurrenlagann.fandom.com/wiki/Episode_21
   - https://gurrenlagann.fandom.com/wiki/Episode_15
   - https://en.wikipedia.org/wiki/List_of_Gurren_Lagann_episodes
@@ -18,7 +22,7 @@ zrodla:
   - https://gurrenlagann.fandom.com/wiki/Viral
   - https://en.wikipedia.org/wiki/Gurren_Lagann
   - https://akurasu.net/wiki/Units_List/Banpresto_Originals
-tagi: [srw-oe, connect, tengen-toppa, mucus, macross, gundam-1979]
+tagi: [srw-oe, connect, tengen-toppa, mucus, macross, gundam-1979, zoids, planeta-zi]
 utworzono: 2026-11-27
 ---
 {{skrypt gra=srw-oe
@@ -45,6 +49,14 @@ Wyczerpany Vasage zasypia. Seishiro wyjaśnia Himari, że nikt w Connect dotąd 
 
 Przy pożegnaniu [[yoko|Yoko]] ogłasza, że na prośbę [[shinoda|Shinody]] została kosmiczną wychowawczynią [[klasa-obrony-ziemi|Klasy Obrony Ziemi]]. [[albatro-null-eiji-asuka|Eiji]] mówi o nabytym przekonaniu, że Ziemianie i Gradosjanie mogą się porozumieć. Bright zarządza mocowanie White Base do Ark Shipu; Macross Quarter jest już gotowy. Rozpoczyna się podejście do bramy, rozwijanie antypola i pierścieni warp — bez pokazania przybycia do Frontier.
 
+### [[srw-oe-ep5-chlopiec-z-planety-zi|Misja 3: Chłopiec z planety Zi]]
+
+Na odległej [[planeta-zi|planecie Zi]], zamieszkanej przez metaliczne [[zoidy|Zoidy]], [[moonbay|Moonbay]] i jej ochroniarz [[irvine|Irvine]] spotykają [[van-flyheight|Vana]], [[fiona-elisi-linette|Fionę]] i [[zeke|Zeke’a]]. Van opowiada o znalezieniu dziewczyny i srebrnego Zoida w kapsule w ruinach. Fiona pamięta tylko imię, a Irvine rozpoznaje w Zeke’u cennego [[organoid|Organoida]] i chce go przejąć.
+
+[[viola|Viola]] napada na grupę, chcąc zdobyć Zeke’a. Organoid ożywia wrak [[shield-liger|Shield Ligera]], a Van po raz pierwszy zasiada za sterami Zoida, z Fioną u boku. Nie godzi się oddać przyjaciela w zamian za pomoc Irvine’a. Po walce Viola zarządza odwrót; zwycięstwo nie usuwa ryzyka następnego napadu.
+
+Irvine i Moonbay przekonują Vana, że powrót z Zekiem i Shield Ligerem sprowadziłby bandytów na jego wioskę. Przewoźniczka proponuje mu pracę ochroniarza. Chłopiec zamierza tylko pożegnać siostrę, zostawiając Zoidy poza osadą, a Fiona odmawia rozstania z przyjaciółmi. Grupa przygotowuje się do wspólnej podróży. Nie dochodzi jeszcze do spotkania z Connect Force.
+
 ## Wątki fabularne
 
 | Motyw w epizodzie | Źródło | Odcinek w źródle | Różnice |
@@ -64,6 +76,12 @@ Przy pożegnaniu [[yoko|Yoko]] ogłasza, że na prośbę [[shinoda|Shinody]] zos
 | Opóźnienie wyprawy i odrębna rola Exii | [[srw-oe\|Super Robot Wars OE]] | n/d | Connect czeka kilka dni; nadchodzą obrońcy bramy, a Exia ma chronić ziemski oddział, nie lecieć z Connect Force. |
 | Yoko wychowawczynią Klasy Obrony | [[tengen-toppa-gurren-lagann\|Tengen Toppa Gurren Lagann]] | odc. 21 „You Are Someone Who Ought to Survive” | Zamiast pracy pod imieniem Yomako w innej szkole Yoko opiekuje się Klasą Obrony Ziemi w kosmosie na prośbę Shinody. |
 | Mocowanie okrętów do Ark Shipu | [[srw-oe\|Super Robot Wars OE]] | n/d | Macross Quarter jest gotowy, White Base otrzymuje rozkaz mocowania. Ark Ship podchodzi do bramy; dotarcie do Frontier nie jest jeszcze pokazane. |
+| Odległy świat metalicznych form życia | [[srw-oe\|Super Robot Wars OE]] | n/d | Zi ma własny konflikt Imperium z Republiką; nie pada potwierdzenie spotkania z wyprawą Connect. |
+| Ożywienie Shield Ligera przez Zeke’a | [[zoids-chaotic-century\|Zoids: Chaotic Century]] | odc. 1 „The Boy From Planet Zi” | Przebudzenie wraku następuje już przy obecnych Fionie, Irvine’ie i Moonbay. |
+| Fiona nie pamięta przeszłości, a bandyci chcą Organoida | [[zoids-chaotic-century\|Zoids: Chaotic Century]] | odc. 2 „The Mysterious Fiona” | Zagrożenie wioski zostaje omówione przed powrotem; nie dochodzi tu do serialowego napadu na osadę. |
+| Irvine chce przejąć Zeke’a | [[zoids-chaotic-century\|Zoids: Chaotic Century]] | odc. 3 „Memory” | Próba zawłaszczenia towarzyszy od razu pierwszemu spotkaniu, bez osobnego epizodu w fortecy. |
+| Moonbay, Gustav i praca ochroniarza | [[zoids-chaotic-century\|Zoids: Chaotic Century]] | odc. 5 „Sleeper Trap” | Przewoźniczka jest obecna przy przebudzeniu Shield Ligera i proponuje zatrudnienie po walce z bandytami. |
+| Wybór wspólnej podróży | [[srw-oe\|Super Robot Wars OE]] | n/d | Fiona chce iść z przyjaciółmi; Van ma pożegnać siostrę, a Zoidy zostać poza wioską. |
 
 ## Komentarz
 
@@ -74,6 +92,8 @@ Najważniejsze ujawnienie dotyczy Vasage: za sprawnością technicznej infrastru
 Druga walka odwraca sytuację na dwóch poziomach: pakt z siłami kolonii daje Connect niespodziewanego obrońcę, lecz to Vasage przerywa impas wynikający z regeneracji Enkidu i napływu Mucus. Cena ratunku dotyka całej wyprawy, bo energia przygotowana do podróży zostaje zużyta w walce. Dalsza pomoc Federacji i kolonii pozwala obsadzić bramę, ale Setsuna otrzymuje odrębne zadanie na Ziemi. Sojusz nie oznacza wcielenia każdego sprzymierzeńca do jednego oddziału.
 
 Nowa rola Yoko odpowiada cywilnemu charakterowi części załóg. Obok spraw wojskowych wyprawa wymaga opieki nad uczniami i miejsca dla ludzi o odmiennych zwyczajach. Himari tymczasem staje przed zadaniem, którego doświadczeni członkowie Connect dotąd nie wykonali: próbą świadomej rozmowy z Vasage. Jego głos nie jest jeszcze dla niej w pełni zrozumiały.
+
+Trzecia misja przenosi uwagę na Zi, ale nie pokazuje przybycia tam wyprawy Connect. Na pustkowiu rozgrywa się mniejszy odpowiednik sporu o siłę i więź z żywą istotą: Van odmawia potraktowania Zeke’a jako zapłaty, podczas gdy Irvine dostrzega jego cenę i ryzyko. Moonbay zapewnia praktyczną drogę odejścia z wioski. Wybór podróży nie oznacza jeszcze rozwiązania amnezji Fiony ani pełnego zaufania między wszystkimi towarzyszami.
 
 }}
 
@@ -89,4 +109,15 @@ Vasage i Exart należą do oryginalnych jednostek *Super Robot Wars Operation Ex
 {{zrodlo gra=wspolne
 
 Nieśmiertelne ciało Virala ma odpowiednik w **odcinku 15 „I Will Head Towards Tomorrow”**, w którym Lordgenome potwierdza swój dar. Tutaj ujawnienie wiąże się z regeneracją Enkidu dzięki Mucus, przy nadal obecnym Kaminie. Nauczycielska rola Yoko nawiązuje do **odcinka 21 „You Are Someone Who Ought to Survive”**, gdzie pracuje ona pod imieniem Yomako; w wyprawie Connect zostaje natomiast wychowawczynią Klasy Obrony Ziemi na prośbę Shinody ([Gurren Lagann Wiki, *Episode 15*](https://gurrenlagann.fandom.com/wiki/Episode_15); [Gurren Lagann Wiki, *Episode 21*](https://gurrenlagann.fandom.com/wiki/Episode_21); sprawdzono 2026-12-01).
+}}
+
+{{zrodlo gra=wspolne
+
+## Początek podróży na Zi
+
+Wydarzenia z tej sceny — odnowienie wraku przez Zeke’a i pierwsze zwycięstwo Vana — nawiązują do **odcinka 1 „The Boy From Planet Zi”** serialu [[zoids-chaotic-century|*Zoids: Chaotic Century*]]. W anime połączony ze Shield Ligerem Organoid odpiera napastników, a dopiero potem Van znajduje Fionę. Tutaj dziewczyna zna już chłopca, a przy odnowieniu Zoida obecni są także Irvine i Moonbay ([Zoids Wiki, *Episode 1*](https://zoids.fandom.com/wiki/Zoids:_Chaotic_Century_Episode_1); sprawdzono 2026-12-01).
+
+Niepamięć Fiony, pogoń za Zekiem i decyzja o odejściu dla ochrony wioski odpowiadają motywom **odcinka 2 „The Mysterious Fiona”**. Tutaj ryzyko dla mieszkańców zostaje omówione jeszcze na pustkowiu, a Van planuje wejść do wioski bez Zoidów; nie dochodzi do serialowego napadu na osadę ([Zoids Wiki, *Episode 2*](https://zoids.fandom.com/wiki/Zoids:_Chaotic_Century_Episode_2); sprawdzono 2026-12-01).
+
+Chęć przejęcia Organoida przez Irvine’a prowadzi do **odcinka 3 „Memory”**, gdzie najemnik także próbuje odebrać Zeke’a Vanowi. Natomiast spotkanie z przewoźniczką na Gustavie oraz propozycja pracy ochroniarza mają odpowiednik w **odcinku 5 „Sleeper Trap”**. Tutaj te relacje zawiązują się w jednej potyczce, już przy pierwszej walce Vana, a zatrudnienie nie wynika z utraty ładunku Moonbay ([Zoids Wiki, *Episode 3*](https://zoids.fandom.com/wiki/Zoids:_Chaotic_Century_Episode_3); [Zoids Wiki, *Episode 5*](https://zoids.fandom.com/wiki/Zoids:_Chaotic_Century_Episode_5); sprawdzono 2026-12-01).
 }}

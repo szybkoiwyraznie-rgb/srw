@@ -29,7 +29,7 @@ test('oryginał OE_5_2 pozostaje bajt w bajt, a archiwum zachowuje obie misje', 
   const first = fs.readFileSync('dostawy/srw-oe/dostawa_5_1.txt', 'utf8').replace(/\r\n/g, '\n')
     .split('---\nSKRYPT\n---\n')[1].split('\n---\nUCZESTNICY\n---')[0]
     .replace(/^#### Dialogi warunkowe[^\n]*\n\n?/gm, '').trim();
-  assert.equal(archive, `# Super Robot Wars OE — Epizod 5\n\n---\n\n${first}\n\n---\n\n${delivered}\n\n---\n`);
+  assert.ok(archive.startsWith(`# Super Robot Wars OE — Epizod 5\n\n---\n\n${first}\n\n---\n\n${delivered}\n\n---\n`), 'obie misje pozostają niezmienionym początkiem archiwum');
   assert.equal(episode.skrypt, 'episodes/srw-oe/ep005.md');
   assert.equal(scene.numer_sceny, '5-2');
   assert.equal(scene.epizod, episode.slug);
@@ -131,7 +131,7 @@ test('wątki 5-2 zachowują kolejność ujawnień i udokumentowane odniesienia d
     .filter((l) => l.startsWith('| ')).slice(1).map((l) => l.split('|')[1].trim());
   const nowe = motywy(scene.body, '## Wątki w scenie');
   assert.equal(nowe.length, 8);
-  assert.deepEqual(motywy(episode.body, '## Wątki fabularne').slice(-nowe.length), nowe);
+  assert.deepEqual(motywy(episode.body, '## Wątki fabularne').slice(7, 7 + nowe.length), nowe);
   for (const [episodeNumber, title] of [[15, 'I Will Head Towards Tomorrow'], [21, 'You Are Someone Who Ought to Survive']]) {
     const url = `https://gurrenlagann.fandom.com/wiki/Episode_${episodeNumber}`;
     assert.ok(scene.zrodla.includes(url));

@@ -1,5 +1,10 @@
 # Co nowego
 
+## 2026-12-01 22:41
+
+- W [[srw-oe-ep5-chlopiec-z-planety-zi|„Chłopcu z planety Zi”]] [[zeke|Zeke]] ożywia [[shield-liger|Shield Ligera]], a [[van-flyheight|Van]] z [[fiona-elisi-linette|Fioną]] odpierają bandytów [[viola|Violi]]. [[irvine|Irvine]] i [[moonbay|Moonbay]] pomagają, choć spierają się z chłopcem o cennego [[organoid|Organoida]]. Decyzja o podróży chroni wioskę przed kolejnym napadem.
+- Początek [[zoids-chaotic-century|Zoids: Chaotic Century]] w [[srw-oe-ep5|epizodzie 5]]: metaliczne [[zoidy|Zoidy]] z [[planeta-zi|Zi]], [[command-wolf-black-upgraded|Command Wolf Irvine’a]], [[gustav-moonbay-special|Gustav Moonbay]] oraz [[molga|Molgi]] i [[redler|Redlery]] z załogą [[pilot-zoida|bandytów]].
+
 ## 2026-12-01 22:40
 
 - W [[srw-oe-ep5-viral-zwierzoczlowiek|„Viralu, zwierzoczłowieku”]] [[gundam-exia|Exia]] [[setsuna-f-seiei|Setsuny]] wspiera obronę bramy na mocy paktu. [[viral|Viral]] ujawnia dar nieśmiertelności od [[lordgenome|Lordgenome’a]], a [[enkidu|Enkidu]] regeneruje się dzięki [[mucus|Mucus]]. Dopiero wielkie wyładowanie [[vasage|Vasage]] zmusza rój do odwrotu, kosztem opóźnienia podróży.

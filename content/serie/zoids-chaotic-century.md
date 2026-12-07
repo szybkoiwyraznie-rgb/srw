@@ -1,0 +1,23 @@
+---
+typ: seria
+slug: zoids-chaotic-century
+tytul: "Zoids: Chaotic Century"
+gry: [srw-oe]
+rodzaj: tv
+rok: 1999
+odcinki: 67
+pochodzenie: skrypt
+zrodla:
+  - https://en.wikipedia.org/wiki/Zoids:_Chaotic_Century
+tagi: [zoids, serial-tv]
+utworzono: 2026-12-01
+---
+{{skrypt gra=srw-oe
+
+Opowieść o metalicznych formach życia z [[planeta-zi|planety Zi]], wykorzystywanych jako broń w wojnie Imperium z Republiką. [[srw-oe-ep5-chlopiec-z-planety-zi|Początek podróży]] przedstawia [[van-flyheight|Vana Flyheighta]], [[fiona-elisi-linette|Fionę Elisi Linette]], [[zeke|Zeke’a]], [[irvine|Irvine’a]] i [[moonbay|Moonbay]], którym zagraża [[viola|Viola]]. [[pilot-zoida|Piloci bandytów]] prowadzą [[molga|Molgi]] i [[redler|Redlery]]; podróżni dysponują [[shield-liger|Shield Ligerem]], [[command-wolf-black-upgraded|Command Wolfem]] i [[gustav-moonbay-special|Gustavem]]. Tajemnicza zdolność [[organoid|Organoida]] ożywia zniszczonego Zoida.
+}}
+
+{{zrodlo gra=wspolne
+
+*Zoids: Chaotic Century* (ゾイド -ZOIDS-) to serial studia Xebec w reżyserii Takao Kato, oparty na modelarskiej marce TOMY. Japońska emisja trwała od 4 września 1999 do 23 grudnia 2000 roku i obejmowała 67 odcinków ([Wikipedia, *Zoids: Chaotic Century*](https://en.wikipedia.org/wiki/Zoids:_Chaotic_Century); sprawdzono 2026-12-01).
+}}
