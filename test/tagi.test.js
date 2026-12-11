@@ -61,6 +61,7 @@ const TAG_SERII = {
   'goshogun': 'goshogun',
   'code-geass': 'code-geass',
   'heavy-metal-l-gaim': 'l-gaim',
+  'zoids-chaotic-century': 'zoids',
 };
 
 test('pole kategoria zniknęło z całej bazy', () => {
@@ -130,14 +131,14 @@ test('maszyny bez podanej klasy świadomie nie dostają tagu rodzaju jednostki',
     .map((s) => s.slug)
     .sort();
   // Heavy Metale z L-Gaima (bat-shu, l-gaim, novel-d-sserd) i Knightmare Frame z Code Geass
-  // (gawain) to — jak SPT Layznera — klasy własne serii, nie klasa z katalogu OE.
+  // (gawain), a także Zoidy z Zi, mają klasy własne serii, nie klasę z katalogu OE.
   assert.deepEqual(bezKlasy, [
     'bat-shu', 'bolt-robo-anti-air', 'bolt-robo-long-range', 'bolt-robo-melee', 'bolt-robo-standard',
     // SPT Layznera to maszyny własne serii, nie klasa z katalogu OE.
-    'braver', 'cybird', 'cybuster', 'daljan', 'enh-layzner', 'enkidu', 'exart', 'gandoppler',
+    'braver', 'command-wolf-black-upgraded', 'cybird', 'cybuster', 'daljan', 'enh-layzner', 'enkidu', 'exart', 'gandoppler',
     'gawain', 'goshogun-robo', 'guntank', 'insector',
-    'invader-air', 'invader-ground', 'keroro-jet', 'keroro-robo-mk-ii', 'l-gaim', 'metal-beast-muszla',
-    'nekton-assault', 'nekton-creek', 'novel-d-sserd', 'real-pg-gundam', 'rvf-25-messiah-battroid', 'shalbandes',
+    'invader-air', 'invader-ground', 'keroro-jet', 'keroro-robo-mk-ii', 'l-gaim', 'metal-beast-muszla', 'molga',
+    'nekton-assault', 'nekton-creek', 'nekton-hauser', 'novel-d-sserd', 'real-pg-gundam', 'redler', 'redler-viola', 'rvf-25-messiah-battroid', 'shalbandes', 'shield-liger',
     'vasage', 'vf-25f-messiah-battroid', 'vf-25g-messiah-battroid', 'zordo-xx',
   ]);
 });

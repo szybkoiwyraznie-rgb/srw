@@ -22,6 +22,8 @@ Wraz z [[wing-gundam-zero-nb|Wing Zero NB]] niszczy obserwatorium, którego bron
 
 Uzbrojenie obejmuje działko Vulcan GN, szablę wiązkową GN, GN Sword w trybie karabinu i w walce wręcz oraz ataki Trans-Am: seria przebić razi wszystkich wrogów w zasięgu i pozwala po niej ruszyć o dwa pola, a zwykły Trans-Am umożliwia po ataku odskok na resztę ruchu. Maszyna ma blok tarczą i odnawianie EN w każdej turze.
 
+
+Podczas [[srw-oe-ep5-viral-zwierzoczlowiek|natarcia Virala na bramę warp]] Exia wchodzi do walki po stronie [[connect-force|Connect]], zaskakując przeciwnika szybkością i siłą. [[setsuna-f-seiei|Setsuna]] realizuje pakt o obronie bazy i przybywa przed terminem. Po odparciu wroga Exia nie zostaje bezpośrednio włączona do Connect Force, lecz ma chronić ziemski oddział organizacji; nie towarzyszy więc wyprawie do układu Frontier.
 }}
 
 {{zrodlo gra=wspolne

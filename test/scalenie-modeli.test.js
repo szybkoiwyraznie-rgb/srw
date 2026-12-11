@@ -71,7 +71,7 @@ test('Dom jest jednym wpisem z parametrami Black Tri-Stars i Żołnierza Zeonu',
 });
 
 test('modele różniące się kolorem albo uzbrojeniem zostają osobnymi stronami', () => {
-  const osobne = ['gelgoog', 'gelgoog-char', 'zaku-ii-char',
+  const osobne = ['gelgoog', 'gelgoog-char', 'zaku-ii-char', 'redler', 'redler-viola',
     'bolt-robo-standard', 'bolt-robo-melee', 'bolt-robo-long-range', 'bolt-robo-anti-air',
     'kampfer-bazooka', 'kampfer-high-mobility'];
   for (const slug of osobne) {

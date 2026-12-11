@@ -1,0 +1,15 @@
+---
+typ: pojecie
+slug: zoidy
+tytul: Zoidy
+gry: [srw-oe]
+pochodzenie: skrypt
+tagi: [technologia, zoids]
+utworzono: 2026-12-01
+---
+{{skrypt gra=srw-oe
+
+Metaliczne formy życia z [[planeta-zi|planety Zi]], obdarzone własną wolą walki i ogromną siłą bojową. Podczas wojny Imperium z Republiką służyły jako najpotężniejsza broń. Nie są wyłącznie bezwolnymi pojazdami: [[zeke|Zeke]] potrafi przekazać zamiar, który [[fiona-elisi-linette|Fiona]] wyjaśnia Vanowi.
+
+W [[srw-oe-ep5-chlopiec-z-planety-zi|starciu na pustkowiu]] występują [[shield-liger|Shield Liger]], [[command-wolf-black-upgraded|Command Wolf Irvine’a]], transportowy [[gustav-moonbay-special|Gustav Moonbay]] oraz [[molga|Molgi]] i [[redler|Redlery]] oraz [[redler-viola|osobno malowany Redler Violi]] bandytów. Zeke należy do szczególnego rodzaju Zoidów — [[organoid|Organoidów]].
+}}

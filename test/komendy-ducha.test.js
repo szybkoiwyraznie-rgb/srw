@@ -29,11 +29,12 @@ const ostatnieUmiejetnosci = ostatnieBlokiUmiejetnosci();
 const ostatnieSP = ostatniePuleSP();
 
 /**
- * Rekord pilota może opisywać samą jednostkę (np. Vasage w dostawie 5_1).
- * Zgodnie z PRZEPLYW_EPIZODU §3 nie tworzymy wówczas osobnej postaci:
- * parametry i komendy sprawdzamy na stronie mecha, bez wyłączania go z kontroli.
+ * Parametry należą do postaci, jeśli jej tożsamość została rozpoznana przez
+ * właściciela (Vasage, dostawa portretu OE 5-2). Rekordy bez takiej postaci
+ * nadal kontrolujemy na stronach jednostek, bez zwalniania ich z walidacji.
  */
-const stronyPilotow = strony.filter((s) => s.typ === 'postac' || s.typ === 'mech');
+const stronyPilotow = strony.filter((s) => s.typ === 'postac'
+  || (s.typ === 'mech' && s.slug !== 'vasage'));
 
 /**
  * Blok z dostaw SRW OE dla strony: po tytule albo po pseudonimie, pod którym postać
