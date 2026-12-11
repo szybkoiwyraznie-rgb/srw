@@ -18,6 +18,15 @@ Transportowy [[zoidy|Zoid]] [[moonbay|Moonbay]], przemierzający pustkowia [[pla
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+### Ilustracja 1
+
+![Gustav/Moonbay Special — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Gustav%20MS.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 Ciężki pancerz i Zoid Core pomagają Gustavowi przetrwać pod ostrzałem. Może taranować przeciwnika, odpychając go, albo korzystać z podwójnego działa wiązkowego. Wspiera towarzyszy naprawą HP oraz uzupełnianiem EN. Może tworzyć grupę Ochroniarze kuriera z [[command-wolf-black-upgraded|Command Wolfem Irvine’a]] i [[shield-liger|Shield Ligerem]], gdy pozwalają na to warunki misji.

@@ -16,3 +16,12 @@ Srebrny [[zoidy|Zoid]] towarzyszący [[van-flyheight|Vanowi]] i [[fiona-elisi-li
 
 Podczas [[srw-oe-ep5-chlopiec-z-planety-zi|napadu bandytów]] Zeke zabiera Vana i Fionę na grzbiet, po czym ożywia zniszczonego [[shield-liger|Shield Ligera]]. Chłopiec po raz pierwszy może stanąć za sterami tego Zoida. Zeke porozumiewa się pomrukami; Fiona przekazuje Vanowi jego zamiar. Po walce zostaje z nimi, mimo prób przeciągnięcia go przez Irvine’a na swoją stronę.
 }}
+
+{{menu gra=srw-oe
+
+## Ilustracje
+
+### Ilustracja 1
+
+![Zeke — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Zeke.png)
+}}

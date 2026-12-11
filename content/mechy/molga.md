@@ -18,6 +18,15 @@ utworzono: 2026-12-01
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+### Ilustracja 1
+
+![Molga — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Molga.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 Molga walczy taranowaniem odpychającym cel oraz podwójnym działem wiązkowym. Zoid Core zapewnia odnawianie HP i energii. Jej piloci korzystają z umiejętności Szeregowy, pozwalającej jednakowym jednostkom działać w grupie ze wspólną pulą wytrzymałości.

@@ -18,6 +18,15 @@ utworzono: 2026-12-01
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+### Ilustracja 1
+
+![Redler (Viola) — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Redler%20(Viola).png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 Maszyna Violi ma inne malowanie niż [[redler|Redler szeregowych bandytów]].

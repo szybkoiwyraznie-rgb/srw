@@ -18,6 +18,19 @@ utworzono: 2026-12-01
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+### Ilustracja 1
+
+![Command Wolf/Black/Upgraded — ilustracja 1 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Command%20Wolf.png)
+
+### Ilustracja 2
+
+![Command Wolf/Black/Upgraded — ilustracja 2 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Command%20Wolf%202.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 Czarny, ulepszony Command Wolf korzysta z podwójnego działa wiązkowego przeciw Zoidom, Electron Bite Fang, karabinu dalekiego zasięgu oraz ataku Irvine Special. Karabin omija osłonę, a kły pozwalają wykorzystać pozostały ruch po ataku. Zoid Core odnawia wytrzymałość i energię.

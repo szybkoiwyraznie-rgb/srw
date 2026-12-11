@@ -20,6 +20,19 @@ Walka jest możliwa dzięki zdolnościom [[organoid|Organoida]]; triumf początk
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+### Ilustracja 1
+
+![Shield Liger — ilustracja 1 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Shield%20Liger.png)
+
+### Ilustracja 2
+
+![Shield Liger — ilustracja 2 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Shield%20Liger%202.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 Shield Liger łączy walkę pazurami z podwójnym działem wiązkowym, 3-lufowym działem uderzeniowym przeciw Zoidom i rozkładanym zasobnikiem rakiet. Tarcza E ogranicza otrzymywane obrażenia podczas obrony. Fuzja z [[organoid|Organoidem]] odnawia całe HP i EN oraz poprawia atak, celność i unik; Zoid Core zapewnia regenerację co turę.

@@ -21,6 +21,15 @@ Van rozważa pozostawienie jej pod opieką swojej siostry, dopóki nie odzyska p
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+### Ilustracja 1
+
+![Fiona Elisi Linette — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Fiona%20Elisi%20Linette.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 - **Nazwa skrócona:** Fiona

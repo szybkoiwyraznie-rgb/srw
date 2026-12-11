@@ -21,6 +21,15 @@ Van początkowo zamierza wrócić z towarzyszami do wioski, lecz Irvine i Moonba
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+### Ilustracja 1
+
+![Van Flyheight — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Van%20Flyheight.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 - **Nazwa skrócona:** Van
