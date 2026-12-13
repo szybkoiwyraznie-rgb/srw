@@ -5,12 +5,13 @@ tytul: Epizod 5
 gra: srw-oe
 numer: 5
 skrypt: episodes/srw-oe/ep005.md
-postacie: [simon, kamina, yoko, boota, seishiro, himari-yaegaki, viral, mucus, bright-noa, mirai-yashima, noa-izumi, kei, shinobu-fujiwara, koji-kabuto, kiichi-goto, oscar-dublin, fraw-bow, maria-shiratori, hiroshi-takamori, jeffrey-wilder, mina-roshan, ram-hoa, catherine-glass, monica-lang, bobby-margot, alan-igor, suol, remy-shimada, killy-gagley, shingo-hojo, alto-saotome, luca-angeloni, setsuna-f-seiei, ryo-shiba, masato-shikibu, sara-yuki, michael-blanc, asuma-shinohara, akira-imamura, koji-hoshiyama, jin-hyuga, asuka-tsukishiro, tsutomu-kojima, aiko-shimada, kirara-haruno, miki-mano, isao-ota, kanuka-clancy, seitaro-sakaki, shigeo-shiba, mikiyasu-shinshi, hiromi-yamazaki, albatro-null-eiji-asuka, hayato-kobayashi, michel-ninorich, shiro-amada, karen-joshua, amuro-ray, sayla-mass, kai-shiden, vasage-postac, van-flyheight, fiona-elisi-linette, zeke, irvine, moonbay, viola, pilot-zoida]
-mechy: [gurren-lagann, exart, white-base, enkidu, nekton-assault, nekton-creek, vasage, final-dancouga, goshogun-robo, gundam-exia, macross-quarter, vf-25f-messiah, mucus-gate-s, nekton-hauser, shield-liger, command-wolf-black-upgraded, gustav-moonbay-special, molga, redler, redler-viola]
-pojecia: [connect-force, stacja-mars, brama-warp, ark-ship, lordgenome, shinoda, klasa-obrony-ziemi, sily-kolonii, earth-federation, planeta-zi, zoidy, organoid]
-serie: [tengen-toppa-gurren-lagann, super-robot-wars-original, mobile-suit-gundam-1979, super-beast-machine-god-dancouga, mobile-police-patlabor, getter-robo-armageddon, mazinger-edition-z-the-impact, matchless-raijin-oh, macross-frontier, goshogun, mobile-suit-gundam-00, blue-comet-spt-layzner, mobile-suit-gundam-08th-ms-team, zoids-chaotic-century]
+postacie: [simon, kamina, yoko, boota, seishiro, himari-yaegaki, viral, mucus, bright-noa, mirai-yashima, noa-izumi, kei, shinobu-fujiwara, koji-kabuto, kiichi-goto, oscar-dublin, fraw-bow, maria-shiratori, hiroshi-takamori, jeffrey-wilder, mina-roshan, ram-hoa, catherine-glass, monica-lang, bobby-margot, alan-igor, suol, remy-shimada, killy-gagley, shingo-hojo, alto-saotome, luca-angeloni, setsuna-f-seiei, ryo-shiba, masato-shikibu, sara-yuki, michael-blanc, asuma-shinohara, akira-imamura, koji-hoshiyama, jin-hyuga, asuka-tsukishiro, tsutomu-kojima, aiko-shimada, kirara-haruno, miki-mano, isao-ota, kanuka-clancy, seitaro-sakaki, shigeo-shiba, mikiyasu-shinshi, hiromi-yamazaki, albatro-null-eiji-asuka, hayato-kobayashi, michel-ninorich, shiro-amada, karen-joshua, amuro-ray, sayla-mass, kai-shiden, vasage-postac, van-flyheight, fiona-elisi-linette, zeke, irvine, moonbay, viola, pilot-zoida, chirico-cuvie, gregore-garosh, murza-melym, byman-hagard, inge-riemann, yoran-pailsen, zolnierz-red-shoulder, oficer-gilgameshu, control-ai]
+mechy: [gurren-lagann, exart, white-base, enkidu, nekton-assault, nekton-creek, vasage, final-dancouga, goshogun-robo, gundam-exia, macross-quarter, vf-25f-messiah, mucus-gate-s, nekton-hauser, shield-liger, command-wolf-black-upgraded, gustav-moonbay-special, molga, redler, redler-viola, scopedog-rsc-chirico, scopedog-rsc-gregore, scopedog-rsc-murza, scopedog-rsc-byman, scopedog-tc-rs, scopedog-tc-rs-m, turret]
+pojecia: [connect-force, stacja-mars, brama-warp, ark-ship, lordgenome, shinoda, klasa-obrony-ziemi, sily-kolonii, earth-federation, planeta-zi, zoidy, organoid, astragius, odon, melkia, zwiazek-gilgamesh, balarant, wojna-stuletnia, armored-trooper, red-shoulder, anomalny-ocalaly]
+serie: [tengen-toppa-gurren-lagann, super-robot-wars-original, mobile-suit-gundam-1979, super-beast-machine-god-dancouga, mobile-police-patlabor, getter-robo-armageddon, mazinger-edition-z-the-impact, matchless-raijin-oh, macross-frontier, goshogun, mobile-suit-gundam-00, blue-comet-spt-layzner, mobile-suit-gundam-08th-ms-team, zoids-chaotic-century, votoms, votoms-red-shoulder-document]
 pochodzenie: skrypt
 zrodla:
+  - https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6971
   - https://zoids.fandom.com/wiki/Zoids:_Chaotic_Century_Episode_1
   - https://zoids.fandom.com/wiki/Zoids:_Chaotic_Century_Episode_2
   - https://zoids.fandom.com/wiki/Zoids:_Chaotic_Century_Episode_3
@@ -22,7 +23,7 @@ zrodla:
   - https://gurrenlagann.fandom.com/wiki/Viral
   - https://en.wikipedia.org/wiki/Gurren_Lagann
   - https://akurasu.net/wiki/Units_List/Banpresto_Originals
-tagi: [srw-oe, connect, tengen-toppa, mucus, macross, gundam-1979, zoids, planeta-zi]
+tagi: [srw-oe, connect, tengen-toppa, mucus, macross, gundam-1979, zoids, planeta-zi, votoms, red-shoulder]
 utworzono: 2026-11-27
 ---
 {{skrypt gra=srw-oe
@@ -57,6 +58,14 @@ Na odległej [[planeta-zi|planecie Zi]], zamieszkanej przez metaliczne [[zoidy|Z
 
 Irvine i Moonbay przekonują Vana, że powrót z Zekiem i Shield Ligerem sprowadziłby bandytów na jego wioskę. Przewoźniczka proponuje mu pracę ochroniarza. Chłopiec zamierza tylko pożegnać siostrę, zostawiając Zoidy poza osadą, a Fiona odmawia rozstania z przyjaciółmi. Grupa przygotowuje się do wspólnej podróży. Nie dochodzi jeszcze do spotkania z Connect Force.
 
+### [[srw-oe-ep5-zrodla-ambicji|Misja 4: Źródła ambicji]]
+
+W [[astragius|Astragius]], wyniszczonej [[wojna-stuletnia|Wojną Stuletnią]], [[chirico-cuvie|Chirico Cuvie]] zostaje przeniesiony do [[red-shoulder|Red Shoulder]] na [[odon|Odonie]]. [[yoran-pailsen|Pailsen]] uważa go za [[anomalny-ocalaly|anomalnego ocalałego]], podczas gdy komendant [[inge-riemann|Riemann]] podejrzewa zagrożenie dla dyscypliny jednostki i każe [[gregore-garosh|Gregore’owi]], [[murza-melym|Murzy]] oraz [[byman-hagard|Bymanowi]] go zabić.
+
+Strzały zawodzą, a broń zacina się. Riemann chce wysadzić sekcję magazynów razem z całą czwórką, więc niedawni napastnicy pomagają Chirico uciec do hangaru [[armored-trooper|AT]]. Chirico niszczy centrum kontroli, a automatyczna obrona i żołnierze bazy otwierają ogień. Czwórka przebija się poza bazę, lecz nadal jest na celowniku pościgu. Ratuje ją dopiero rozkaz Pailsena wstrzymujący atak.
+
+Riemann widzi w ratunku z zewnątrz zaprzeczenie teorii przełożonego; Pailsen uznaje go za kolejny przejaw przeżywalności Chirico. Komendant zapowiada pozbycie się czwórki pod Sunsą i melduje o wykryciu agenta Ministerstwa Wywiadu. Pailsen nakazuje dalszą obserwację. Narracja o czterech ocalałych i zapowiedź rozdziału 2 nie pokazują jeszcze ich spotkania z Connect ani dalszej bitwy.
+
 ## Wątki fabularne
 
 | Motyw w epizodzie | Źródło | Odcinek w źródle | Różnice |
@@ -82,6 +91,12 @@ Irvine i Moonbay przekonują Vana, że powrót z Zekiem i Shield Ligerem sprowad
 | Irvine chce przejąć Zeke’a | [[zoids-chaotic-century\|Zoids: Chaotic Century]] | odc. 3 „Memory” | Próba zawłaszczenia towarzyszy od razu pierwszemu spotkaniu, bez osobnego epizodu w fortecy. |
 | Moonbay, Gustav i praca ochroniarza | [[zoids-chaotic-century\|Zoids: Chaotic Century]] | odc. 5 „Sleeper Trap” | Przewoźniczka jest obecna przy przebudzeniu Shield Ligera i proponuje zatrudnienie po walce z bandytami. |
 | Wybór wspólnej podróży | [[srw-oe\|Super Robot Wars OE]] | n/d | Fiona chce iść z przyjaciółmi; Van ma pożegnać siostrę, a Zoidy zostać poza wioską. |
+| Wojna Stuletnia i rozpowszechnienie AT | [[votoms\|VOTOMS]] | cała seria | Dzieje Astragius i Melkii tworzą tło przydziału Chirico na Odon. |
+| Selekcja w Red Shoulder i wyjątkowy rekrut | [[votoms-red-shoulder-document\|Red Shoulder Document]] | odc. 1 „Roots of Ambition” | Historia przydziału i bezwzględnych prób z jednoodcinkowej OVA staje się osobną misją na Odonie. |
+| Próba zabójstwa zmienia się we wspólną ucieczkę | [[srw-oe\|Super Robot Wars OE]] | n/d | Gregore, Murza i Byman najpierw atakują Chirico, a potem szukają ocalenia przy nim. |
+| Rozkaz ratunkowy jako dowód i kontrargument | [[srw-oe\|Super Robot Wars OE]] | n/d | Riemann uznaje interwencję za zaprzeczenie wyjątkowych zdolności; Pailsen włącza ją do swojej teorii. |
+| Zamiar zemsty pod Sunsą i wyciek informacji | [[srw-oe\|Super Robot Wars OE]] | n/d | Rozmowa zapowiada dalsze zagrożenie; nie oglądamy realizacji planu ani poznania tożsamości agenta. |
+| Przybysze spoza czasu i przestrzeni oraz zapowiedź rozdziału 2 | [[srw-oe\|Super Robot Wars OE]] | n/d | Narracja sugeruje dalsze połączenie historii, lecz nie pokazuje spotkania z Connect ani wydarzeń następnego rozdziału. |
 
 ## Komentarz
 
@@ -94,6 +109,8 @@ Druga walka odwraca sytuację na dwóch poziomach: pakt z siłami kolonii daje C
 Nowa rola Yoko odpowiada cywilnemu charakterowi części załóg. Obok spraw wojskowych wyprawa wymaga opieki nad uczniami i miejsca dla ludzi o odmiennych zwyczajach. Himari tymczasem staje przed zadaniem, którego doświadczeni członkowie Connect dotąd nie wykonali: próbą świadomej rozmowy z Vasage. Jego głos nie jest jeszcze dla niej w pełni zrozumiały.
 
 Trzecia misja przenosi uwagę na Zi, ale nie pokazuje przybycia tam wyprawy Connect. Na pustkowiu rozgrywa się mniejszy odpowiednik sporu o siłę i więź z żywą istotą: Van odmawia potraktowania Zeke’a jako zapłaty, podczas gdy Irvine dostrzega jego cenę i ryzyko. Moonbay zapewnia praktyczną drogę odejścia z wioski. Wybór podróży nie oznacza jeszcze rozwiązania amnezji Fiony ani pełnego zaufania między wszystkimi towarzyszami.
+
+Czwarta misja przedstawia inny rodzaj przymusu niż poprzednie walki: jednostka wojskowa testuje i niszczy własnych ludzi. Przemiana Gregore’a, Bymana i Murzy w towarzyszy Chirico wynika z nagłego zagrożenia ich życia, nie z deklaracji wspólnej sprawy. Pailsen i Riemann wyciągają przeciwne wnioski z tego samego rozkazu ratunkowego. Los żołnierza pozostaje przedmiotem ambicji dowódców, a ucieczka nie przynosi uwolnienia od ich obserwacji.
 
 }}
 
@@ -120,4 +137,13 @@ Wydarzenia z tej sceny — odnowienie wraku przez Zeke’a i pierwsze zwycięstw
 Niepamięć Fiony, pogoń za Zekiem i decyzja o odejściu dla ochrony wioski odpowiadają motywom **odcinka 2 „The Mysterious Fiona”**. Tutaj ryzyko dla mieszkańców zostaje omówione jeszcze na pustkowiu, a Van planuje wejść do wioski bez Zoidów; nie dochodzi do serialowego napadu na osadę ([Zoids Wiki, *Episode 2*](https://zoids.fandom.com/wiki/Zoids:_Chaotic_Century_Episode_2); sprawdzono 2026-12-01).
 
 Chęć przejęcia Organoida przez Irvine’a prowadzi do **odcinka 3 „Memory”**, gdzie najemnik także próbuje odebrać Zeke’a Vanowi. Natomiast spotkanie z przewoźniczką na Gustavie oraz propozycja pracy ochroniarza mają odpowiednik w **odcinku 5 „Sleeper Trap”**. Tutaj te relacje zawiązują się w jednej potyczce, już przy pierwszej walce Vana, a zatrudnienie nie wynika z utraty ładunku Moonbay ([Zoids Wiki, *Episode 3*](https://zoids.fandom.com/wiki/Zoids:_Chaotic_Century_Episode_3); [Zoids Wiki, *Episode 5*](https://zoids.fandom.com/wiki/Zoids:_Chaotic_Century_Episode_5); sprawdzono 2026-12-01).
+}}
+
+{{zrodlo gra=wspolne
+
+## Odon i Red Shoulder
+
+Wydarzenia z tej sceny — przeniesienie Chirico do Red Shoulder i próba sprawdzenia jego niezwykłej przeżywalności przez bezwzględne szkolenie — nawiązują do **jednoodcinkowej OVA „Red Shoulder Document: Roots of Ambition”** (*Yabō no Roots*, 1988), poprzedzającej serial [[votoms|VOTOMS]]. Nie jest to numerowany odcinek serialu telewizyjnego. Opis pierwowzoru wskazuje celowy przydział do jednostki i zdolność, która może uczynić Chirico idealnym żołnierzem ([Anime News Network, *Red Shoulder Document*](https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6971); sprawdzono 2026-12-01).
+
+Zachowany zostaje konflikt między traktowaniem rekrutów jak materiału do selekcji a fascynacją wyjątkowym ocalałym. Tutaj obserwujemy próbę zabójstwa, wspólną ucieczkę czterech żołnierzy oraz spór o znaczenie ratunkowego rozkazu. Wydarzenia na Odonie stanowią osobny wątek wobec wyprawy Connect i początku podróży na Zi; zapowiedź przybyszów spoza czasu i przestrzeni otwiera możliwość ich splecenia, ale nie pokazuje jeszcze spotkania. Kontekst OVA potwierdza pochodzenie motywu, nie dopowiada dalszych losów bohaterów.
 }}

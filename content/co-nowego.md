@@ -1,5 +1,10 @@
 # Co nowego
 
+## 2026-12-01 22:43
+
+- W [[srw-oe-ep5-zrodla-ambicji|„Źródłach ambicji”]] [[chirico-cuvie|Chirico]] przeżywa próbę zabójstwa na [[odon|Odonie]], a [[gregore-garosh|Gregore]], [[murza-melym|Murza]] i [[byman-hagard|Byman]] stają się jego towarzyszami ucieczki. [[yoran-pailsen|Pailsen]] i [[inge-riemann|Riemann]] spierają się o znaczenie [[anomalny-ocalaly|niezwykłego ocalenia]].
+- [[votoms-red-shoulder-document|Red Shoulder Document]] i [[votoms|VOTOMS]] w [[srw-oe-ep5|epizodzie 5]]: [[red-shoulder|Krwiopijcy]], [[wojna-stuletnia|Wojna Stuletnia]] w [[astragius|Astragius]] oraz inaczej wyposażone Scopedogi [[scopedog-rsc-chirico|Chirico]], [[scopedog-rsc-gregore|Gregore’a]], [[scopedog-rsc-murza|Murzy]] i [[scopedog-rsc-byman|Bymana]].
+
 ## 2026-12-01 22:42
 
 - [[redler|Redler szeregowych bandytów]] i [[redler-viola|Redler Violi]] różnią się malowaniem. Maszyna [[viola|Violi]] ma też silniejsze uzbrojenie i dalszy zasięg ostrza laserowego niż [[zoidy|Zoidy]] [[pilot-zoida|jej podwładnych]].
