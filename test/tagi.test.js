@@ -62,6 +62,7 @@ const TAG_SERII = {
   'code-geass': 'code-geass',
   'heavy-metal-l-gaim': 'l-gaim',
   'zoids-chaotic-century': 'zoids',
+  'ng-knight-lamune-40': 'lamune-40',
   'votoms': 'votoms',
   'votoms-red-shoulder-document': 'votoms',
 };
@@ -139,7 +140,7 @@ test('maszyny bez podanej klasy świadomie nie dostają tagu rodzaju jednostki',
     // SPT Layznera to maszyny własne serii, nie klasa z katalogu OE.
     'braver', 'command-wolf-black-upgraded', 'cybird', 'cybuster', 'daljan', 'enh-layzner', 'enkidu', 'exart', 'gandoppler',
     'gawain', 'goshogun-robo', 'guntank', 'insector',
-    'invader-air', 'invader-ground', 'keroro-jet', 'keroro-robo-mk-ii', 'l-gaim', 'metal-beast-muszla', 'molga',
+    'invader-air', 'invader-ground', 'keroro-jet', 'keroro-robo-mk-ii', 'l-gaim', 'metal-beast-muszla', 'molga', 'monskar-medessa', 'monskar-neppoon',
     'nekton-assault', 'nekton-creek', 'nekton-hauser', 'novel-d-sserd', 'real-pg-gundam', 'redler', 'redler-viola', 'rvf-25-messiah-battroid',
     // Scopedogi mają własną klasę AT; nie są Mobile Suitami ani Super Robotami.
     'scopedog-rsc-byman', 'scopedog-rsc-chirico', 'scopedog-rsc-gregore', 'scopedog-rsc-murza',

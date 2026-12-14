@@ -27,7 +27,7 @@ test('surowa dostawa 5-4 bez zmiany bajtów, starsze misje bez zmiany ani usuni�
   assert.equal(createHash('sha256').update(bytes).digest('hex'), '8a5fbdf3550acf7a5bb1d5d459efa94d9ef4f280b6807de5c55b9d99cc18ec47');
   const prefix = archive.slice(0, archive.indexOf('\n## Źródła ambicji\n'));
   assert.equal(createHash('sha256').update(prefix).digest('hex'), '096cb10ea42d5aa1160788a904521c4eb312db89b4ba7211eb04a2ccd15228ae');
-  assert.equal(archive.slice(prefix.length), `\n${delivered}\n\n---\n`);
+  assert.ok(archive.slice(prefix.length).startsWith(`\n${delivered}\n\n---\n`));
   assert.equal(scene.numer_sceny, '5-4');
   assert.equal(scene.epizod, episode.slug);
 });

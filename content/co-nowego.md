@@ -1,5 +1,10 @@
 # Co nowego
 
+## 2026-12-01 22:44
+
+- W [[srw-oe-ep5-bohater-lamuness-znow-wyrusza|„Bohater Lamuness znów wyrusza”]] [[hero-lamuness|Lamuness]] i [[da-cider|Da Cider]] wracają do [[swiat-hara-hara|Świata Hara-Hara]], gdzie spotykają [[natsumi-hinata|Natsumi]]. Po walce z [[monskar|Monskarami]] dziewczyna sama kończy starcie przez przemianę; przybycie [[milk-arara|Milk]], [[cafe-au-lait-arara|Leski]] i [[cocoa-arara|Cocoi]] zmienia ratunek w pościg i podejrzenie pułapki.
+- [[ng-knight-lamune-40|NG Knight Lamune & 40]] splata się z [[sgt-frog|Sgt. Frog]] w [[srw-oe-ep5|epizodzie 5]]: [[king-squasher|King Squasher]] i [[queen-cideron|Queen Cideron]], wspierani przez [[tama-q|Tamę-Q]] i [[hebi-metako|Hebi Metako]], stają przeciw [[monskar-medessa|Medessom]] i [[monskar-neppoon|Neppoonom]]. Powrót [[goburiki|Goburikiego]] pozostaje podejrzeniem, nie ujawnionym faktem.
+
 ## 2026-12-01 22:43
 
 - W [[srw-oe-ep5-zrodla-ambicji|„Źródłach ambicji”]] [[chirico-cuvie|Chirico]] przeżywa próbę zabójstwa na [[odon|Odonie]], a [[gregore-garosh|Gregore]], [[murza-melym|Murza]] i [[byman-hagard|Byman]] stają się jego towarzyszami ucieczki. [[yoran-pailsen|Pailsen]] i [[inge-riemann|Riemann]] spierają się o znaczenie [[anomalny-ocalaly|niezwykłego ocalenia]].

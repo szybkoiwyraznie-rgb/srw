@@ -5,12 +5,14 @@ tytul: Epizod 5
 gra: srw-oe
 numer: 5
 skrypt: episodes/srw-oe/ep005.md
-postacie: [simon, kamina, yoko, boota, seishiro, himari-yaegaki, viral, mucus, bright-noa, mirai-yashima, noa-izumi, kei, shinobu-fujiwara, koji-kabuto, kiichi-goto, oscar-dublin, fraw-bow, maria-shiratori, hiroshi-takamori, jeffrey-wilder, mina-roshan, ram-hoa, catherine-glass, monica-lang, bobby-margot, alan-igor, suol, remy-shimada, killy-gagley, shingo-hojo, alto-saotome, luca-angeloni, setsuna-f-seiei, ryo-shiba, masato-shikibu, sara-yuki, michael-blanc, asuma-shinohara, akira-imamura, koji-hoshiyama, jin-hyuga, asuka-tsukishiro, tsutomu-kojima, aiko-shimada, kirara-haruno, miki-mano, isao-ota, kanuka-clancy, seitaro-sakaki, shigeo-shiba, mikiyasu-shinshi, hiromi-yamazaki, albatro-null-eiji-asuka, hayato-kobayashi, michel-ninorich, shiro-amada, karen-joshua, amuro-ray, sayla-mass, kai-shiden, vasage-postac, van-flyheight, fiona-elisi-linette, zeke, irvine, moonbay, viola, pilot-zoida, chirico-cuvie, gregore-garosh, murza-melym, byman-hagard, inge-riemann, yoran-pailsen, zolnierz-red-shoulder, oficer-gilgameshu, control-ai]
-mechy: [gurren-lagann, exart, white-base, enkidu, nekton-assault, nekton-creek, vasage, final-dancouga, goshogun-robo, gundam-exia, macross-quarter, vf-25f-messiah, mucus-gate-s, nekton-hauser, shield-liger, command-wolf-black-upgraded, gustav-moonbay-special, molga, redler, redler-viola, scopedog-rsc-chirico, scopedog-rsc-gregore, scopedog-rsc-murza, scopedog-rsc-byman, turret]
-pojecia: [connect-force, stacja-mars, brama-warp, ark-ship, lordgenome, shinoda, klasa-obrony-ziemi, sily-kolonii, earth-federation, planeta-zi, zoidy, organoid, astragius, odon, melkia, zwiazek-gilgamesh, balarant, wojna-stuletnia, armored-trooper, red-shoulder, anomalny-ocalaly]
-serie: [tengen-toppa-gurren-lagann, super-robot-wars-original, mobile-suit-gundam-1979, super-beast-machine-god-dancouga, mobile-police-patlabor, getter-robo-armageddon, mazinger-edition-z-the-impact, matchless-raijin-oh, macross-frontier, goshogun, mobile-suit-gundam-00, blue-comet-spt-layzner, mobile-suit-gundam-08th-ms-team, zoids-chaotic-century, votoms, votoms-red-shoulder-document]
+postacie: [simon, kamina, yoko, boota, seishiro, himari-yaegaki, viral, mucus, bright-noa, mirai-yashima, noa-izumi, kei, shinobu-fujiwara, koji-kabuto, kiichi-goto, oscar-dublin, fraw-bow, maria-shiratori, hiroshi-takamori, jeffrey-wilder, mina-roshan, ram-hoa, catherine-glass, monica-lang, bobby-margot, alan-igor, suol, remy-shimada, killy-gagley, shingo-hojo, alto-saotome, luca-angeloni, setsuna-f-seiei, ryo-shiba, masato-shikibu, sara-yuki, michael-blanc, asuma-shinohara, akira-imamura, koji-hoshiyama, jin-hyuga, asuka-tsukishiro, tsutomu-kojima, aiko-shimada, kirara-haruno, miki-mano, isao-ota, kanuka-clancy, seitaro-sakaki, shigeo-shiba, mikiyasu-shinshi, hiromi-yamazaki, albatro-null-eiji-asuka, hayato-kobayashi, michel-ninorich, shiro-amada, karen-joshua, amuro-ray, sayla-mass, kai-shiden, vasage-postac, van-flyheight, fiona-elisi-linette, zeke, irvine, moonbay, viola, pilot-zoida, chirico-cuvie, gregore-garosh, murza-melym, byman-hagard, inge-riemann, yoran-pailsen, zolnierz-red-shoulder, oficer-gilgameshu, control-ai, hero-lamuness, da-cider, tama-q, hebi-metako, monskar, cafe-au-lait-arara, cocoa-arara, milk-arara, natsumi-hinata]
+mechy: [gurren-lagann, exart, white-base, enkidu, nekton-assault, nekton-creek, vasage, final-dancouga, goshogun-robo, gundam-exia, macross-quarter, vf-25f-messiah, mucus-gate-s, nekton-hauser, shield-liger, command-wolf-black-upgraded, gustav-moonbay-special, molga, redler, redler-viola, scopedog-rsc-chirico, scopedog-rsc-gregore, scopedog-rsc-murza, scopedog-rsc-byman, turret, king-squasher, queen-cideron, monskar-medessa, monskar-neppoon]
+pojecia: [connect-force, stacja-mars, brama-warp, ark-ship, lordgenome, shinoda, klasa-obrony-ziemi, sily-kolonii, earth-federation, planeta-zi, zoidy, organoid, astragius, odon, melkia, zwiazek-gilgamesh, balarant, wojna-stuletnia, armored-trooper, red-shoulder, anomalny-ocalaly, doki-doki-space, swiat-hara-hara, krolestwo-arary, goburiki, rycerze-straznicy, transporter-czasoprzestrzenny, hulk-gunship]
+serie: [tengen-toppa-gurren-lagann, super-robot-wars-original, mobile-suit-gundam-1979, super-beast-machine-god-dancouga, mobile-police-patlabor, getter-robo-armageddon, mazinger-edition-z-the-impact, matchless-raijin-oh, macross-frontier, goshogun, mobile-suit-gundam-00, blue-comet-spt-layzner, mobile-suit-gundam-08th-ms-team, zoids-chaotic-century, votoms, votoms-red-shoulder-document, ng-knight-lamune-40, sgt-frog]
 pochodzenie: skrypt
 zrodla:
+  - https://en.wikipedia.org/wiki/NG_Knight_Ramune_%26_40
+  - https://akahoriverse.fandom.com/wiki/NG_Lamune_Episode_01
   - https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6971
   - https://zoids.fandom.com/wiki/Zoids:_Chaotic_Century_Episode_1
   - https://zoids.fandom.com/wiki/Zoids:_Chaotic_Century_Episode_2
@@ -23,7 +25,7 @@ zrodla:
   - https://gurrenlagann.fandom.com/wiki/Viral
   - https://en.wikipedia.org/wiki/Gurren_Lagann
   - https://akurasu.net/wiki/Units_List/Banpresto_Originals
-tagi: [srw-oe, connect, tengen-toppa, mucus, macross, gundam-1979, zoids, planeta-zi, votoms, red-shoulder]
+tagi: [srw-oe, connect, tengen-toppa, mucus, macross, gundam-1979, zoids, planeta-zi, votoms, red-shoulder, lamune-40, sgt-frog]
 utworzono: 2026-11-27
 ---
 {{skrypt gra=srw-oe
@@ -66,6 +68,14 @@ Strzały zawodzą, a broń zacina się. Riemann chce wysadzić sekcję magazynó
 
 Riemann widzi w ratunku z zewnątrz zaprzeczenie teorii przełożonego; Pailsen uznaje go za kolejny przejaw przeżywalności Chirico. Komendant zapowiada pozbycie się czwórki pod Sunsą i melduje o wykryciu agenta Ministerstwa Wywiadu. Pailsen nakazuje dalszą obserwację. Narracja o czterech ocalałych i zapowiedź rozdziału 2 nie pokazują jeszcze ich spotkania z Connect ani dalszej bitwy.
 
+### [[srw-oe-ep5-bohater-lamuness-znow-wyrusza|Misja 5: Bohater Lamuness znów wyrusza]]
+
+Po zapieczętowaniu [[goburiki|Goburikiego]] [[hero-lamuness|Lamune Baba]] wrócił do Japonii i znów gra, lecz nudzi go spokój. [[da-cider|Da Cider]] namawia go na powrót do [[swiat-hara-hara|Świata Hara-Hara]], obiecując ratowanie pięknej dziewczyny i możliwą nagrodę. Użycie [[transporter-czasoprzestrzenny|transportera]] zauważają [[milk-arara|Milk]] i jej siostry. [[tama-q|Tama-Q]] oraz [[hebi-metako|Hebi Metako]] ostrzegają przed ukrytymi zamiarami bohaterów i podejrzaną sytuacją.
+
+Unieruchomiona [[natsumi-hinata|Natsumi]] prosi o pomoc, a pojawiające się [[monskar|Monskary]] budzą pytanie o powrót dawnego wroga. [[king-squasher|King Squasher]] i [[queen-cideron|Queen Cideron]] pokonują przeciwników, lecz ostatni atakuje dziewczynę, zanim bohaterowie zdążą zareagować. Natsumi sama przemienia się dzięki gadżetowi od Giroro, uwalnia i pokonuje potwora. Spór wybawców o zasługi przerywa przybycie Milk, [[cafe-au-lait-arara|Leski]] i [[cocoa-arara|Cocoi]] w [[hulk-gunship|Hulk Gunship]].
+
+Da Cider zostawia Lamunessa jako przynętę i ucieka z Natsumi, która nie rozumie mówienia o nagrodzie i wątpi, czy może mu zaufać. Cocoa ostrożnie sugeruje pułapkę z dziewczyną jako przynętą, lecz Lamuness od razu przypisuje ją Goburikiemu. Nie otrzymujemy potwierdzenia ani odrodzenia boga, ani świadomej roli Natsumi. Milk nie pozwala Lamunessowi uniknąć kazania. Narracja zapowiada dalszą podróż poza [[doki-doki-space|Doki Doki Space]] i rozdział 2, nie rozstrzygając przyszłej lojalności Da Cidera.
+
 ## Wątki fabularne
 
 | Motyw w epizodzie | Źródło | Odcinek w źródle | Różnice |
@@ -97,6 +107,13 @@ Riemann widzi w ratunku z zewnątrz zaprzeczenie teorii przełożonego; Pailsen 
 | Rozkaz ratunkowy jako dowód i kontrargument | [[srw-oe\|Super Robot Wars OE]] | n/d | Riemann uznaje interwencję za zaprzeczenie wyjątkowych zdolności; Pailsen włącza ją do swojej teorii. |
 | Zamiar zemsty pod Sunsą i wyciek informacji | [[srw-oe\|Super Robot Wars OE]] | n/d | Rozmowa zapowiada dalsze zagrożenie; nie oglądamy realizacji planu ani poznania tożsamości agenta. |
 | Przybysze spoza czasu i przestrzeni oraz zapowiedź rozdziału 2 | [[srw-oe\|Super Robot Wars OE]] | n/d | Narracja sugeruje dalsze połączenie historii, lecz nie pokazuje spotkania z Connect ani wydarzeń następnego rozdziału. |
+| Chłopiec odrywa się od gier i wyrusza do Hara-Hara | [[ng-knight-lamune-40\|NG Knight Lamune & 40]] | odc. 1 „Shupaan! King Sccasher Returns” | Zamiast pierwszego wezwania przez Milk jest powrót do znanego świata za namową Da Cidera. |
+| Rywalizacja bohaterów i komentarze doradców | [[ng-knight-lamune-40\|NG Knight Lamune & 40]] | cała seria | Tama-Q i Hebi Metako podważają bezinteresowność wyprawy ratunkowej. |
+| Spotkanie Lamunessa z Natsumi | [[srw-oe\|Super Robot Wars OE]] | n/d | Dziewczyna ze Sgt. Frog trafia do Hara-Hara; sposób jej przybycia nie jest wyjaśniony. |
+| Natsumi sama kończy walkę przez przemianę | [[srw-oe\|Super Robot Wars OE]] | n/d | Gadżet od Giroro uwalnia ją i pozwala pokonać ostatniego Monskara, bez ujawnienia nazwy urządzenia. |
+| Da Cider ucieka, zostawiając Lamunessa jako przynętę | [[srw-oe\|Super Robot Wars OE]] | n/d | Pościg sióstr Arara rozbija współpracę wybawców; Natsumi nie potwierdza obiecanej nagrody. |
+| Hipoteza pułapki i powrotu Goburikiego | [[srw-oe\|Super Robot Wars OE]] | n/d | Cocoa mówi o możliwości, Lamuness uznaje ją za pewność. Nie poznajemy faktycznego sprawcy ani lojalności Da Cidera. |
+| Skala poza Doki Doki Space i zwiastun rozdziału 2 | [[srw-oe\|Super Robot Wars OE]] | n/d | Narracja zapowiada dalszą podróż, ale nie pokazuje spotkania z Connect ani kolejnej bitwy. |
 
 ## Komentarz
 
@@ -112,6 +129,8 @@ Trzecia misja przenosi uwagę na Zi, ale nie pokazuje przybycia tam wyprawy Conn
 
 Czwarta misja przedstawia inny rodzaj przymusu niż poprzednie walki: jednostka wojskowa testuje i niszczy własnych ludzi. Przemiana Gregore’a, Bymana i Murzy w towarzyszy Chirico wynika z nagłego zagrożenia ich życia, nie z deklaracji wspólnej sprawy. Pailsen i Riemann wyciągają przeciwne wnioski z tego samego rozkazu ratunkowego. Los żołnierza pozostaje przedmiotem ambicji dowódców, a ucieczka nie przynosi uwolnienia od ich obserwacji.
 
+
+Piąta misja odwraca ponury ton Odonu w komedię pobudek i nieporozumień. Lamuness i Da Cider chcą wystąpić w roli wybawców, ale to Natsumi sama kończy walkę, a doradcy i siostry Arara nazywają ich ukryte zamiary. Obie opowieści łączy jednak różnica między obserwacją a wnioskiem: tak jak dowódcy na Odonie inaczej odczytują ocalenie Chirico, tak Cocoa i Lamuness nadają różny stopień pewności podejrzeniu pułapki. Spotkanie postaci Lamune i Sgt. Frog jest już faktem, lecz nie oznacza spotkania z Connect ani ujawnienia nowego sojuszu Da Cidera.
 }}
 
 {{zrodlo gra=wspolne
@@ -146,4 +165,13 @@ Chęć przejęcia Organoida przez Irvine’a prowadzi do **odcinka 3 „Memory�
 Wydarzenia z tej sceny — przeniesienie Chirico do Red Shoulder i próba sprawdzenia jego niezwykłej przeżywalności przez bezwzględne szkolenie — nawiązują do **jednoodcinkowej OVA „Red Shoulder Document: Roots of Ambition”** (*Yabō no Roots*, 1988), poprzedzającej serial [[votoms|VOTOMS]]. Nie jest to numerowany odcinek serialu telewizyjnego. Opis pierwowzoru wskazuje celowy przydział do jednostki i zdolność, która może uczynić Chirico idealnym żołnierzem ([Anime News Network, *Red Shoulder Document*](https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6971); sprawdzono 2026-12-01).
 
 Zachowany zostaje konflikt między traktowaniem rekrutów jak materiału do selekcji a fascynacją wyjątkowym ocalałym. Tutaj obserwujemy próbę zabójstwa, wspólną ucieczkę czterech żołnierzy oraz spór o znaczenie ratunkowego rozkazu. Wydarzenia na Odonie stanowią osobny wątek wobec wyprawy Connect i początku podróży na Zi; zapowiedź przybyszów spoza czasu i przestrzeni otwiera możliwość ich splecenia, ale nie pokazuje jeszcze spotkania. Kontekst OVA potwierdza pochodzenie motywu, nie dopowiada dalszych losów bohaterów.
+}}
+
+{{zrodlo gra=wspolne
+
+## Powrót Lamunessa do Hara-Hara
+
+Wydarzenia z tej sceny — oderwanie Lamune Baby od gier i wyruszenie do Hara-Hara — przetwarzają punkt wyjścia **odcinka 1 „Shupaan! King Sccasher Returns”** serialu [[ng-knight-lamune-40|NG Knight Lamune & 40]] (na liście angielskich tytułów także „Bang! The Resurrection of King Squasher”). W pierwowzorze chłopiec kończy kupioną grę, a sprzedająca ją dziewczyna pojawia się na ekranie; Milk zabiera go do świata potrzebującego bohatera. Tutaj Lamuness zna już ten świat, wrócił po zwycięstwie do Japonii i daje się namówić Da Ciderowi na kolejną wyprawę ([Akahoriverse, *NG Lamune Episode 01*](https://akahoriverse.fandom.com/wiki/NG_Lamune_Episode_01); [Wikipedia, *NG Knight Ramune & 40*, Story i Episodes](https://en.wikipedia.org/wiki/NG_Knight_Ramune_%26_40); sprawdzono 2026-12-01).
+
+Nie jest to ponowne rozegranie pierwszego odcinka: zapieczętowanie Goburikiego należy do wcześniejszych dziejów, a uratowana Natsumi pochodzi z [[sgt-frog|Sgt. Frog]]. Jej obecność i gadżet od Giroro tworzą splot historii, nie scenę z samego serialu Lamune. Podejrzenie pułapki pozostaje niepotwierdzone, dlatego nie utożsamiamy tej misji z konkretnym późniejszym odcinkiem ani z fabułą kontynuacji EX/DX.
 }}

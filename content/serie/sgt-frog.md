@@ -17,6 +17,8 @@ utworzono: 2026-10-19
 W [[srw-oe|Super Robot Wars OE]] serię Sgt. Frog reprezentują [[real-pg-gundam|Real PG Gundam]], [[keroro-robo-mk-ii|Keroro Robo Mk-II]] i [[keroro-jet|Keroro Jet]], pilotowane przez [[sergeant-keroro|sierżanta Keroro]].
 
 W [[srw-oe-ep4-szpony-invaderow|scenie „Szpony Invaderów”]] [[sergeant-keroro|Keroro]] pomaga przy naprawach w hangarze [[white-base|White Base]], popisuje się wiedzą o [[mobile-suit|mobile suitach]] przed [[kai-shiden|Kaiem]] i [[hayato-kobayashi|Hayato]], a potem sam pilnuje, żeby nie powiedzieć o Gundamie nic, co mogłoby zmienić rodowód maszyn.
+
+W [[srw-oe-ep5-bohater-lamuness-znow-wyrusza|Świecie Hara-Hara]] [[natsumi-hinata|Natsumi Hinata]] spotyka [[hero-lamuness|Lamunessa]] i [[da-cider|Da Cidera]]. Unieruchomiona dziewczyna najpierw prosi o ratunek, ale w krytycznej chwili sama przemienia się przy użyciu gadżetu od Giroro i pokonuje ostatniego Monskara. Jej obecność łączy obie historie, nie wyjaśniając jeszcze sposobu dotarcia do tego świata.
 }}
 
 {{zrodlo gra=wspolne

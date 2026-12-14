@@ -134,6 +134,9 @@ export function przypisaniaDostaw({ root = '.' } = {}) {
  * `null` — dostawa serii nie podaje; `undefined` — nazwy nie ma wśród stron serii.
  */
 export function slugSerii(nazwa, strony) {
+  // OE 5-5: encja HTML i komentarz ekstraktora nie są częścią tytułu serii.
+  nazwa = String(nazwa).replace(/&amp;/g, '&')
+    .replace(/\s*\*\(odziedziczona z profilu bazowego\)\*\s*$/, '').trim();
   if (BRAK_SERII.some((re) => re.test(nazwa))) return null;
   if (INNE_NAZWY_SERII[nazwa]) return INNE_NAZWY_SERII[nazwa];
   const szukana = normalizujNazwe(nazwa);
