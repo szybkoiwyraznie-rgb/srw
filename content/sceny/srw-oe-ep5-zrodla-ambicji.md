@@ -6,7 +6,7 @@ epizod: srw-oe-ep5
 numer_sceny: "5-4"
 streszczenie: Próba zabójstwa Chirico w bazie Red Shoulder na Odonie przeradza się we wspólną ucieczkę czterech żołnierzy. Rozkaz Pailsena ratuje ich przed pościgiem, ale nie kończy sporu o niezwykłą przeżywalność Chirico.
 postacie: [chirico-cuvie, gregore-garosh, murza-melym, byman-hagard, inge-riemann, yoran-pailsen, zolnierz-red-shoulder, oficer-gilgameshu, control-ai]
-mechy: [scopedog-rsc-chirico, scopedog-rsc-gregore, scopedog-rsc-murza, scopedog-rsc-byman, scopedog-tc-rs, scopedog-tc-rs-m, turret]
+mechy: [scopedog-rsc-chirico, scopedog-rsc-gregore, scopedog-rsc-murza, scopedog-rsc-byman, turret]
 pojecia: [astragius, odon, melkia, zwiazek-gilgamesh, balarant, wojna-stuletnia, armored-trooper, red-shoulder, anomalny-ocalaly]
 pochodzenie: skrypt
 zrodla:

@@ -143,7 +143,7 @@ test('maszyny bez podanej klasy świadomie nie dostają tagu rodzaju jednostki',
     'nekton-assault', 'nekton-creek', 'nekton-hauser', 'novel-d-sserd', 'real-pg-gundam', 'redler', 'redler-viola', 'rvf-25-messiah-battroid',
     // Scopedogi mają własną klasę AT; nie są Mobile Suitami ani Super Robotami.
     'scopedog-rsc-byman', 'scopedog-rsc-chirico', 'scopedog-rsc-gregore', 'scopedog-rsc-murza',
-    'scopedog-tc-rs', 'scopedog-tc-rs-m', 'shalbandes', 'shield-liger',
+    'shalbandes', 'shield-liger',
     'vasage', 'vf-25f-messiah-battroid', 'vf-25g-messiah-battroid', 'zordo-xx',
   ]);
 });

@@ -94,3 +94,20 @@ Poza Domem i Gurren Laganniem baza nie ma już par różniących się wyłączni
 Liczba stron spada o scalone duplikaty (Dom), a strony zyskują dodatkowe sekcje parametrów.
 Test `test/scalenie-modeli.test.js` pilnuje obu stron reguły: scalone modele mają komplet
 profili i sekcji, a modele różniące się kolorem lub uzbrojeniem pozostają osobnymi wpisami.
+
+
+## Doprecyzowanie właściciela po OE 5-4 (2026-12-01)
+
+Scopedogi występują w **czterech typach**, po jednym na każdego nazwanego bohatera.
+**Scopedog TC-RS to typ maszyny Chirico**, a **Scopedog TC-RS/M to typ maszyny
+Gregore’a**. Murza i Byman zachowują dwa pozostałe, osobne typy. Wcześniejsze
+utworzenie sześciu stron było błędną interpretacją rekordów dostawy.
+
+Jawna identyfikacja właściciela rozstrzyga tożsamość mimo różnych tabel uzbrojenia.
+Zachowane slugi `scopedog-rsc-chirico` i `scopedog-rsc-gregore` zawierają po dwa
+pełne zestawy parametrów: bohatera i Żołnierza Red Shoulder. Drugie profile są
+w `w_gre_dodatkowe`, z oryginalnymi nazwami i proweniencją. Obaj użytkownicy typu
+mają dwukierunkowe relacje załogi. W scenie i epizodzie są tylko cztery Scopedogi;
+`scopedog-tc-rs` i `scopedog-tc-rs-m` nie są dodatkowymi encjami ani przekierowaniami.
+Surowa dostawa i skrypt pozostają niezmienione. Nie oznacza to, że przeciwnicy
+używają tego samego fizycznego egzemplarza co bohater.

@@ -16,7 +16,7 @@ const delivered = raw.split('--- SKRYPT ---')[1].split('--- UCZESTNICY ---')[0]
 const archive = fs.readFileSync('episodes/srw-oe/ep005.md', 'utf8');
 const scene = bySlug.get('srw-oe-ep5-zrodla-ambicji');
 const episode = bySlug.get('srw-oe-ep5');
-const mechs = ['scopedog-rsc-chirico', 'scopedog-rsc-gregore', 'scopedog-rsc-murza', 'scopedog-rsc-byman', 'scopedog-tc-rs', 'scopedog-tc-rs-m', 'turret'];
+const mechs = ['scopedog-rsc-chirico', 'scopedog-rsc-gregore', 'scopedog-rsc-murza', 'scopedog-rsc-byman', 'turret'];
 const crew = ['chirico-cuvie', 'gregore-garosh', 'murza-melym', 'byman-hagard', 'zolnierz-red-shoulder', 'zolnierz-red-shoulder'];
 const stages = ['Źródła ambicji', 'Baza Odon', 'Baza Odon / Opuszczony magazyn', 'Baza Odon / Centrum kontroli',
   'Baza Odon / Opuszczony magazyn', 'Baza Odon / Hangar AT', 'Wydostanie się z bazy', 'Rozkaz Pailsena',
@@ -47,9 +47,9 @@ test('jedenaście etapów skryptu i analizy, powtórzone lokacje zachowują kole
 
 test('wszystkie Scopedogi mają własne profile, kompletną wzajemną załogę i odsyłacze', () => {
   assert.deepEqual(scene.mechy, mechs);
-  for (const [i, slug] of mechs.slice(0, 6).entries()) {
+  for (const [i, slug] of mechs.slice(0, 4).entries()) {
     const mech = bySlug.get(slug);
-    assert.deepEqual(mech.piloci, [crew[i]]);
+    assert.deepEqual(mech.piloci, i < 2 ? [crew[i], 'zolnierz-red-shoulder'] : [crew[i]]);
     assert.ok(bySlug.get(crew[i]).mechy.includes(slug));
     assert.equal(mech.seria, 'votoms-red-shoulder-document');
     const profile = JSON.parse(mech.w_gre['srw-oe']);
@@ -59,8 +59,8 @@ test('wszystkie Scopedogi mają własne profile, kompletną wzajemną załogę i
     // Pełne wiersze uzbrojenia, także kontynuacje efektów, pozostają widoczne.
     const source = raw.split(`\n## ${profile.profil}\n`)[1].split('\n---\n')[0];
     for (const row of source.split('\n').filter(l => l.startsWith('|'))) assert.ok(mech.body.includes(row), `${slug}: ${row}`);
-    assert.equal(profileWGrze(mech, 'srw-oe').length, 1);
-    for (const other of mechs.slice(0, 6).filter(m => m !== slug)) assert.ok(mech.body.includes(`[[${other}|`));
+    assert.equal(profileWGrze(mech, 'srw-oe').length, i < 2 ? 2 : 1);
+    for (const other of mechs.slice(0, 4).filter(m => m !== slug)) assert.ok(mech.body.includes(`[[${other}|`));
     if (i < 4) {
       assert.match(mech.body, /Oddział Gregore'a/);
       assert.match(mech.body, /Zdolność stanu grupy \(warunkowa, nie przypisanie macierzyste\)/);
@@ -124,7 +124,32 @@ test('nawiązanie do pojedynczej OVA, Sunsa i rozdział 2 pozostają zapowiedzia
   assert.match(analysis, /to zamiar, nie pokazana realizacja/);
   assert.match(analysis, /nie pokazuje takiego spotkania/);
   assert.match(analysis, /nie kolejna misja/);
-  const fresh = [...new Set([...crew, 'inge-riemann', 'yoran-pailsen', ...mechs.slice(0, 6)])];
+  const fresh = [...new Set([...crew, 'inge-riemann', 'yoran-pailsen', ...mechs.slice(0, 4)])];
   for (const slug of fresh) assert.doesNotMatch(bySlug.get(slug).body, /Fyana|Virgil Carson|Wiseman|Perfect Soldier/);
   assert.match(bySlug.get('anomalny-ocalaly').body, /Według niego/);
+});
+
+test('korekta właściciela: tylko cztery typy, TC-RS to Chirico, a TC-RS/M to Gregore', () => {
+  assert.deepEqual(pages.filter(p => p.typ === 'mech' && p.slug.startsWith('scopedog')).map(p => p.slug).sort(), mechs.slice(0, 4).sort());
+  const pairs = [
+    ['scopedog-tc-rs', 'scopedog-rsc-chirico', 'Scopedog TC-RS', 'Chirico'],
+    ['scopedog-tc-rs-m', 'scopedog-rsc-gregore', 'Scopedog TC-RS (Scopedog TC-RS/M)', 'Gregore'],
+  ];
+  for (const [old, slug, profile, name] of pairs) {
+    assert.equal(bySlug.has(old), false, 'bez dodatkowego typu dla żołnierzy');
+    const mech = bySlug.get(slug);
+    const additional = JSON.parse(mech.w_gre_dodatkowe[0]);
+    assert.equal(additional.gra, 'srw-oe');
+    assert.equal(additional.dostawa, 'dostawy/srw-oe/OE_5_4.md');
+    assert.equal(additional.profil, profile);
+    assert.match(mech.body, new RegExp(`## Parametry — ${name}`));
+    const enemySection = mech.body.split('## Parametry — Żołnierz Red Shoulder')[1];
+    const source = raw.split(`\n## ${profile}\n`)[1].split('\n---\n')[0];
+    for (const row of source.split('\n').filter(l => l.startsWith('|'))) assert.ok(enemySection.includes(row));
+    assert.deepEqual(bySlug.get('zolnierz-red-shoulder').mechy, mechs.slice(0, 2));
+    for (const page of pages) {
+      assert.ok(!page.body.includes(`[[${old}|`), `${page.slug}: brak martwego odsyłacza`);
+      assert.ok(!(page.mechy ?? []).includes(old));
+    }
+  }
 });

@@ -82,7 +82,7 @@ test('modele różniące się kolorem albo uzbrojeniem zostają osobnymi stronam
 });
 
 test('każdy zestaw parametrów renderuje się jako tabelę z wierszami dostawy', () => {
-  for (const slug of ['dom', 'gurren-lagann']) {
+  for (const slug of ['dom', 'gurren-lagann', 'scopedog-rsc-chirico', 'scopedog-rsc-gregore']) {
     const strona = bySlug.get(slug);
     const { html } = renderMarkdown(strona.body);
     const zestawy = profile(strona);

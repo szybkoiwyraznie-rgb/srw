@@ -50,6 +50,4 @@ Uzbrojenie obejmuje Arm Punch, Handy Solid Shooter i Solid Shooter, szczególnie
 - [[scopedog-rsc-chirico|Scopedog RSC (Chirico)]]
 - [[scopedog-rsc-gregore|Scopedog RSC (Gregore)]]
 - [[scopedog-rsc-murza|Scopedog RSC (Murza)]]
-- [[scopedog-tc-rs|Scopedog TC-RS]]
-- [[scopedog-tc-rs-m|Scopedog TC-RS/M]]
 }}

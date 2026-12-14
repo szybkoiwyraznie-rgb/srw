@@ -50,6 +50,4 @@ Uzbrojenie obejmuje Arm Punch, ciężki karabin masz. Kai i działko Gatling. Ka
 - [[scopedog-rsc-chirico|Scopedog RSC (Chirico)]]
 - [[scopedog-rsc-gregore|Scopedog RSC (Gregore)]]
 - [[scopedog-rsc-byman|Scopedog RSC (Byman)]]
-- [[scopedog-tc-rs|Scopedog TC-RS]]
-- [[scopedog-tc-rs-m|Scopedog TC-RS/M]]
 }}

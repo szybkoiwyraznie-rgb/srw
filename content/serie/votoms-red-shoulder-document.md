@@ -15,7 +15,7 @@ utworzono: 2026-12-01
 ---
 {{skrypt gra=srw-oe
 
-Historia brutalnych prób jednostki [[red-shoulder|Red Shoulder]] na [[odon|Odonie]]. W [[srw-oe-ep5-zrodla-ambicji|„Źródłach ambicji”]] [[yoran-pailsen|Pailsen]] i [[inge-riemann|Riemann]] spierają się o [[anomalny-ocalaly|niezwykłą przeżywalność]] [[chirico-cuvie|Chirico]], a [[gregore-garosh|Gregore]], [[byman-hagard|Byman]] i [[murza-melym|Murza]] z napastników stają się towarzyszami ucieczki. Każdy dysponuje inaczej wyposażonym Scopedogiem: [[scopedog-rsc-chirico|Chirico]], [[scopedog-rsc-gregore|Gregore]], [[scopedog-rsc-murza|Murza]] i [[scopedog-rsc-byman|Byman]]. Przeciw nim występują [[scopedog-tc-rs|Scopedogi TC-RS]] i [[scopedog-tc-rs-m|TC-RS/M]] [[zolnierz-red-shoulder|żołnierzy oddziału]].
+Historia brutalnych prób jednostki [[red-shoulder|Red Shoulder]] na [[odon|Odonie]]. W [[srw-oe-ep5-zrodla-ambicji|„Źródłach ambicji”]] [[yoran-pailsen|Pailsen]] i [[inge-riemann|Riemann]] spierają się o [[anomalny-ocalaly|niezwykłą przeżywalność]] [[chirico-cuvie|Chirico]], a [[gregore-garosh|Gregore]], [[byman-hagard|Byman]] i [[murza-melym|Murza]] z napastników stają się towarzyszami ucieczki. Każdy dysponuje inaczej wyposażonym Scopedogiem: [[scopedog-rsc-chirico|Chirico]], [[scopedog-rsc-gregore|Gregore]], [[scopedog-rsc-murza|Murza]] i [[scopedog-rsc-byman|Byman]]. Tych samych typów co maszyny Chirico i Gregore’a używają przeciwnicy — [[scopedog-rsc-chirico|Scopedogi TC-RS]] i [[scopedog-rsc-gregore|TC-RS/M]] [[zolnierz-red-shoulder|żołnierzy oddziału]].
 }}
 
 {{zrodlo gra=wspolne
