@@ -22,6 +22,19 @@ Scopedog [[chirico-cuvie|Chirico]] użyty podczas [[srw-oe-ep5-zrodla-ambicji|uc
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+### Ilustracja 1
+
+![Scopedog RSC (Chirico) — ilustracja 1 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Scopedog%20TC-RS%20(Chirico).png)
+
+### Ilustracja 2
+
+![Scopedog RSC (Chirico) — ilustracja 2 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Scopedog%20TC-RS%20(Chirico)%202.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry — Chirico
 
 Uzbrojenie obejmuje Arm Punch, działko Gatling, podwójne rakiety SMM i ciężki karabin maszynowy. Assault Combat przenika bariery i szczególnie zagraża większym celom.

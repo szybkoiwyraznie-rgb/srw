@@ -5,7 +5,7 @@ tytul: "Hero Lamuness"
 rola: pilot
 seria: ng-knight-lamune-40
 gry: [srw-oe]
-mechy: [king-squasher]
+mechy: [king-squasher, samurion]
 pochodzenie: skrypt
 tagi: [pilot, lamune-40]
 utworzono: 2026-12-01
@@ -17,6 +17,15 @@ Lamune Baba, uczeń podstawówki z Ziemi, występujący jako Bohater Lamuness. P
 W [[srw-oe-ep5-bohater-lamuness-znow-wyrusza|kolejnej wyprawie]] daje się namówić [[da-cider|Da Ciderowi]] na ratowanie pięknej dziewczyny w [[swiat-hara-hara|Świecie Hara-Hara]]. Zapewnia [[tama-q|Tamę-Q]], że chodzi mu wyłącznie o pomoc, choć nie potrafi ukryć nadziei na nagrodę. Razem z Da Ciderem pokonuje [[monskar|Monskary]], a gdy [[natsumi-hinata|Natsumi]] sama rozprawia się z ostatnim napastnikiem, kłóci się z towarzyszem o zasługi.
 
 Po przybyciu [[milk-arara|Milk]] i jej sióstr daje się wykorzystać jako przynęta odwracająca ich uwagę. Da Cider ucieka z Natsumi, zostawiając Lamunessa na kazanie. Zasugerowaną przez [[cocoa-arara|Cocoę]] możliwość pułapki od razu uznaje za sprawkę odrodzonego Goburikiego, mimo że [[tama-q|Tama-Q]] wcześniej nie potwierdził powrotu wroga.
+}}
+
+{{menu gra=srw-oe
+
+## Ilustracje
+
+### Ilustracja 1
+
+![Hero Lamuness — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Lamune%20Baba.png)
 }}
 
 {{menu gra=srw-oe

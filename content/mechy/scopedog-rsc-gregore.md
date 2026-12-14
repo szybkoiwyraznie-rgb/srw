@@ -22,6 +22,19 @@ Scopedog [[gregore-garosh|Gregore’a]], którym wydostaje się z [[odon|bazy Od
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+### Ilustracja 1
+
+![Scopedog RSC (Gregore) — ilustracja 1 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Scopedog%20TC-RS%20(Gregore).png)
+
+### Ilustracja 2
+
+![Scopedog RSC (Gregore) — ilustracja 2 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Scopedog%20TC-RS%20(Gregore)%202.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry — Gregore
 
 Uzbrojenie obejmuje Arm Punch odpychający trafionego przeciwnika, ciężki karabin maszynowy i naramienny zasobnik rakiet. Rakiety obejmują obszar ataku MAP i są skuteczne wobec celów lądowych.

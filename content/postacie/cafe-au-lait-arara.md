@@ -24,3 +24,12 @@ Złości ją ucieczka Da Cidera z [[natsumi-hinata|Natsumi]], do której wykorzy
 
 Cafe au Lait to Lesca (w zapisie angielskim także Leska), starsza siostra Milk i Cocoi. Tę samą postać źródło wymienia jako „Leska (Café au Lait)” ([Wikipedia, *NG Knight Ramune & 40*, Characters](https://en.wikipedia.org/wiki/NG_Knight_Ramune_%26_40); sprawdzono 2026-12-01).
 }}
+
+{{menu gra=srw-oe
+
+## Ilustracje
+
+### Ilustracja 1
+
+![Cafe au Lait Arara — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Lesca%20Arara.png)
+}}

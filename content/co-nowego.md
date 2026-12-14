@@ -1,5 +1,9 @@
 # Co nowego
 
+## 2026-12-01 22:45
+
+- [[assam-postac|Assam]] i [[seirohm-postac|Seirohm]] to świadomi [[rycerze-straznicy|Rycerze Strażnicy]]: pierwszy kieruje się bushidō, drugi rycerskim kodeksem. [[king-squasher|King Squasher]] przyjmuje formę [[samurion|Samurion]], a [[queen-cideron|Queen Cideron]] — [[yari-panther|Yari Panther]].
+
 ## 2026-12-01 22:44
 
 - W [[srw-oe-ep5-bohater-lamuness-znow-wyrusza|„Bohater Lamuness znów wyrusza”]] [[hero-lamuness|Lamuness]] i [[da-cider|Da Cider]] wracają do [[swiat-hara-hara|Świata Hara-Hara]], gdzie spotykają [[natsumi-hinata|Natsumi]]. Po walce z [[monskar|Monskarami]] dziewczyna sama kończy starcie przez przemianę; przybycie [[milk-arara|Milk]], [[cafe-au-lait-arara|Leski]] i [[cocoa-arara|Cocoi]] zmienia ratunek w pościg i podejrzenie pułapki.

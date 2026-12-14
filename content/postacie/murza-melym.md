@@ -19,6 +19,15 @@ Zagrożony pogrzebaniem w niszczonej sekcji wybiera ucieczkę razem z pozostały
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+### Ilustracja 1
+
+![Murza Melym — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Murza%20Melym.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 - **Nazwa skrócona:** Murza

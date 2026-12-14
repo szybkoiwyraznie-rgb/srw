@@ -19,6 +19,15 @@ Kiedy [[inge-riemann|Riemann]] zamierza wysadzić sekcję razem z całą czwórk
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+### Ilustracja 1
+
+![Byman Hagard — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Byman%20Hagard.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 - **Nazwa skrócona:** Byman

@@ -5,7 +5,7 @@ tytul: "Tama-Q"
 rola: wsparcie
 seria: ng-knight-lamune-40
 gry: [srw-oe]
-mechy: [king-squasher]
+mechy: [king-squasher, samurion]
 pochodzenie: skrypt
 tagi: [wsparcie, lamune-40]
 utworzono: 2026-12-01
@@ -17,6 +17,15 @@ Towarzysz i doradca [[hero-lamuness|Lamunessa]], wspierający go przy [[king-squ
 Rozpoznaje powracające [[monskar|Monskary]], lecz odmawia potwierdzenia wniosku, że oznacza to odrodzenie [[goburiki|Goburikiego]]. Ostrzega przed ostatnim przeciwnikiem atakującym [[natsumi-hinata|Natsumi]] i przyznaje, że bohaterowie nie zdążą jej osłonić.
 
 Po przybyciu sióstr Arara potwierdza, że potwory naprawdę się pojawiły. Kiedy [[milk-arara|Milk]] zarzuca Lamunessowi udawanie niewiniątka, Tama-Q staje po jej stronie i radzi mu się poddać.
+}}
+
+{{menu gra=srw-oe
+
+## Ilustracje
+
+### Ilustracja 1
+
+![Tama-Q — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Tama-Q.png)
 }}
 
 {{menu gra=srw-oe

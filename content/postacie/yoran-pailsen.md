@@ -18,3 +18,12 @@ W [[srw-oe-ep5-zrodla-ambicji|sporze z Riemannem]] przeciwstawia fascynację wyj
 
 Nie uważa własnej interwencji za zaprzeczenie teorii: dla niego cudowne nadejście pomocy także należy do przeżywalności Chirico. Na wiadomość o agencie Ministerstwa Wywiadu odpowiada, że podjął już odpowiednie kroki, po czym poleca [[inge-riemann|Riemannowi]] nadal obserwować żołnierza.
 }}
+
+{{menu gra=srw-oe
+
+## Ilustracje
+
+### Ilustracja 1
+
+![Yoran Pailsen — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Yoran%20Pailsen.png)
+}}

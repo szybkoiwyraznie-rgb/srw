@@ -18,6 +18,19 @@ Scopedog [[murza-melym|Murzy]], do którego pilot wsiada podczas [[srw-oe-ep5-zr
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+### Ilustracja 1
+
+![Scopedog RSC (Murza) — ilustracja 1 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Scopedog%20TC-RS%20(Murza).png)
+
+### Ilustracja 2
+
+![Scopedog RSC (Murza) — ilustracja 2 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Scopedog%20TC-RS%20(Murza)%202.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 Uzbrojenie obejmuje Arm Punch, ciężki karabin masz. Kai i działko Gatling. Karabin zapewnia Gardę, a wyposażenie obejmuje także naprawę sojuszników.

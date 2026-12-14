@@ -18,6 +18,19 @@ Jedna z postaci bojowych [[monskar|Monskarów]], spotkanych podczas [[srw-oe-ep5
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+### Ilustracja 1
+
+![Monskar Neppoon — ilustracja 1 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Neppoon.png)
+
+### Ilustracja 2
+
+![Monskar Neppoon — ilustracja 2 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Neppoon%202.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 Walczy parasolem, karabinem maszynowym i miotaczem ognia. Karabin jest szczególnie skuteczny przeciw celom powietrznym, ogień może zadawać dodatkowe obrażenia, a blok tarczą ogranicza obrażenia podczas obrony.

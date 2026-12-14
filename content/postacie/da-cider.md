@@ -5,7 +5,7 @@ tytul: "Da Cider"
 rola: pilot
 seria: ng-knight-lamune-40
 gry: [srw-oe]
-mechy: [queen-cideron]
+mechy: [queen-cideron, yari-panther]
 pochodzenie: skrypt
 tagi: [pilot, lamune-40]
 utworzono: 2026-12-01
@@ -17,6 +17,15 @@ Towarzysz [[hero-lamuness|Lamunessa]], który pojawia się nagle w jego pokoju w
 Widząc uwięzioną [[natsumi-hinata|Natsumi]], chce ratować ją osobiście, co budzi zazdrość [[hebi-metako|Hebi Metako]]. Pojawienie się [[monskar|Monskarów]] go zaskakuje: uważał zagrożenie ze strony [[goburiki|Goburikiego]] za zakończone. Walczy u boku Lamunessa, a potem przypisuje sobie zasługę uratowania dziewczyny.
 
 Kiedy [[milk-arara|Milk]] i [[cafe-au-lait-arara|Lesca]] ruszają za nimi w [[hulk-gunship|Hulk Gunship]], każe Lamunessowi zostać w miejscu, po czym zabiera Natsumi i ucieka. Drwi z oszukanego kolegi i obiecuje odebrać także jego nagrodę. Nie wie o późniejszym podejrzeniu pułapki; sama ucieczka nie rozstrzyga, czy znów stanie się wrogiem.
+}}
+
+{{menu gra=srw-oe
+
+## Ilustracje
+
+### Ilustracja 1
+
+![Da Cider — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Da%20Cider.png)
 }}
 
 {{menu gra=srw-oe

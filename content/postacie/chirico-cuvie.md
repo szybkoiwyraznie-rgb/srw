@@ -21,6 +21,15 @@ Po wydostaniu się z bazy nadal zachowuje czujność. Czwórkę ratuje dopiero r
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+### Ilustracja 1
+
+![Chirico Cuvie — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Chirico%20Cuvie.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 - **Nazwa skrócona:** Chirico

@@ -16,3 +16,12 @@ Jedna z sióstr Arara, która zauważa użycie [[transporter-czasoprzestrzenny|t
 
 Reaguje gniewem na zachwyt Lamunessa nad [[natsumi-hinata|Natsumi]] i na nadzieję, że uratowana dziewczyna go wynagrodzi. Nie daje mu uniknąć odpowiedzialności ani przez udawanie niewiniątka, ani przez zgodę z przypuszczeniami jej sióstr. Nawet wiadomość o [[monskar|Monskarach]] i obawa przed powrotem [[goburiki|Goburikiego]] nie kończą kazania.
 }}
+
+{{menu gra=srw-oe
+
+## Ilustracje
+
+### Ilustracja 1
+
+![Milk Arara — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Milk%20Arara.png)
+}}

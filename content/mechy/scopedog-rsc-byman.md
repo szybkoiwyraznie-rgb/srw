@@ -18,6 +18,19 @@ Scopedog [[byman-hagard|Bymana]], którym pilot ucieka z [[odon|Odonu]]. W [[srw
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+### Ilustracja 1
+
+![Scopedog RSC (Byman) — ilustracja 1 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Scopedog%20TC-RS%20(Byman).png)
+
+### Ilustracja 2
+
+![Scopedog RSC (Byman) — ilustracja 2 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Scopedog%20TC-RS%20(Byman)%202.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 Uzbrojenie obejmuje Arm Punch, Handy Solid Shooter i Solid Shooter, szczególnie groźny dla okrętów i większych celów. Maszyna może też uzupełniać EN sprzymierzeńców.

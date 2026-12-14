@@ -18,3 +18,12 @@ W [[srw-oe-ep5-zrodla-ambicji|próbie na Odonie]] nakazuje [[gregore-garosh|Greg
 
 Po interwencji Pailsena nie uznaje ocalenia za dowód niezwykłych zdolności: wskazuje na brak amunicji i jedzenia oraz zewnętrzny rozkaz ratunkowy. Ustępuje przełożonemu, lecz zapowiada pozbycie się całej czwórki pod Sunsą. Donosi także o wykryciu agenta Ministerstwa Wywiadu; rozmowa kończy się poleceniem dalszej obserwacji Chirico.
 }}
+
+{{menu gra=srw-oe
+
+## Ilustracje
+
+### Ilustracja 1
+
+![Inge Riemann — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Inge%20Riemann.png)
+}}

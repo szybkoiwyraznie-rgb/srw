@@ -18,6 +18,19 @@ Jedna z postaci bojowych [[monskar|Monskarów]], które pojawiają się w [[swia
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+### Ilustracja 1
+
+![Monskar Medessa — ilustracja 1 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Medessa.png)
+
+### Ilustracja 2
+
+![Monskar Medessa — ilustracja 2 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Medessa%202.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 Posługuje się kosą i porażeniem prądem. Wyładowanie może ogłuszyć cel i uniemożliwić kontratak.

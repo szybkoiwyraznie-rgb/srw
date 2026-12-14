@@ -18,3 +18,12 @@ Gdy ostatni potwór rzuca się na nią, a wybawcy nie mogą zdążyć z pomocą,
 
 Da Cider przekonuje ją, by oddaliła się z nim przed pościgiem. Natsumi przystaje na to, ale niepokoi ją mówienie o nagrodzie i nie jest pewna, czy może mu zaufać. Późniejsze podejrzenie [[cocoa-arara|Cocoi]], że była przynętą, nie dowodzi jej świadomego udziału w pułapce; scena nie wyjaśnia także, jak znalazła się w tym świecie.
 }}
+
+{{menu gra=srw-oe
+
+## Ilustracje
+
+### Ilustracja 1
+
+![Natsumi Hinata — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Natsumi%20Hinata.png)
+}}
