@@ -28,6 +28,13 @@ W [[zoids-chaotic-century|Zoids: Chaotic Century]] Schubaltz jest oficerem Guylo
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+![Karl Lichten Schubaltz — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Karl%20Lichen%20Schubaltz.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 ### W oddziale gracza

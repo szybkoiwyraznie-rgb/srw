@@ -301,13 +301,13 @@ test('opisy encji mówią o świecie, nie o rekordach gry (ADR 0018, 0020)', () 
   }
 });
 
-test('ilustracje właściciela: 402 pliki przy 312 encjach, w tym postacie i mechy bez dostawy tekstowej', () => {
+test('ilustracje właściciela: 408 plików przy 316 encjach, w tym postacie i mechy bez dostawy tekstowej', () => {
   const manifest = JSON.parse(fs.readFileSync('media/ilustracje.json', 'utf8'));
   assert.equal(manifest.weryfikacjaZdalna, false, 'nie deklarujemy obejrzenia ilustracji');
   // Bieżący stan manifestu jest przypięty tylko tutaj. Testy poszczególnych dostaw sprawdzają
   // własne klucze i to, że manifest nie jest starszy od nich — kolejna dostawa zmienia ten jeden test.
-  assert.equal(Object.keys(manifest.encje).length, 312);
-  assert.equal(Object.values(manifest.encje).flat().length, 402);
+  assert.equal(Object.keys(manifest.encje).length, 316);
+  assert.equal(Object.values(manifest.encje).flat().length, 408);
   assert.equal(manifest.dostarczono, '2026-12-01', 'data ostatniej dostawy ilustracji');
   // Pole „uwaga” ma opisywać bieżący stan, a nie liczby sprzed kolejnych dostaw.
   const wszystkie = Object.values(manifest.encje).flat();
@@ -617,12 +617,14 @@ test('dostawa ilustracji SRW Y (2026-11-09): osiem jednostek i szesnaście portr
     'gauma': 'Gauma',
   };
   for (const [slug, name] of Object.entries(portrety)) {
-    assert.deepEqual(manifest.encje[slug], [`characters/${name}.png`], slug);
-    const body = bySlug.get(slug).body;
-    assert.equal((body.match(/^## Ilustracje$/gm) ?? []).length, 1, `${slug}: galeria`);
-    assert.match(body, /\{\{menu gra=srw-y\n\n## Ilustracje/, `${slug}: zakres gry`);
-    assert.ok(body.includes(`${manifest.baseUrl}/characters/${encodeURIComponent(name)}.png`),
-      `${slug}: adres portretu`);
+    assert.ok(manifest.encje[slug].includes(`characters/${name}.png`), slug);
+    // Historyczna dostawa dotyczy galerii Y; ta sama postać może dostać portret w OE.
+    const galleries = [...bySlug.get(slug).body.matchAll(/\{\{menu gra=srw-y\n\n## Ilustracje\n([\s\S]*?)\n\}\}/g)];
+    assert.equal(galleries.length, 1, `${slug}: jedna galeria Y`);
+    const gallery = galleries[0][1];
+    assert.equal([...gallery.matchAll(/!\[/g)].length, 1, `${slug}: jeden portret Y`);
+    assert.ok(gallery.includes(`${manifest.baseUrl}/characters/${encodeURIComponent(name)}.png`),
+      `${slug}: adres portretu Y`);
   }
   assert.ok(manifest.dostarczono >= '2026-11-09', 'manifest nie jest starszy od tej dostawy');
   assert.equal(manifest.weryfikacjaZdalna, false);

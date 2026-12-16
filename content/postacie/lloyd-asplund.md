@@ -18,3 +18,10 @@ Po starciu przedstawia [[karl-lichten-schubaltz|Schubaltzowi]] wywód, że przyb
 
 Komentuje też, że Suzaku jako Japończyk wybrał współpracę z [[swiete-imperium-britannii|Britannią]] zamiast walki z nią. Nie zraża to pilota, choć Cecile uważa uwagę za nietaktowną.
 }}
+
+{{menu gra=srw-oe
+
+## Ilustracje
+
+![Lloyd Asplund — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Lloyd%20Asplund.png)
+}}

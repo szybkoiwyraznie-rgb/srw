@@ -20,6 +20,15 @@ Suzaku wykorzystuje Lancelota do ratowania Lloyda i mieszkańców. W walce z [[m
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+![Lancelot — ilustracja 1 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Lancelot.png)
+
+![Lancelot — ilustracja 2 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Lancelot%202.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 Blaze Luminous osłabia obrażenia podczas obrony kosztem energii. Slash Harken pozwala uderzyć i odskoczyć, a Messer Mode przebija linię przeciwników. VARIS osłabia obronę; jego pełna moc może wywołać Wstrząs. Maser Vibration Sword odpycha trafioną maszynę.
