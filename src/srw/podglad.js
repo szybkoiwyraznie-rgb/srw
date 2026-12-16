@@ -94,7 +94,7 @@ export function podepnijPodglad(dokument = globalThis.document) {
       otworzPodglad(przycisk, dokument);
       return;
     }
-    if (cel === okno) zamknijPodglad(); // tło modala
+    if (cel === okno || cel === obraz) zamknijPodglad(); // tło modala lub sama ilustracja
   };
 
   const klikWScenie = (zdarzenie) => {
