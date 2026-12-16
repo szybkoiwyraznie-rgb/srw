@@ -69,7 +69,7 @@ export function ostatnieBlokiDuchow() {
     const tekst = fs.readFileSync(path.join(KATALOG, plik), 'utf8').replace(/\r/g, '');
     for (const m of tekst.matchAll(/^#{3,4} ([^\n]+)\n([\s\S]*?)(?=^#{3,4} |$(?![\s\S]))/gm)) {
       const wiersze = blokDuchow(m[2]);
-      if (wiersze) ostatnie.set(m[1].trim(), { plik, wiersze });
+      if (wiersze) ostatnie.set(m[1].trim(), { plik, wiersze, przeciwnik: /\*\*Przekierowanie po stronie gracza/.test(m[2]) });
     }
   }
   return ostatnie;
@@ -92,7 +92,7 @@ export function ostatnieBlokiUmiejetnosci() {
     const tekst = fs.readFileSync(path.join(KATALOG, plik), 'utf8').replace(/\r/g, '');
     for (const m of tekst.matchAll(/^#{3,4} ([^\n]+)\n([\s\S]*?)(?=^#{3,4} |$(?![\s\S]))/gm)) {
       const wiersze = blokUmiejetnosci(m[2]);
-      if (wiersze) ostatnie.set(m[1].trim(), { plik, wiersze });
+      if (wiersze) ostatnie.set(m[1].trim(), { plik, wiersze, przeciwnik: /\*\*Przekierowanie po stronie gracza/.test(m[2]) });
     }
   }
   return ostatnie;

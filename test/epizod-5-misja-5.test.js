@@ -32,7 +32,7 @@ test('OE 5-5 zachowuje oryginalne bajty i cały wcześniejszy początek archiwum
   const marker = '\n## Bohater Lamuness znów wyrusza\n';
   const prefix = archive.slice(0, archive.indexOf(marker));
   assert.equal(createHash('sha256').update(prefix).digest('hex'), '58eda63cbfaa9175a94ceeb709757039f06a3f1389041a8dd8252ddb53babc27');
-  assert.equal(archive.slice(prefix.length), `\n${delivered}\n\n---\n`);
+  assert.ok(archive.slice(prefix.length).startsWith(`\n${delivered}\n\n---\n`));
   assert.equal(scene.numer_sceny, '5-5');
   assert.equal(scene.epizod, episode.slug);
   assert.equal(fs.existsSync('google_drive'), false);
@@ -131,7 +131,10 @@ test('nawiązanie do pierwszego odcinka odróżnia pierwszą podróż od powrotu
     .filter(l => l.startsWith('| ')).slice(1).map(l => l.split('|')[1].trim());
   const newMotifs = motifs(scene.body, '## Wątki w scenie');
   assert.equal(newMotifs.length, 7);
-  assert.deepEqual(motifs(episode.body, '## Wątki fabularne').slice(-7), newMotifs);
+  const all = motifs(episode.body, '## Wątki fabularne');
+  const start = all.indexOf(newMotifs[0]);
+  assert.ok(start >= 0);
+  assert.deepEqual(all.slice(start, start + newMotifs.length), newMotifs);
 });
 
 test('granica wiedzy: pułapka, powrót Goburikiego i zmiana strony Da Cidera nie są potwierdzone', () => {

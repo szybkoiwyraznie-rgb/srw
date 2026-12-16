@@ -1,5 +1,10 @@
 # Co nowego
 
+## 2026-12-01 22:46
+
+- W [[srw-oe-ep5-bialy-rycerz|„Białym rycerzu”]] [[suzaku-kururugi|Suzaku]], [[cecile-croomy|Cecile]] i [[lloyd-asplund|Lloyd]] trafiają na [[planeta-zi|Zi]]. [[lancelot|Lancelot]] i [[iron-kong-ss|Iron Kong SS]] odpierają bandytów, a [[karl-lichten-schubaltz|Schubaltz]] bierze przybyszy pod opiekę. Suzaku, który celowo oszczędzał kokpity wrogów, dobrowolnie przyjmuje służbę u majora.
+- Wojna [[imperium-guylos|Guylos]] z [[republika-helic|Helic]] splata się z przybyszami spoza planety: [[connect-force|Connect]] próbuje dotrzeć do Republiki, podczas gdy z Imperium kontaktują się potajemnie inni, nieujawnieni obcy.
+
 ## 2026-12-01 22:45
 
 - [[assam-postac|Assam]] i [[seirohm-postac|Seirohm]] to świadomi [[rycerze-straznicy|Rycerze Strażnicy]]: pierwszy kieruje się bushidō, drugi rycerskim kodeksem. [[king-squasher|King Squasher]] przyjmuje formę [[samurion|Samurion]], a [[queen-cideron|Queen Cideron]] — [[yari-panther|Yari Panther]].

@@ -33,6 +33,8 @@ Przed [[srw-oe-ep5-brama-warp|skokiem do układu Frontier]] Connect współpracu
 Nazywanie całej formacji Dai-Gurren Teamem jest pomysłem [[kamina|Kaminy]], nie zmianą jej nazwy — Seishiro przypomina mu, że należy do Connect Force. Atak [[mucus|Mucus]] pod wodzą [[viral|Virala]] wymusza rozdzielenie zadań: [[macross-quarter|Macross Quarter]] chroni bramę i [[ark-ship|Ark Ship]], a oddział [[white-base|White Base]] broni [[stacja-mars|stacji marsjańskiej]]. Kiedy Viral rusza ku statkowi, [[exart|Exart]] i [[gurren-lagann|Gurren Lagann]] podejmują pościg za zgodą [[bright-noa|Brighta]].
 
 W [[srw-oe-ep5-viral-zwierzoczlowiek|kolejnej walce o bramę]] pakt z [[sily-kolonii|siłami kolonii]] sprowadza na pomoc [[gundam-exia|Exię]] [[setsuna-f-seiei|Setsuny]]. Ocalenie infrastruktury wymaga jednak wyładowania [[vasage|Vasage]], po którym sprzymierzeniec zasypia, a termin podróży przesuwa się o kilka dni. Federacja i siły kolonii przysyłają w tym czasie obrońców bramy; Exia obejmuje obronę ziemskiego oddziału Connect, nie dołączając bezpośrednio do sił wyprawy. Przed wymarszem [[suol|Suol]] zachęca członków formacji do poznawania nowych ludzi i światów, a [[yoko|Yoko]] oficjalnie obejmuje opiekę nad [[klasa-obrony-ziemi|Klasą Obrony Ziemi]].
+
+W czasie [[srw-oe-ep5-bialy-rycerz|przybycia Suzaku na Zi]] Connect próbuje nawiązać kontakt z [[republika-helic|Republiką Helic]]. Równocześnie inni, nieujawnieni obcy potajemnie kontaktują się z [[imperium-guylos|Imperium Guylos]]. Nie oznacza to jeszcze spotkania Suzaku z organizacją ani zawarcia sojuszu z którymkolwiek państwem.
 }}
 
 {{zrodlo gra=srw-oe

@@ -12,4 +12,8 @@ utworzono: 2026-12-01
 Planeta położona daleko na krańcu galaktyki, zamieszkana przez metaliczne formy życia — [[zoidy|Zoidy]]. W wojnie Imperium z Republiką istoty te stały się najpotężniejszą bronią.
 
 Na jej pustkowiach [[srw-oe-ep5-chlopiec-z-planety-zi|zaczyna się podróż]] [[van-flyheight|Vana]], [[fiona-elisi-linette|Fiony]] i [[zeke|Zeke’a]]. Napad [[viola|Violi]] prowadzi do przebudzenia [[shield-liger|Shield Ligera]], a spotkanie z [[moonbay|Moonbay]] i [[irvine|Irvine’em]] otwiera drogę do wspólnego wymarszu. Van musi rozważyć bezpieczeństwo swojej wioski, zanim wróci tam z cennym [[organoid|Organoidem]].
+
+W [[srw-oe-ep5-bialy-rycerz|„Białym rycerzu”]] dwa miejscowe państwa zostają nazwane: [[imperium-guylos|Imperium Guylos]] i [[republika-helic|Republika Helic]]. Z Guylos kontaktują się potajemnie nieujawnieni obcy, a do kontaktu z Republiką dąży [[connect-force|Connect]].
+
+[[suzaku-kururugi|Suzaku]], [[cecile-croomy|Cecile]] i [[lloyd-asplund|Lloyd]] trafiają tu z Lancelotem bez wiedzy o drodze powrotnej. Obrona imperialnej wioski przed bandytami przynosi im opiekę [[karl-lichten-schubaltz|Schubaltza]].
 }}

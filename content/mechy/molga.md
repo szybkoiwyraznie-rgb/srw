@@ -14,6 +14,8 @@ utworzono: 2026-12-01
 {{skrypt gra=srw-oe
 
 [[zoidy|Zoid]] wykorzystywany przez [[pilot-zoida|bandytów]] na [[planeta-zi|Zi]]. W [[srw-oe-ep5-chlopiec-z-planety-zi|pierwszej walce Vana]] Molgi należą do sił próbujących przejąć [[zeke|Zeke’a]] na rozkaz [[viola|Violi]].
+
+W [[srw-oe-ep5-bialy-rycerz|obronie wioski]] na terytorium [[imperium-guylos|Guylos]] Molgi bandytów otrzymują rozkaz spalenia osady, podczas gdy [[redler|Redlery]] mają zająć [[lancelot|Lancelota]]. Interwencja [[iron-kong-ss|Iron Konga SS]] i Suzaku kończy napad.
 }}
 
 {{menu gra=srw-oe

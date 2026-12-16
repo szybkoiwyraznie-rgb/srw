@@ -41,22 +41,35 @@ const stronyPilotow = strony.filter((s) => s.typ === 'postac'
  * figuruje w tej grze — profil „Zero” z dostawy 4-4 to strona Leloucha (decyzja
  * właściciela o Zero, 2026-11-27).
  */
-const dlaStrony = (mapa, strona) => mapa.get(strona.tytul) ?? mapa.get(strona.pseudonim_w_grze?.['srw-oe']);
+const dlaStrony = (mapa, strona) => mapa.get(strona.tytul) ?? mapa.get(strona.pseudonim_w_grze?.['srw-oe'])
+  // Krótki nagłówek pilota jest czasem nazwiskiem (Schubaltz), nie pseudonimem.
+  ?? (stronyPilotow.filter(p => p.typ === 'postac' && (p.gry ?? []).includes('srw-oe')
+    && p.tytul.split(' ').at(-1) === strona.tytul.split(' ').at(-1)).length === 1
+    ? mapa.get(strona.tytul.split(' ').at(-1)) : undefined);
 
 /** Sekcja Komend Ducha z ciała strony (albo null) — obejmuje też sekcje tuż przed `}}` i nagłówki pogrubione. */
 const sekcjaDuchow = (body) =>
   /(?:### Komendy Ducha|\*\*Komendy Ducha[^\n]*)\n([\s\S]*?)(?:\n\n|\n\}\}|$)/.exec(body)?.[1] ?? null;
 
 /** Blok parametrów SRW OE ze strony postaci (albo całe ciało jako zapas). */
-const blokParametrowOE = (body) =>
-  /\{\{menu gra=srw-oe[\s\S]*?## Parametry[\s\S]*?\n\}\}/.exec(body)?.[0] ?? body;
+const blokParametrowOE = (body, dostawa) => {
+  const blok = [...body.matchAll(/\{\{menu gra=srw-oe\n([\s\S]*?)\n\}\}/g)]
+    .map(m => m[1]).find(b => b.includes('## Parametry')) ?? body;
+  // Profil przeciwnika nie nadpisuje sojuszniczego tylko dlatego, że jest niżej
+  // w tym samym pliku. Oba zachowujemy; porównanie wybiera właściwy zakres.
+  if (blok.includes('### Profil przeciwnika')) {
+    return dostawa?.przeciwnik ? blok.split('### Profil przeciwnika')[1]
+      : blok.split('### Profil przeciwnika')[0];
+  }
+  return blok;
+};
 
 test('tabela Komend Ducha na stronie równa się ostatniemu blokowi z dostaw', () => {
   let porownane = 0;
   for (const strona of stronyPilotow) {
     const dostawa = dlaStrony(ostatnie, strona);
     if (!dostawa) continue; // postacie bez bloku w dostawach (inne gry, opisy własne)
-    const sekcja = sekcjaDuchow(strona.body);
+    const sekcja = sekcjaDuchow(blokParametrowOE(strona.body, dostawa));
     assert.ok(sekcja, `${strona.tytul}: brak sekcji Komend Ducha (ostatnia dostawa: ${dostawa.plik})`);
     porownane++;
     assert.deepEqual(wierszeTabeli(sekcja).map(kluczKomendy), dostawa.wiersze.map(kluczKomendy),
@@ -72,10 +85,10 @@ test('żadna komenda na stronie nie pochodzi ze starszego bloku niż ostatni', (
   // Komenda spoza ostatniego bloku to ślad po starym stanie — do usunięcia
   // do następnej dostawy (ADR 0044). Gdy dostawa ją powtórzy, wraca legalnie.
   for (const strona of stronyPilotow) {
-    const sekcja = sekcjaDuchow(strona.body);
-    if (!sekcja) continue;
     const dostawa = dlaStrony(ostatnie, strona);
     if (!dostawa) continue;
+    const sekcja = sekcjaDuchow(blokParametrowOE(strona.body, dostawa));
+    if (!sekcja) continue;
     const dozwolone = new Set(dostawa.wiersze.map((w) => w.split('|')[1]));
     for (const wiersz of wierszeTabeli(sekcja)) {
       const [, duch] = wiersz.split('|');
@@ -93,7 +106,7 @@ test('tabela umiejętności pilota na stronie równa się ostatniemu blokowi z d
   for (const strona of stronyPilotow) {
     const dostawa = dlaStrony(ostatnieUmiejetnosci, strona);
     if (!dostawa) continue;
-    const wiersze = blokUmiejetnosci(blokParametrowOE(strona.body));
+    const wiersze = blokUmiejetnosci(blokParametrowOE(strona.body, dostawa));
     assert.ok(wiersze, `${strona.tytul}: brak tabeli umiejętności z ${dostawa.plik}`);
     porownane++;
     assert.deepEqual(wiersze.map(kluczUmiejetnosci), dostawa.wiersze.map(kluczUmiejetnosci),
@@ -107,7 +120,7 @@ test('pula SP podpilota na stronie równa się ostatniemu blokowi z dostaw', () 
   for (const strona of stronyPilotow) {
     const dostawa = dlaStrony(ostatnieSP, strona);
     if (!dostawa) continue;
-    const m = /Pula SP:\*?\*?\s*\*?\*?(\d+)/.exec(blokParametrowOE(strona.body));
+    const m = /Pula SP:\*?\*?\s*\*?\*?(\d+)/.exec(blokParametrowOE(strona.body, dostawa));
     assert.ok(m, `${strona.tytul}: brak puli SP podpilota z ${dostawa.plik}`);
     porownane++;
     assert.equal(Number(m[1]), dostawa.sp,

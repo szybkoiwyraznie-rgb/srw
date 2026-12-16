@@ -5,12 +5,14 @@ tytul: Epizod 5
 gra: srw-oe
 numer: 5
 skrypt: episodes/srw-oe/ep005.md
-postacie: [simon, kamina, yoko, boota, seishiro, himari-yaegaki, viral, mucus, bright-noa, mirai-yashima, noa-izumi, kei, shinobu-fujiwara, koji-kabuto, kiichi-goto, oscar-dublin, fraw-bow, maria-shiratori, hiroshi-takamori, jeffrey-wilder, mina-roshan, ram-hoa, catherine-glass, monica-lang, bobby-margot, alan-igor, suol, remy-shimada, killy-gagley, shingo-hojo, alto-saotome, luca-angeloni, setsuna-f-seiei, ryo-shiba, masato-shikibu, sara-yuki, michael-blanc, asuma-shinohara, akira-imamura, koji-hoshiyama, jin-hyuga, asuka-tsukishiro, tsutomu-kojima, aiko-shimada, kirara-haruno, miki-mano, isao-ota, kanuka-clancy, seitaro-sakaki, shigeo-shiba, mikiyasu-shinshi, hiromi-yamazaki, albatro-null-eiji-asuka, hayato-kobayashi, michel-ninorich, shiro-amada, karen-joshua, amuro-ray, sayla-mass, kai-shiden, vasage-postac, van-flyheight, fiona-elisi-linette, zeke, irvine, moonbay, viola, pilot-zoida, chirico-cuvie, gregore-garosh, murza-melym, byman-hagard, inge-riemann, yoran-pailsen, zolnierz-red-shoulder, oficer-gilgameshu, control-ai, hero-lamuness, da-cider, tama-q, hebi-metako, monskar, cafe-au-lait-arara, cocoa-arara, milk-arara, natsumi-hinata]
-mechy: [gurren-lagann, exart, white-base, enkidu, nekton-assault, nekton-creek, vasage, final-dancouga, goshogun-robo, gundam-exia, macross-quarter, vf-25f-messiah, mucus-gate-s, nekton-hauser, shield-liger, command-wolf-black-upgraded, gustav-moonbay-special, molga, redler, redler-viola, scopedog-rsc-chirico, scopedog-rsc-gregore, scopedog-rsc-murza, scopedog-rsc-byman, turret, king-squasher, queen-cideron, monskar-medessa, monskar-neppoon]
-pojecia: [connect-force, stacja-mars, brama-warp, ark-ship, lordgenome, shinoda, klasa-obrony-ziemi, sily-kolonii, earth-federation, planeta-zi, zoidy, organoid, astragius, odon, melkia, zwiazek-gilgamesh, balarant, wojna-stuletnia, armored-trooper, red-shoulder, anomalny-ocalaly, doki-doki-space, swiat-hara-hara, krolestwo-arary, goburiki, rycerze-straznicy, transporter-czasoprzestrzenny, hulk-gunship]
-serie: [tengen-toppa-gurren-lagann, super-robot-wars-original, mobile-suit-gundam-1979, super-beast-machine-god-dancouga, mobile-police-patlabor, getter-robo-armageddon, mazinger-edition-z-the-impact, matchless-raijin-oh, macross-frontier, goshogun, mobile-suit-gundam-00, blue-comet-spt-layzner, mobile-suit-gundam-08th-ms-team, zoids-chaotic-century, votoms, votoms-red-shoulder-document, ng-knight-lamune-40, sgt-frog]
+postacie: [simon, kamina, yoko, boota, seishiro, himari-yaegaki, viral, mucus, bright-noa, mirai-yashima, noa-izumi, kei, shinobu-fujiwara, koji-kabuto, kiichi-goto, oscar-dublin, fraw-bow, maria-shiratori, hiroshi-takamori, jeffrey-wilder, mina-roshan, ram-hoa, catherine-glass, monica-lang, bobby-margot, alan-igor, suol, remy-shimada, killy-gagley, shingo-hojo, alto-saotome, luca-angeloni, setsuna-f-seiei, ryo-shiba, masato-shikibu, sara-yuki, michael-blanc, asuma-shinohara, akira-imamura, koji-hoshiyama, jin-hyuga, asuka-tsukishiro, tsutomu-kojima, aiko-shimada, kirara-haruno, miki-mano, isao-ota, kanuka-clancy, seitaro-sakaki, shigeo-shiba, mikiyasu-shinshi, hiromi-yamazaki, albatro-null-eiji-asuka, hayato-kobayashi, michel-ninorich, shiro-amada, karen-joshua, amuro-ray, sayla-mass, kai-shiden, vasage-postac, van-flyheight, fiona-elisi-linette, zeke, irvine, moonbay, viola, pilot-zoida, chirico-cuvie, gregore-garosh, murza-melym, byman-hagard, inge-riemann, yoran-pailsen, zolnierz-red-shoulder, oficer-gilgameshu, control-ai, hero-lamuness, da-cider, tama-q, hebi-metako, monskar, cafe-au-lait-arara, cocoa-arara, milk-arara, natsumi-hinata, suzaku-kururugi, cecile-croomy, lloyd-asplund, karl-lichten-schubaltz, zolnierz-guylos]
+mechy: [gurren-lagann, exart, white-base, enkidu, nekton-assault, nekton-creek, vasage, final-dancouga, goshogun-robo, gundam-exia, macross-quarter, vf-25f-messiah, mucus-gate-s, nekton-hauser, shield-liger, command-wolf-black-upgraded, gustav-moonbay-special, molga, redler, redler-viola, scopedog-rsc-chirico, scopedog-rsc-gregore, scopedog-rsc-murza, scopedog-rsc-byman, turret, king-squasher, queen-cideron, monskar-medessa, monskar-neppoon, iron-kong-ss, lancelot]
+pojecia: [connect-force, stacja-mars, brama-warp, ark-ship, lordgenome, shinoda, klasa-obrony-ziemi, sily-kolonii, earth-federation, planeta-zi, zoidy, organoid, astragius, odon, melkia, zwiazek-gilgamesh, balarant, wojna-stuletnia, armored-trooper, red-shoulder, anomalny-ocalaly, doki-doki-space, swiat-hara-hara, krolestwo-arary, goburiki, rycerze-straznicy, transporter-czasoprzestrzenny, hulk-gunship, imperium-guylos, republika-helic, swiete-imperium-britannii, warp-wymiarowy]
+serie: [tengen-toppa-gurren-lagann, super-robot-wars-original, mobile-suit-gundam-1979, super-beast-machine-god-dancouga, mobile-police-patlabor, getter-robo-armageddon, mazinger-edition-z-the-impact, matchless-raijin-oh, macross-frontier, goshogun, mobile-suit-gundam-00, blue-comet-spt-layzner, mobile-suit-gundam-08th-ms-team, zoids-chaotic-century, votoms, votoms-red-shoulder-document, ng-knight-lamune-40, sgt-frog, code-geass]
 pochodzenie: skrypt
 zrodla:
+  - https://codegeass.fandom.com/wiki/The_White_Knight_Awakens_%28episode%29
+  - https://zoids.fandom.com/wiki/Karl_L._Schubaltz
   - https://en.wikipedia.org/wiki/NG_Knight_Ramune_%26_40
   - https://akahoriverse.fandom.com/wiki/NG_Lamune_Episode_01
   - https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6971
@@ -25,7 +27,7 @@ zrodla:
   - https://gurrenlagann.fandom.com/wiki/Viral
   - https://en.wikipedia.org/wiki/Gurren_Lagann
   - https://akurasu.net/wiki/Units_List/Banpresto_Originals
-tagi: [srw-oe, connect, tengen-toppa, mucus, macross, gundam-1979, zoids, planeta-zi, votoms, red-shoulder, lamune-40, sgt-frog]
+tagi: [srw-oe, connect, tengen-toppa, mucus, macross, gundam-1979, zoids, planeta-zi, votoms, red-shoulder, lamune-40, sgt-frog, code-geass]
 utworzono: 2026-11-27
 ---
 {{skrypt gra=srw-oe
@@ -76,6 +78,14 @@ Unieruchomiona [[natsumi-hinata|Natsumi]] prosi o pomoc, a pojawiające się [[m
 
 Da Cider zostawia Lamunessa jako przynętę i ucieka z Natsumi, która nie rozumie mówienia o nagrodzie i wątpi, czy może mu zaufać. Cocoa ostrożnie sugeruje pułapkę z dziewczyną jako przynętą, lecz Lamuness od razu przypisuje ją Goburikiemu. Nie otrzymujemy potwierdzenia ani odrodzenia boga, ani świadomej roli Natsumi. Milk nie pozwala Lamunessowi uniknąć kazania. Narracja zapowiada dalszą podróż poza [[doki-doki-space|Doki Doki Space]] i rozdział 2, nie rozstrzygając przyszłej lojalności Da Cidera.
 
+### [[srw-oe-ep5-bialy-rycerz|Misja 6: Biały rycerz]]
+
+Na [[planeta-zi|Zi]] wojna [[imperium-guylos|Guylos]] z [[republika-helic|Helic]] zyskuje międzygwiezdny wymiar: z Imperium potajemnie kontaktują się nieujawnieni obcy, a do Republiki próbuje dotrzeć [[connect-force|Connect]]. [[suzaku-kururugi|Suzaku]] budzi się przy [[cecile-croomy|Cecile]], pamiętając tylko pościg za [[lelouch-vi-britannia|Lelouchem]]. Gwiazdy zdradzają, że nie są na Ziemi, łączność zawodzi, a [[lloyd-asplund|Lloyd]] tłumaczy ich położenie [[warp-wymiarowy|warpem wymiarowym]]. Cecile zdążyła serwisować [[lancelot|Lancelota]], którego grupa potrzebuje do transportu.
+
+Lloyd wraca z wyprawy po żywność ścigany przez bandytów. Suzaku startuje w jego obronie, a gdy posiłki napastników chcą zająć go [[redler|Redlerami]] i spalić wioskę [[molga|Molgami]], pomaga mu [[karl-lichten-schubaltz|major Karl Lichten Schubaltz]] w [[iron-kong-ss|Iron Kongu SS]]. Obaj odpierają napad. Suzaku celowo omija kokpity; Schubaltz szanuje go za darowanie życia i każe [[zolnierz-guylos|swoim żołnierzom]] aresztować wszystkich bandytów.
+
+Major bierze przybyszy pod opiekę. Nie zna Britannii, lecz rozpoznaje, że Lancelot nie pochodzi z Zi. Przyznaje, że zło występuje także wewnątrz Guylos, i proponuje Suzaku pomoc w zapewnieniu ludziom bezpieczeństwa. Służba w jego oddziale jest dobrowolna — odmawiający nadal otrzymałby pomoc w osiedleniu się. Suzaku przyjmuje ofertę. Lloyd zestawia tę decyzję ze wcześniejszym wyborem współpracy Japończyka z Britannią; Schubaltz nie wycofuje zaufania.
+
 ## Wątki fabularne
 
 | Motyw w epizodzie | Źródło | Odcinek w źródle | Różnice |
@@ -114,6 +124,12 @@ Da Cider zostawia Lamunessa jako przynętę i ucieka z Natsumi, która nie rozum
 | Da Cider ucieka, zostawiając Lamunessa jako przynętę | [[srw-oe\|Super Robot Wars OE]] | n/d | Pościg sióstr Arara rozbija współpracę wybawców; Natsumi nie potwierdza obiecanej nagrody. |
 | Hipoteza pułapki i powrotu Goburikiego | [[srw-oe\|Super Robot Wars OE]] | n/d | Cocoa mówi o możliwości, Lamuness uznaje ją za pewność. Nie poznajemy faktycznego sprawcy ani lojalności Da Cidera. |
 | Skala poza Doki Doki Space i zwiastun rozdziału 2 | [[srw-oe\|Super Robot Wars OE]] | n/d | Narracja zapowiada dalszą podróż, ale nie pokazuje spotkania z Connect ani kolejnej bitwy. |
+| Dwa kierunki kontaktów obcych z Zi | [[srw-oe\|Super Robot Wars OE]] | n/d | Connect próbuje dotrzeć do Helic, nieujawnieni przybysze tajnie kontaktują się z Guylos; brak potwierdzonego sojuszu. |
+| Suzaku budzi się przy Cecile i rusza Lancelotem | [[code-geass\|Code Geass]] | odc. 2 „The White Knight Awakens” | Przebudzenie i ratunkowy start zostają przeniesione z Shinjuku na Zi; Lancelot był już maszyną Suzaku przed utratą przytomności. |
+| Obrona ludzi ważniejsza niż pościg | [[code-geass\|Code Geass]] | odc. 2 „The White Knight Awakens” | W serialu Suzaku przerywa pościg dla ratowania cywilów, tutaj po przeniesieniu broni Lloyda i wioski przed Zoidami. |
+| Honor i obowiązek oficera Guylos | [[zoids-chaotic-century\|Zoids: Chaotic Century]] | cała seria | Schubaltz okazuje szacunek oszczędzającemu wrogów pilotowi i bierze przybyszy pod opiekę. |
+| Zwycięstwo bez zabijania pilotów i aresztowanie bandytów | [[srw-oe\|Super Robot Wars OE]] | n/d | Suzaku omija kokpity, Schubaltz zapewnia zatrzymanie napastników; oba sposoby ochrony mieszkańców się uzupełniają. |
+| Dobrowolna służba Suzaku w oddziale Schubaltza | [[srw-oe\|Super Robot Wars OE]] | n/d | Dowódca oferuje pomoc także w razie odmowy; decyzja wynika z wdzięczności i zaufania, nie znajomości imperialnej polityki. |
 
 ## Komentarz
 
@@ -131,6 +147,8 @@ Czwarta misja przedstawia inny rodzaj przymusu niż poprzednie walki: jednostka 
 
 
 Piąta misja odwraca ponury ton Odonu w komedię pobudek i nieporozumień. Lamuness i Da Cider chcą wystąpić w roli wybawców, ale to Natsumi sama kończy walkę, a doradcy i siostry Arara nazywają ich ukryte zamiary. Obie opowieści łączy jednak różnica między obserwacją a wnioskiem: tak jak dowódcy na Odonie inaczej odczytują ocalenie Chirico, tak Cocoa i Lamuness nadają różny stopień pewności podejrzeniu pułapki. Spotkanie postaci Lamune i Sgt. Frog jest już faktem, lecz nie oznacza spotkania z Connect ani ujawnienia nowego sojuszu Da Cidera.
+
+Szósta misja wraca na Zi z perspektywy innych przybyszy. Lelouch znalazł oparcie u rebeliantów Pentagony, Suzaku zaś u oficera Imperium Guylos; wspólna utrata dawnego świata prowadzi ich do różnych struktur politycznych. Schubaltz zdobywa zaufanie ochroną ludzi i prawem odmowy, nie samym stopniem wojskowym. Oszczędzanie kokpitów przez Suzaku uzupełnia aresztowaniem napastników: darowanie życia nie oznacza pozostawienia wioski bez ochrony. Connect próbuje rozmawiać z Helic, ale ani spotkanie z Suzaku, ani sojusz z Republiką nie są jeszcze dokonane; tożsamość obcych przy Guylos pozostaje nieujawniona.
 }}
 
 {{zrodlo gra=wspolne
@@ -174,4 +192,13 @@ Zachowany zostaje konflikt między traktowaniem rekrutów jak materiału do sele
 Wydarzenia z tej sceny — oderwanie Lamune Baby od gier i wyruszenie do Hara-Hara — przetwarzają punkt wyjścia **odcinka 1 „Shupaan! King Sccasher Returns”** serialu [[ng-knight-lamune-40|NG Knight Lamune & 40]] (na liście angielskich tytułów także „Bang! The Resurrection of King Squasher”). W pierwowzorze chłopiec kończy kupioną grę, a sprzedająca ją dziewczyna pojawia się na ekranie; Milk zabiera go do świata potrzebującego bohatera. Tutaj Lamuness zna już ten świat, wrócił po zwycięstwie do Japonii i daje się namówić Da Ciderowi na kolejną wyprawę ([Akahoriverse, *NG Lamune Episode 01*](https://akahoriverse.fandom.com/wiki/NG_Lamune_Episode_01); [Wikipedia, *NG Knight Ramune & 40*, Story i Episodes](https://en.wikipedia.org/wiki/NG_Knight_Ramune_%26_40); sprawdzono 2026-12-01).
 
 Nie jest to ponowne rozegranie pierwszego odcinka: zapieczętowanie Goburikiego należy do wcześniejszych dziejów, a uratowana Natsumi pochodzi z [[sgt-frog|Sgt. Frog]]. Jej obecność i gadżet od Giroro tworzą splot historii, nie scenę z samego serialu Lamune. Podejrzenie pułapki pozostaje niepotwierdzone, dlatego nie utożsamiamy tej misji z konkretnym późniejszym odcinkiem ani z fabułą kontynuacji EX/DX.
+}}
+
+{{zrodlo gra=wspolne
+
+## Biały rycerz na Zi
+
+Wydarzenia z tej sceny — przebudzenie Suzaku przy Cecile, obecność Lloyda i ratunkowy start białego Lancelota — nawiązują do **odcinka 2 „The White Knight Awakens”** serialu [[code-geass|Code Geass: Lelouch of the Rebellion]]. W pierwowzorze Suzaku odzyskuje przytomność po postrzeleniu i otrzymuje możliwość pilotowania eksperymentalnego Lancelota podczas walk w Shinjuku. Później przerywa pościg, by ratować spadającą kobietę z dzieckiem. Tutaj pamięta już ściganie Leloucha, a po przebudzeniu dysponuje serwisowaną przez Cecile maszyną; broni Lloyda i obcej wioski przed bandytami. To przetworzenie motywu przebudzenia i ochrony cywilów, nie odtworzenie kolejności całego serialowego starcia ([Code Geass Wiki, *The White Knight Awakens*](https://codegeass.fandom.com/wiki/The_White_Knight_Awakens_%28episode%29); sprawdzono 2026-12-01).
+
+Honorowy oficer [[imperium-guylos|Guylos]], pragnący pokoju między Imperium a Republiką, ma odpowiednik w charakterystyce [[karl-lichten-schubaltz|Schubaltza]] z [[zoids-chaotic-century|Zoids: Chaotic Century]]. Samo spotkanie z Suzaku i przyjęcie go do oddziału splatają jednak dwa różne światy; nie są wydarzeniami z serialu Zoids. Nie przypisujemy tej obrony wioski konkretnemu odcinkowi tego anime ([Zoids Wiki, *Karl L. Schubaltz*](https://zoids.fandom.com/wiki/Karl_L._Schubaltz); sprawdzono 2026-12-01).
 }}

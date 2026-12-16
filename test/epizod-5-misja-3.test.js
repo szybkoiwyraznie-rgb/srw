@@ -117,7 +117,7 @@ test('nowy format nazwy OE_5_3.md uczestniczy w kontroli najnowszych tabel pilot
     assert.equal(ostatnieBlokiDuchow().get(name).plik, 'OE_5_3.md');
   }
   for (const name of ['Van Flyheight', 'Irvine', 'Moonbay', 'Viola', 'Pilot Zoida']) {
-    assert.equal(ostatnieBlokiUmiejetnosci().get(name).plik, 'OE_5_3.md');
+    assert.ok(files.indexOf(ostatnieBlokiUmiejetnosci().get(name).plik) >= files.indexOf('OE_5_3.md'));
     const source = raw.split(`\n#### ${name}\n`)[1].split('\n---\n')[0].trim();
     const page = pages.find((p) => p.typ === 'postac' && p.tytul === name);
     for (const row of source.split('\n').filter((line) => line.startsWith('|'))) {

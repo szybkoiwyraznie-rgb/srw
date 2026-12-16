@@ -14,6 +14,8 @@ utworzono: 2026-12-01
 {{skrypt gra=srw-oe
 
 [[zoidy|Zoid]] bandytów atakujących podróżnych na pustkowiach [[planeta-zi|Zi]]. W [[srw-oe-ep5-chlopiec-z-planety-zi|starciu o Zeke’a]] pilotują go [[pilot-zoida|szeregowi napastnicy]] wykonujący rozkazy [[viola|Violi]].
+
+W [[srw-oe-ep5-bialy-rycerz|„Białym rycerzu”]] oddział Redlerów bandytów ma związać walką [[lancelot|Lancelota]], aby [[molga|Molgi]] mogły spalić wioskę. Zostają pokonane przez [[suzaku-kururugi|Suzaku]] i [[karl-lichten-schubaltz|Schubaltza]]. Nie towarzyszy im tu [[viola|Viola]].
 }}
 
 {{menu gra=srw-oe
