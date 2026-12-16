@@ -15,6 +15,8 @@ utworzono: 2026-10-17
 Incydent Devil Gundam jest przykładem technologii, które wymknęły się kontroli podczas rozwoju nauki napędzanego wojnami.
 
 Pojawia się podczas [[prolog-i-trening-w-connect|prologu i treningu w Connect]] ([[srw-oe-ep0|Epizod 0]]).
+
+Wstęp [[srw-oe-ep5-groza-komorek-dg|„Grozy komórek DG”]] przedstawia [[domon-kasshu|Domona]] jako zwycięzcę, który wraz z przyjaciółmi zniszczył Devil Gundama i ocalił Ziemię. Spokój kończy wiadomość, że [[dg-cells|Komórki DG]] rozproszyły się w kosmosie. Zniszczenie dawnego przeciwnika nie usunęło jego pozostałości: na planetoidzie w [[doki-doki-space|Doki Doki Space]] rodzą one Death Army i Gundam Head.
 }}
 
 {{skrypt gra=srw-y

@@ -5,12 +5,15 @@ tytul: Epizod 5
 gra: srw-oe
 numer: 5
 skrypt: episodes/srw-oe/ep005.md
-postacie: [simon, kamina, yoko, boota, seishiro, himari-yaegaki, viral, mucus, bright-noa, mirai-yashima, noa-izumi, kei, shinobu-fujiwara, koji-kabuto, kiichi-goto, oscar-dublin, fraw-bow, maria-shiratori, hiroshi-takamori, jeffrey-wilder, mina-roshan, ram-hoa, catherine-glass, monica-lang, bobby-margot, alan-igor, suol, remy-shimada, killy-gagley, shingo-hojo, alto-saotome, luca-angeloni, setsuna-f-seiei, ryo-shiba, masato-shikibu, sara-yuki, michael-blanc, asuma-shinohara, akira-imamura, koji-hoshiyama, jin-hyuga, asuka-tsukishiro, tsutomu-kojima, aiko-shimada, kirara-haruno, miki-mano, isao-ota, kanuka-clancy, seitaro-sakaki, shigeo-shiba, mikiyasu-shinshi, hiromi-yamazaki, albatro-null-eiji-asuka, hayato-kobayashi, michel-ninorich, shiro-amada, karen-joshua, amuro-ray, sayla-mass, kai-shiden, vasage-postac, van-flyheight, fiona-elisi-linette, zeke, irvine, moonbay, viola, pilot-zoida, chirico-cuvie, gregore-garosh, murza-melym, byman-hagard, inge-riemann, yoran-pailsen, zolnierz-red-shoulder, oficer-gilgameshu, control-ai, hero-lamuness, da-cider, tama-q, hebi-metako, monskar, cafe-au-lait-arara, cocoa-arara, milk-arara, natsumi-hinata, suzaku-kururugi, cecile-croomy, lloyd-asplund, karl-lichten-schubaltz, zolnierz-guylos]
-mechy: [gurren-lagann, exart, white-base, enkidu, nekton-assault, nekton-creek, vasage, final-dancouga, goshogun-robo, gundam-exia, macross-quarter, vf-25f-messiah, mucus-gate-s, nekton-hauser, shield-liger, command-wolf-black-upgraded, gustav-moonbay-special, molga, redler, redler-viola, scopedog-rsc-chirico, scopedog-rsc-gregore, scopedog-rsc-murza, scopedog-rsc-byman, turret, king-squasher, queen-cideron, monskar-medessa, monskar-neppoon, iron-kong-ss, lancelot]
-pojecia: [connect-force, stacja-mars, brama-warp, ark-ship, lordgenome, shinoda, klasa-obrony-ziemi, sily-kolonii, earth-federation, planeta-zi, zoidy, organoid, astragius, odon, melkia, zwiazek-gilgamesh, balarant, wojna-stuletnia, armored-trooper, red-shoulder, anomalny-ocalaly, doki-doki-space, swiat-hara-hara, krolestwo-arary, goburiki, rycerze-straznicy, transporter-czasoprzestrzenny, hulk-gunship, imperium-guylos, republika-helic, swiete-imperium-britannii, warp-wymiarowy]
-serie: [tengen-toppa-gurren-lagann, super-robot-wars-original, mobile-suit-gundam-1979, super-beast-machine-god-dancouga, mobile-police-patlabor, getter-robo-armageddon, mazinger-edition-z-the-impact, matchless-raijin-oh, macross-frontier, goshogun, mobile-suit-gundam-00, blue-comet-spt-layzner, mobile-suit-gundam-08th-ms-team, zoids-chaotic-century, votoms, votoms-red-shoulder-document, ng-knight-lamune-40, sgt-frog, code-geass]
+postacie: [simon, kamina, yoko, boota, seishiro, himari-yaegaki, viral, mucus, bright-noa, mirai-yashima, noa-izumi, kei, shinobu-fujiwara, koji-kabuto, kiichi-goto, oscar-dublin, fraw-bow, maria-shiratori, hiroshi-takamori, jeffrey-wilder, mina-roshan, ram-hoa, catherine-glass, monica-lang, bobby-margot, alan-igor, suol, remy-shimada, killy-gagley, shingo-hojo, alto-saotome, luca-angeloni, setsuna-f-seiei, ryo-shiba, masato-shikibu, sara-yuki, michael-blanc, asuma-shinohara, akira-imamura, koji-hoshiyama, jin-hyuga, asuka-tsukishiro, tsutomu-kojima, aiko-shimada, kirara-haruno, miki-mano, isao-ota, kanuka-clancy, seitaro-sakaki, shigeo-shiba, mikiyasu-shinshi, hiromi-yamazaki, albatro-null-eiji-asuka, hayato-kobayashi, michel-ninorich, shiro-amada, karen-joshua, amuro-ray, sayla-mass, kai-shiden, vasage-postac, van-flyheight, fiona-elisi-linette, zeke, irvine, moonbay, viola, pilot-zoida, chirico-cuvie, gregore-garosh, murza-melym, byman-hagard, inge-riemann, yoran-pailsen, zolnierz-red-shoulder, oficer-gilgameshu, control-ai, hero-lamuness, da-cider, tama-q, hebi-metako, monskar, cafe-au-lait-arara, cocoa-arara, milk-arara, natsumi-hinata, suzaku-kururugi, cecile-croomy, lloyd-asplund, karl-lichten-schubaltz, zolnierz-guylos, domon-kasshu, bouleuse-gotho, pilot-at, dg-cells]
+mechy: [gurren-lagann, exart, white-base, enkidu, nekton-assault, nekton-creek, vasage, final-dancouga, goshogun-robo, gundam-exia, macross-quarter, vf-25f-messiah, mucus-gate-s, nekton-hauser, shield-liger, command-wolf-black-upgraded, gustav-moonbay-special, molga, redler, redler-viola, scopedog-rsc-chirico, scopedog-rsc-gregore, scopedog-rsc-murza, scopedog-rsc-byman, turret, king-squasher, queen-cideron, monskar-medessa, monskar-neppoon, iron-kong-ss, lancelot, burning-gundam, lct-05-at-space-landing-craft, scopedog-standard, death-army, gundam-head]
+pojecia: [connect-force, stacja-mars, brama-warp, ark-ship, lordgenome, shinoda, klasa-obrony-ziemi, sily-kolonii, earth-federation, planeta-zi, zoidy, organoid, astragius, odon, melkia, zwiazek-gilgamesh, balarant, wojna-stuletnia, armored-trooper, red-shoulder, anomalny-ocalaly, doki-doki-space, swiat-hara-hara, krolestwo-arary, goburiki, rycerze-straznicy, transporter-czasoprzestrzenny, hulk-gunship, imperium-guylos, republika-helic, swiete-imperium-britannii, warp-wymiarowy, krol-kier, devil-gundam-incident]
+serie: [tengen-toppa-gurren-lagann, super-robot-wars-original, mobile-suit-gundam-1979, super-beast-machine-god-dancouga, mobile-police-patlabor, getter-robo-armageddon, mazinger-edition-z-the-impact, matchless-raijin-oh, macross-frontier, goshogun, mobile-suit-gundam-00, blue-comet-spt-layzner, mobile-suit-gundam-08th-ms-team, zoids-chaotic-century, votoms, votoms-red-shoulder-document, ng-knight-lamune-40, sgt-frog, code-geass, mobile-fighter-g-gundam]
 pochodzenie: skrypt
 zrodla:
+  - https://en.wikipedia.org/wiki/Armored_Trooper_VOTOMS
+  - https://gundam.fandom.com/wiki/God_Gundam%27s_Great_Triumph:_A_Hopeful_Future;_Ready,_Go!
+  - https://en.wikipedia.org/wiki/List_of_Mobile_Fighter_G_Gundam_episodes
   - https://codegeass.fandom.com/wiki/The_White_Knight_Awakens_%28episode%29
   - https://zoids.fandom.com/wiki/Karl_L._Schubaltz
   - https://en.wikipedia.org/wiki/NG_Knight_Ramune_%26_40
@@ -27,7 +30,7 @@ zrodla:
   - https://gurrenlagann.fandom.com/wiki/Viral
   - https://en.wikipedia.org/wiki/Gurren_Lagann
   - https://akurasu.net/wiki/Units_List/Banpresto_Originals
-tagi: [srw-oe, connect, tengen-toppa, mucus, macross, gundam-1979, zoids, planeta-zi, votoms, red-shoulder, lamune-40, sgt-frog, code-geass]
+tagi: [srw-oe, connect, tengen-toppa, mucus, macross, gundam-1979, zoids, planeta-zi, votoms, red-shoulder, lamune-40, sgt-frog, code-geass, g-gundam]
 utworzono: 2026-11-27
 ---
 {{skrypt gra=srw-oe
@@ -86,6 +89,14 @@ Lloyd wraca z wyprawy po żywność ścigany przez bandytów. Suzaku startuje w 
 
 Major bierze przybyszy pod opiekę. Nie zna Britannii, lecz rozpoznaje, że Lancelot nie pochodzi z Zi. Przyznaje, że zło występuje także wewnątrz Guylos, i proponuje Suzaku pomoc w zapewnieniu ludziom bezpieczeństwa. Służba w jego oddziale jest dobrowolna — odmawiający nadal otrzymałby pomoc w osiedleniu się. Suzaku przyjmuje ofertę. Lloyd zestawia tę decyzję ze wcześniejszym wyborem współpracy Japończyka z Britannią; Schubaltz nie wycofuje zaufania.
 
+### [[srw-oe-ep5-groza-komorek-dg|Misja 7: Groza komórek DG]]
+
+Po dawnym zwycięstwie nad Devil Gundamem [[domon-kasshu|Domon]] dowiaduje się, że [[dg-cells|Komórki DG]] rozproszyły się po kosmosie. Na zlecenie [[connect-force|Connect]] trafia do [[doki-doki-space|Doki Doki Space]] transportem [[bouleuse-gotho|Bouleuse Gotho]], niezależnego przewoźnika i przemytnika. Przy lądowaniu na planetoidzie towarzyszą im barka [[lct-05-at-space-landing-craft|LCT-05-AT]] oraz dwaj [[pilot-at|piloci AT]] w [[scopedog-standard|Scopedogach]]. Domon wyrusza na zwiad sam, prosząc eskortę o zabezpieczenie odwrotu.
+
+Nadciągają [[death-army|Death Army]], których nie zatrzymuje broń AT. Domon przywołuje [[burning-gundam|God Gundama]] i przejmuje walkę; rozpoznaje też rozmnożone [[gundam-head|Gundam Head]]. Gotho i piloci pozostają przy wyjściu z jaskini, gotowi zabrać wojownika mimo ryzyka. Domon niszczy miejscowe skupisko i wraca z nimi na statek.
+
+W hangarze wyjaśnia, że oba rodzaje robotów rodzą się z Komórek DG, a szczegóły ma Gotho poznać od Connect. Przewoźnik otrzyma dodatek za niebezpieczeństwo i nie chce zawyżać uczciwemu klientowi rachunku. Domon docenia jego odwagę i osobiście zleca mu szukanie śladów zagrożenia przez kontakty poza zasięgiem Connect. Umawiają się na zapłatę od wyników; Gotho może też podsyłać mu pracę przeciw piratom.
+
 ## Wątki fabularne
 
 | Motyw w epizodzie | Źródło | Odcinek w źródle | Różnice |
@@ -130,6 +141,12 @@ Major bierze przybyszy pod opiekę. Nie zna Britannii, lecz rozpoznaje, że Lanc
 | Honor i obowiązek oficera Guylos | [[zoids-chaotic-century\|Zoids: Chaotic Century]] | cała seria | Schubaltz okazuje szacunek oszczędzającemu wrogów pilotowi i bierze przybyszy pod opiekę. |
 | Zwycięstwo bez zabijania pilotów i aresztowanie bandytów | [[srw-oe\|Super Robot Wars OE]] | n/d | Suzaku omija kokpity, Schubaltz zapewnia zatrzymanie napastników; oba sposoby ochrony mieszkańców się uzupełniają. |
 | Dobrowolna służba Suzaku w oddziale Schubaltza | [[srw-oe\|Super Robot Wars OE]] | n/d | Dowódca oferuje pomoc także w razie odmowy; decyzja wynika z wdzięczności i zaufania, nie znajomości imperialnej polityki. |
+| Zwycięstwo Domona nad Devil Gundamem jako przeszłość | [[mobile-fighter-g-gundam\|Mobile Fighter G Gundam]] | odc. 49 „God Gundam’s Great Triumph: A Hopeful Future; Ready, Go!” | Finałowa obrona Ziemi jest punktem wyjścia; obecna misja opowiada nowy pościg za rozproszonymi komórkami. |
+| Komórki DG rodzą Death Army i Gundam Head | [[mobile-fighter-g-gundam\|Mobile Fighter G Gundam]] | cała seria | Zagrożenie zostaje odnalezione na planetoidzie w Doki Doki Space, poza dawnym polem walki. |
+| Gotho jako przewoźnik i handlarz | [[votoms\|VOTOMS]] | cała seria | Spotkanie z Domonem i praca dla Connect splatają dwa światy; nie są adaptacją konkretnego odcinka VOTOMS. |
+| Dwie eskorty AT i zabezpieczenie odwrotu | [[srw-oe\|Super Robot Wars OE]] | n/d | Odwaga pilotów nie wystarcza do przebicia pancerza wroga, lecz zapewnia grupie możliwość powrotu. |
+| God Gundam przejmuje walkę ze skupiskiem DG | [[srw-oe\|Super Robot Wars OE]] | n/d | Domon oczyszcza asteroidę, a pozostali chronią Gotho i czekają przy wyjściu z jaskini. |
+| Umowa na informacje poza zasięgiem Connect | [[srw-oe\|Super Robot Wars OE]] | n/d | Wzajemne zaufanie prowadzi do osobistego zlecenia rozliczanego od wyników, nie do znalezienia kolejnego tropu. |
 
 ## Komentarz
 
@@ -149,6 +166,8 @@ Czwarta misja przedstawia inny rodzaj przymusu niż poprzednie walki: jednostka 
 Piąta misja odwraca ponury ton Odonu w komedię pobudek i nieporozumień. Lamuness i Da Cider chcą wystąpić w roli wybawców, ale to Natsumi sama kończy walkę, a doradcy i siostry Arara nazywają ich ukryte zamiary. Obie opowieści łączy jednak różnica między obserwacją a wnioskiem: tak jak dowódcy na Odonie inaczej odczytują ocalenie Chirico, tak Cocoa i Lamuness nadają różny stopień pewności podejrzeniu pułapki. Spotkanie postaci Lamune i Sgt. Frog jest już faktem, lecz nie oznacza spotkania z Connect ani ujawnienia nowego sojuszu Da Cidera.
 
 Szósta misja wraca na Zi z perspektywy innych przybyszy. Lelouch znalazł oparcie u rebeliantów Pentagony, Suzaku zaś u oficera Imperium Guylos; wspólna utrata dawnego świata prowadzi ich do różnych struktur politycznych. Schubaltz zdobywa zaufanie ochroną ludzi i prawem odmowy, nie samym stopniem wojskowym. Oszczędzanie kokpitów przez Suzaku uzupełnia aresztowaniem napastników: darowanie życia nie oznacza pozostawienia wioski bez ochrony. Connect próbuje rozmawiać z Helic, ale ani spotkanie z Suzaku, ani sojusz z Republiką nie są jeszcze dokonane; tożsamość obcych przy Guylos pozostaje nieujawniona.
+
+Siódma misja wraca do pracy Connect, ale poza główną wyprawą Ark Shipu. Domon i Gotho pokazują dwie odmienne motywacje podwykonawców: osobisty obowiązek ścigania zagrożenia oraz interes prowadzony według własnych zasad. Różnica siły między God Gundamem a Scopedogami nie unieważnia odwagi eskorty. Przeciwnie, zaufanie powstaje właśnie wtedy, gdy słabsi nie zostawiają silniejszego bez drogi powrotu. Handlowe rozliczenie zamienia się w partnerską umowę na informacje, nie w podporządkowanie Gotho Connect. Oczyszczenie asteroidy zamyka walkę, ale otwiera dalszy pościg. Obecność Domona w Doki Doki Space nie oznacza jeszcze spotkania z Lamunessem.
 }}
 
 {{zrodlo gra=wspolne
@@ -201,4 +220,17 @@ Nie jest to ponowne rozegranie pierwszego odcinka: zapieczętowanie Goburikiego 
 Wydarzenia z tej sceny — przebudzenie Suzaku przy Cecile, obecność Lloyda i ratunkowy start białego Lancelota — nawiązują do **odcinka 2 „The White Knight Awakens”** serialu [[code-geass|Code Geass: Lelouch of the Rebellion]]. W pierwowzorze Suzaku odzyskuje przytomność po postrzeleniu i otrzymuje możliwość pilotowania eksperymentalnego Lancelota podczas walk w Shinjuku. Później przerywa pościg, by ratować spadającą kobietę z dzieckiem. Tutaj pamięta już ściganie Leloucha, a po przebudzeniu dysponuje serwisowaną przez Cecile maszyną; broni Lloyda i obcej wioski przed bandytami. To przetworzenie motywu przebudzenia i ochrony cywilów, nie odtworzenie kolejności całego serialowego starcia ([Code Geass Wiki, *The White Knight Awakens*](https://codegeass.fandom.com/wiki/The_White_Knight_Awakens_%28episode%29); sprawdzono 2026-12-01).
 
 Honorowy oficer [[imperium-guylos|Guylos]], pragnący pokoju między Imperium a Republiką, ma odpowiednik w charakterystyce [[karl-lichten-schubaltz|Schubaltza]] z [[zoids-chaotic-century|Zoids: Chaotic Century]]. Samo spotkanie z Suzaku i przyjęcie go do oddziału splatają jednak dwa różne światy; nie są wydarzeniami z serialu Zoids. Nie przypisujemy tej obrony wioski konkretnemu odcinkowi tego anime ([Zoids Wiki, *Karl L. Schubaltz*](https://zoids.fandom.com/wiki/Karl_L._Schubaltz); sprawdzono 2026-12-01).
+}}
+
+{{zrodlo gra=wspolne
+
+## Dziedzictwo finału G Gundam
+
+Wydarzenia z tej sceny — wspomniane we wstępie zwycięstwo Domona nad Devil Gundamem i ocalenie Ziemi — nawiązują do zakończenia **odcinka 49 „God Gundam’s Great Triumph: A Hopeful Future; Ready, Go!”** serialu [[mobile-fighter-g-gundam|Mobile Fighter G Gundam]]. Finał pierwowzoru kończy walkę z Devil Gundamem; tutaj zostaje ona przywołana jako przeszłość, po której odpoczynek przerywa wiadomość o rozproszeniu Komórek DG ([Gundam Wiki, odcinek 49](https://gundam.fandom.com/wiki/God_Gundam%27s_Great_Triumph:_A_Hopeful_Future;_Ready,_Go!); sprawdzono 2026-12-01).
+
+Nie jest to ponowne rozegranie finału: wyprawa do Doki Doki Space, transport Gotho, eskorta Scopedogów i zlecenie poszukiwań informacji tworzą dalszy splot historii w [[srw-oe|Super Robot Wars OE]]. Misja nie odtwarza szczegółów dawnego zwycięstwa ani nie daje podstaw, by przypisać Gotho udział w tamtej walce.
+
+**God Gundam** i **Burning Gundam** to dwa brzmienia nazwy tej samej konstrukcji: wersja anglojęzyczna zastąpiła God przez Burning, a Devil przez Dark. Dlatego nazwa God w tej wyprawie nie oznacza następcy Burning Gundama ([Wikipedia, *List of Mobile Fighter G Gundam episodes*](https://en.wikipedia.org/wiki/List_of_Mobile_Fighter_G_Gundam_episodes); sprawdzono 2026-12-01).
+
+Wypowiedź eskorty o „VOTOMS” i przeżytych piekielnych walkach odsyła do znaczenia tej nazwy w [[votoms|VOTOMS]]: obejmuje ona zarówno Armored Troopery, jak i ich pilotów, a brzmieniem odpowiada określeniu „bottoms” — ludzi z samego dna. Tytułowa gra słów wiąże się z małą przeżywalnością załóg lekkich maszyn. Tutaj piloci podkreślają doświadczenie i godność żołnierzy, choć ich broń nie wystarcza przeciw Death Army. To kontekst całego serialu, nie odtworzenie konkretnego odcinka ([Wikipedia, *Armored Trooper VOTOMS*, Synopsis](https://en.wikipedia.org/wiki/Armored_Trooper_VOTOMS); sprawdzono 2026-12-01).
 }}

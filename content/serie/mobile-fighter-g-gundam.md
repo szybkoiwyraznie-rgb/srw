@@ -6,7 +6,7 @@ tytul_ja: "機動武闘伝Gガンダム"
 rodzaj: tv
 rok: 1994
 odcinki: 49
-gry: [srw-y]
+gry: [srw-y, srw-oe]
 pochodzenie: menu
 zrodla:
   - https://en.wikipedia.org/wiki/Mobile_Fighter_G_Gundam
@@ -20,7 +20,19 @@ Wiek Przyszłości. Ludzkość, która porzuciła zrujnowaną Ziemię, żyje w k
 W [[srw-y|Super Robot Wars Y]] wydarzenia 13. turnieju [[gundam-fight|Gundam Fight]] i [[devil-gundam-incident|incydent z Dark Gundamem]] należą już do przeszłości, a sam turniej został po kryzysie zawieszony i poddany przeglądowi — wraz z unieważnieniem przywilejów zwycięskiej Japonii. W [[srw-y-ep1-misja-4-drzwi-staja-otworem|misji „Drzwi stają otworem”]] [[domon-kasshu|Domon Kasshu]] i [[rain-mikamura|Rain Mikamura]] przybywają na [[a-advent|A. Advent]] z ramienia japońskiego rządu, ale widząc życie mieszkańców i narastające wypaczenie polityki, odmawiają przejęcia okrętu siłą. Gdy [[val-x|VAL-X]] atakuje w pobliżu Tokio, ruszają na pomoc w [[burning-gundam|Burning Gundamie]] i [[rising-gundam|Rising Gundamie]], a po zwycięstwie dołączają do załogi A. Adventu, żeby zyskać dla okrętu czas.
 }}
 
+{{skrypt gra=srw-oe
+
+W [[srw-oe-ep5-groza-komorek-dg|„Grozie komórek DG”]] [[domon-kasshu|Domon Kasshu]] działa już po zniszczeniu Devil Gundama. Tropi rozproszone [[dg-cells|Komórki DG]] na zlecenie Connect i w [[burning-gundam|God Gundamie]] zwalcza [[death-army|Death Army]] oraz [[gundam-head|Gundam Head]] na planetoidzie w Doki Doki Space. Wyprawa łączy wojownika z [[bouleuse-gotho|Gotho]] i eskortą AT z VOTOMS.
+}}
+
 {{zrodlo gra=wspolne
 
 *Mobile Fighter G Gundam* (*Kidō Butōden G Gundam*) to 49-odcinkowy serial telewizyjny studia Sunrise w reżyserii Yasuhiro Imagawy, nadawany w Japonii w stacji TV Asahi od 22 kwietnia 1994 do 31 marca 1995 roku. Był pierwszą produkcją z cyklu *Gundam* osadzoną w odrębnym kalendarzu (Wiek Przyszłości) poza Erą Uniwersalną, stawiającą na pojedynki sztuk walki zamiast klasycznego konfliktu wojennego; w anglojęzycznej wersji zmieniono nazwy części maszyn, w tym God Gundama na [[burning-gundam|Burning Gundama]] i Devil Gundama na Dark Gundama ([Wikipedia, *Mobile Fighter G Gundam*](https://en.wikipedia.org/wiki/Mobile_Fighter_G_Gundam); sprawdzono 2026-11-22).
+}}
+
+{{menu gra=srw-oe
+
+## God Gundam i Hyper Mode
+
+[[burning-gundam|God Gundam]] walczy działkiem Vulcan oraz technikami God Slash i God Slash Typhoon. Meikyo Shisui Domona aktywuje [[god-gundam-hyper-mode|Hyper Mode]], rozszerzający zestaw technik o Chokyu Hao Den’eidan, Bakunetsu God Finger i Sekiha Tenkyoken.
 }}

@@ -5,7 +5,7 @@ tytul: "Burning Gundam"
 seria: mobile-fighter-g-gundam
 typ_mecha: mobile-suit
 piloci: [domon-kasshu]
-gry: [srw-y]
+gry: [srw-y, srw-oe]
 pochodzenie: menu
 zrodla:
   - https://gundam.fandom.com/wiki/GF13-017NJII_God_Gundam
@@ -13,8 +13,16 @@ zrodla:
 tagi: [srw-y, mobile-suit, gundam, g-gundam]
 utworzono: 2026-11-22
 w_gre:
+  srw-oe: '{"dostawa": "dostawy/srw-oe/OE_5_7.md", "profil": "God Gundam", "dane": "**Seria:** Mobile Fighter G Gundam\n\n### Macierzyste zdolności maszyny\n\n- **God Shadow (poziom bazowy 1):** Morale 130 lub więcej Szansa 20%  \n  W walce: po aktyw. pełny unik\n\n### Uzbrojenie i wymienione działania\n\n#### Broń i działania z niezerowym selektorem\n\n| Miejsce | Nazwa             | Moc bazowa | Zasięg | Trafienie |  EN | Morale | Warunek         | Zdolności — opisy bazowe                                            |\n| ------: | ----------------- | ---------: | :----: | --------: | --: | -----: | --------------- | ------------------------------------------------------------------- |\n|       0 | Działko Vulcan    |       2500 |  1–4   |       +30 |   0 |      — | Brak w tym polu | **Uderz-odskocz (bez poziomu):** Po ataku można ruszyć resztą Ruchu |\n|         |                   |            |        |           |     |        |                 | **Ucieczka (poziom bazowy 1):** Unik+18%                            |\n|       1 | God Slash         |       3000 |  1–1   |       +50 |   5 |      — | Brak w tym polu | **Garda (poziom bazowy 1):** Obr+20%                                |\n|       2 | God Slash Typhoon |       3600 |  1–3   |       +10 |  10 |      — | Brak w tym polu | **Pchnięcie (poziom bazowy 1):** Odpycha wroga o 1 pole             |\n|         |                   |            |        |           |     |        |                 |   Zderzenie Obraż.500 Obraż. od upadku 1000                         |\n|         |                   |            |        |           |     |        |                 |   Ignoruje Osłonę; bez wsparcia                                     |"}'
   srw-y: '{"dostawa":"dostawy/srw-y/Y_dostawa_1_4.txt","profil":"Burning Gundam","dane":"| Parametr           | Wartość bazowa |\n| ------------------ | -------------: |\n| HP                 |           6000 |\n| EN                 |            220 |\n| Pancerz            |           1700 |\n| Mobilność          |            115 |\n| Celność            |            155 |\n| Broń (pole danych) |              0 |\n\n**Ruch:** 6 · **Sloty części:** 2\n\n### Macierzyste zdolności maszyny\n\n- **Hyper Mode:** Aktywna przy Morale 120+: wzmacnia maszynę do końca misji.\n\n### Uzbrojenie i wymienione działania\n\n| Miejsce | Nazwa                | Moc bazowa | Zasięg | Trafienie |  EN | Amunicja | Morale | Warunek | Zdolności — opisy bazowe                                                                                |\n| ------: | -------------------- | ---------: | ------ | --------: | --: | -------: | -----: | ------- | ------------------------------------------------------------------------------------------------------- |\n|       0 | Działo Vulcan        |       2400 | 1–3    |         5 |   0 |       10 |      0 | —       | **Użycie po ruchu:** Broni można użyć także po poleceniu ''Ruch''.                                        |\n|         |                      |            |        |           |     |          |        |         | **Zwrotność-:** Zwrotność jednostki wroga -30 na 1 turę. Nie działa, gdy bariera itp. zeruje obrażenia. |\n|       1 | Działko automatyczne |       3000 | 1–5    |         5 |   0 |        8 |      0 | —       | —                                                                                                       |\n|       2 | Burning Slash        |       3400 | 1–3    |        10 |  10 |        0 |      0 | —       | **Użycie po ruchu:** Broni można użyć także po poleceniu ''Ruch''.                                        |\n|       3 | Burning Strike       |       3700 | 1–2    |        10 |  15 |        0 |      0 | —       | **Użycie po ruchu:** Broni można użyć także po poleceniu ''Ruch''.                                        |"}'
 ---
+{{skrypt gra=srw-oe
+
+W [[srw-oe|Super Robot Wars OE]] nosi nazwę **God Gundam**. [[domon-kasshu|Domon Kasshu]] przewozi go w kontenerze podczas [[srw-oe-ep5-groza-komorek-dg|wyprawy na planetoidę w Doki Doki Space]]. Początkowo nie chce korzystać z maszyny. Gdy broń eskortujących [[scopedog-standard|Scopedogów]] nie zatrzymuje Death Army, przywołuje Gundama i sam przejmuje walkę.
+
+Siła oraz zwrotność God Gundama robią wrażenie na [[pilot-at|pilotach AT]] i [[bouleuse-gotho|Gotho]]. Domon oczyszcza asteroidę z [[death-army|Death Army]] oraz [[gundam-head|Gundam Head]], podczas gdy pozostali zabezpieczają powrót na statek.
+}}
+
 {{menu gra=srw-y
 
 Najnowocześniejszy mobile fighter, którego Neo-Japonia wystawiła do finałów 13. [[gundam-fight|Gundam Fight]]. Przeniesiono do niego wszystkie dane Shining Gundama, więc już w trybie normalnym przewyższa Shining Gundama w Super Mode. Odpowiednikiem Super Mode jest Hyper Mode, uruchamiany, gdy w [[domon-kasshu|Domonie]] wzbiera duch walki: rozkładają się wtedy generatory pola na plecach i otwiera mnożnik energii w piersi. Gdy Domon osiąga stan Meikyou-Shisui, całe ciało maszyny lśni złotem, a jej siła staje się przytłaczająca. Wiernie odwzorowuje techniki Domona i wyprowadza wiele ciosów. Erupting Burning Finger ma niszczycielską moc zdolną pokonać wrogiego mobile fightera jednym uderzeniem, a ostateczna technika szkoły Master Asia, Sekiha Tenkyoken, pogrzebała nawet Dark Gundama.
@@ -66,4 +74,35 @@ Na plecach przenosi sześć skrzydeł Core Landera pełniących rolę generator�
 |       1 | Działko automatyczne |       3000 | 1–5    |         5 |   0 |        8 |      0 | —       | —                                                                                                       |
 |       2 | Burning Slash        |       3400 | 1–3    |        10 |  10 |        0 |      0 | —       | **Użycie po ruchu:** Broni można użyć także po poleceniu 'Ruch'.                                        |
 |       3 | Burning Strike       |       3700 | 1–2    |        10 |  15 |        0 |      0 | —       | **Użycie po ruchu:** Broni można użyć także po poleceniu 'Ruch'.                                        |
+}}
+
+{{menu gra=srw-oe
+
+## Parametry
+
+God Shadow daje szansę całkowitego uniku po osiągnięciu odpowiedniego Morale. Działko Vulcan pozwala strzelać i odskoczyć, God Slash wzmacnia obronę, a God Slash Typhoon odpycha wroga.
+
+**Seria:** Mobile Fighter G Gundam
+
+### Macierzyste zdolności maszyny
+
+- **God Shadow (poziom bazowy 1):** Morale 130 lub więcej Szansa 20%
+  W walce: po aktyw. pełny unik
+
+### Uzbrojenie i wymienione działania
+
+#### Broń i działania z niezerowym selektorem
+
+| Miejsce | Nazwa             | Moc bazowa | Zasięg | Trafienie |  EN | Morale | Warunek         | Zdolności — opisy bazowe                                            |
+| ------: | ----------------- | ---------: | :----: | --------: | --: | -----: | --------------- | ------------------------------------------------------------------- |
+|       0 | Działko Vulcan    |       2500 |  1–4   |       +30 |   0 |      — | Brak w tym polu | **Uderz-odskocz (bez poziomu):** Po ataku można ruszyć resztą Ruchu |
+|         |                   |            |        |           |     |        |                 | **Ucieczka (poziom bazowy 1):** Unik+18%                            |
+|       1 | God Slash         |       3000 |  1–1   |       +50 |   5 |      — | Brak w tym polu | **Garda (poziom bazowy 1):** Obr+20%                                |
+|       2 | God Slash Typhoon |       3600 |  1–3   |       +10 |  10 |      — | Brak w tym polu | **Pchnięcie (poziom bazowy 1):** Odpycha wroga o 1 pole             |
+|         |                   |            |        |           |     |        |                 |   Zderzenie Obraż.500 Obraż. od upadku 1000                         |
+|         |                   |            |        |           |     |        |                 |   Ignoruje Osłonę; bez wsparcia                                     |
+
+### Hyper Mode
+
+[[god-gundam-hyper-mode|God Gundam/Hyper Mode]] rozszerza zestaw technik Domona. Jego Meikyo Shisui aktywuje Hyper Mode i wzmacnia atak, celność oraz unik przy Morale 130 lub wyższym.
 }}

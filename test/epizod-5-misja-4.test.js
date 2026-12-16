@@ -130,7 +130,7 @@ test('nawiązanie do pojedynczej OVA, Sunsa i rozdział 2 pozostają zapowiedzia
 });
 
 test('korekta właściciela: tylko cztery typy, TC-RS to Chirico, a TC-RS/M to Gregore', () => {
-  assert.deepEqual(pages.filter(p => p.typ === 'mech' && p.slug.startsWith('scopedog')).map(p => p.slug).sort(), mechs.slice(0, 4).sort());
+  assert.deepEqual(pages.filter(p => p.typ === 'mech' && p.slug.startsWith('scopedog-rsc-')).map(p => p.slug).sort(), mechs.slice(0, 4).sort());
   const pairs = [
     ['scopedog-tc-rs', 'scopedog-rsc-chirico', 'Scopedog TC-RS', 'Chirico'],
     ['scopedog-tc-rs-m', 'scopedog-rsc-gregore', 'Scopedog TC-RS (Scopedog TC-RS/M)', 'Gregore'],

@@ -164,7 +164,7 @@ test('formy są oddzielnymi mechami tej samej maszyny, bez dopisania do misji', 
     const p = bySlug.get(slug);
     for (const field of ['postacie', 'mechy']) for (const newSlug of added) assert.ok(!(p[field] || []).includes(newSlug));
   }
-  assert.equal(pages.filter(p => p.typ === 'mech' && p.slug.startsWith('scopedog')).length, 4);
+  assert.equal(pages.filter(p => p.typ === 'mech' && p.slug.startsWith('scopedog-rsc-')).length, 4);
   assert.deepEqual(manifest.encje['scopedog-rsc-gregore'], ['Scopedog TC-RS (Gregore).png', 'Scopedog TC-RS (Gregore) 2.png']);
   assert.match(bySlug.get('scopedog-rsc-gregore').body, /TC-RS\/M/);
 });

@@ -35,6 +35,8 @@ Nazywanie całej formacji Dai-Gurren Teamem jest pomysłem [[kamina|Kaminy]], ni
 W [[srw-oe-ep5-viral-zwierzoczlowiek|kolejnej walce o bramę]] pakt z [[sily-kolonii|siłami kolonii]] sprowadza na pomoc [[gundam-exia|Exię]] [[setsuna-f-seiei|Setsuny]]. Ocalenie infrastruktury wymaga jednak wyładowania [[vasage|Vasage]], po którym sprzymierzeniec zasypia, a termin podróży przesuwa się o kilka dni. Federacja i siły kolonii przysyłają w tym czasie obrońców bramy; Exia obejmuje obronę ziemskiego oddziału Connect, nie dołączając bezpośrednio do sił wyprawy. Przed wymarszem [[suol|Suol]] zachęca członków formacji do poznawania nowych ludzi i światów, a [[yoko|Yoko]] oficjalnie obejmuje opiekę nad [[klasa-obrony-ziemi|Klasą Obrony Ziemi]].
 
 W czasie [[srw-oe-ep5-bialy-rycerz|przybycia Suzaku na Zi]] Connect próbuje nawiązać kontakt z [[republika-helic|Republiką Helic]]. Równocześnie inni, nieujawnieni obcy potajemnie kontaktują się z [[imperium-guylos|Imperium Guylos]]. Nie oznacza to jeszcze spotkania Suzaku z organizacją ani zawarcia sojuszu z którymkolwiek państwem.
+
+W [[srw-oe-ep5-groza-komorek-dg|wyprawie przeciw Komórkom DG]] Connect jest wspólnym zleceniodawcą [[domon-kasshu|Domona]] i przewoźnika [[bouleuse-gotho|Gotho]]. Obaj zachowują niezależność w doborze pracy. Organizacja zapewnia Gotho dodatek za niebezpieczeństwo, a Domon osobno zamawia u niego informacje spoza zasięgu jej siatki kontaktów.
 }}
 
 {{zrodlo gra=srw-oe

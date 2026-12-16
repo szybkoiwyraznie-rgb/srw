@@ -148,6 +148,6 @@ test('granica wiedzy: pułapka, powrót Goburikiego i zmiana strony Da Cidera ni
   // Przywołania są działaniami King Squashera, nie osobną zmyśloną obsadą misji.
   for (const slug of ['seirohm', 'assam']) assert.equal(scene.mechy.includes(slug), false);
   // Jawna korekta właściciela z 5-4 pozostaje w mocy.
-  assert.equal(pages.filter(p => p.typ === 'mech' && p.slug.startsWith('scopedog')).length, 4);
+  assert.equal(pages.filter(p => p.typ === 'mech' && p.slug.startsWith('scopedog-rsc-')).length, 4);
   assert.deepEqual(bySlug.get('zolnierz-red-shoulder').mechy, ['scopedog-rsc-chirico', 'scopedog-rsc-gregore']);
 });

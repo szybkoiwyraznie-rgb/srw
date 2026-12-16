@@ -1,5 +1,10 @@
 # Co nowego
 
+## 2026-12-01 22:47
+
+- W [[srw-oe-ep5-groza-komorek-dg|„Grozie komórek DG”]] [[domon-kasshu|Domon Kasshu]] tropi pozostałości Devil Gundama w [[doki-doki-space|Doki Doki Space]]. Jego [[burning-gundam|God Gundam]] niszczy [[death-army|Death Army]] i [[gundam-head|Gundam Head]], podczas gdy [[bouleuse-gotho|Gotho]] oraz [[pilot-at|piloci AT]] czekają, by zapewnić mu powrót.
+- Wspólne ryzyko prowadzi do osobistej umowy: Gotho ma szukać śladów [[dg-cells|Komórek DG]] przez kontakty, do których nie dociera [[connect-force|Connect]], za zapłatę od wyników.
+
 ## 2026-12-01 22:46
 
 - W [[srw-oe-ep5-bialy-rycerz|„Białym rycerzu”]] [[suzaku-kururugi|Suzaku]], [[cecile-croomy|Cecile]] i [[lloyd-asplund|Lloyd]] trafiają na [[planeta-zi|Zi]]. [[lancelot|Lancelot]] i [[iron-kong-ss|Iron Kong SS]] odpierają bandytów, a [[karl-lichten-schubaltz|Schubaltz]] bierze przybyszy pod opiekę. Suzaku, który celowo oszczędzał kokpity wrogów, dobrowolnie przyjmuje służbę u majora.
