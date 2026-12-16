@@ -46,6 +46,15 @@ Na plecach przenosi sześć skrzydeł Core Landera pełniących rolę generator�
 ![Burning Gundam — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Burning%20Gundam.png)
 }}
 
+{{menu gra=srw-oe
+
+## Ilustracje
+
+![God Gundam — ilustracja 1 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/God%20Gundam.png)
+
+![God Gundam — ilustracja 2 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/God%20Gundam%202.png)
+}}
+
 {{menu gra=srw-y
 
 ## Parametry

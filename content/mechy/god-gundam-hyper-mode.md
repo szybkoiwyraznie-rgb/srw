@@ -20,6 +20,15 @@ Chokyu Hao Den’eidan przebija linię wroga bez kontry, Bakunetsu God Finger pr
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+![God Gundam/Hyper Mode — ilustracja 1 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/God%20Gundam%20Hyper%20Mode.png)
+
+![God Gundam/Hyper Mode — ilustracja 2 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/God%20Gundam%20Hyper%20Mode%202.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 **Seria:** Mobile Fighter G Gundam

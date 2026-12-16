@@ -76,7 +76,9 @@ test('God/Burning i Domon: po jednej stronie dla OE oraz Y, bez przemianowania i
   for (const p of [domon, base]) {
     assert.ok(p.gry.includes('srw-oe') && p.gry.includes('srw-y'));
     assert.match(p.body, /\{\{menu gra=srw-y\n\n## Ilustracje/);
-    assert.doesNotMatch(p.body, /\{\{menu gra=srw-oe\n\n## Ilustracje/);
+    const galleryY = /\{\{menu gra=srw-y\n\n## Ilustracje\n[\s\S]*?\n\}\}/.exec(p.body)[0];
+    assert.match(galleryY, p.slug === 'domon-kasshu' ? /characters\/Domon%20Kasshu.png/ : /\/Burning%20Gundam.png/);
+    assert.doesNotMatch(galleryY, /Domon%20\(OE\)|\/God%20Gundam/);
     assert.ok(menu(p, 'srw-oe') && menu(p, 'srw-y'));
   }
   assert.equal(base.tytul, 'Burning Gundam');

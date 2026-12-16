@@ -18,6 +18,15 @@ Roboty bojowe powstające z [[dg-cells|Komórek DG]], podobnie jak [[death-army|
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+![Gundam Head — ilustracja 1 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Gundam%20Head.png)
+
+![Gundam Head — ilustracja 2 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Gundam%20Head%202.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 **Seria:** Mobile Fighter G Gundam

@@ -47,6 +47,13 @@ W serialu [[mobile-fighter-g-gundam|*Mobile Fighter G Gundam*]] (1994–1995) Do
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+![Domon Kasshu — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Domon%20(OE).png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 **Nazwa skrócona:** Domon
