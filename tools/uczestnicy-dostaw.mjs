@@ -201,7 +201,8 @@ const zawieraNazwe = (pilot, jednostka) => {
  * pilot” nie powstaje, a strona mecha ma puste `piloci`.
  */
 const samJestPilotem = (jednostka, pilot) => zawieraNazwe(pilot, jednostka)
-  // OE 5-8: /Lot jest bojową odmianą tej samej istoty, nie nowym pojazdem.
+  // OE 5-8: źródłowy profil /Lot odpowiada Żołnierzowi Smoka Gun (korekta właściciela).
+  // To bojowa istota, nie pojazd pilotowany przez dodatkową osobę.
   // Wyłącznie potwierdzona para; nie obcinamy sufiksów wszystkich maszyn.
   || (jednostka === 'Żołnierz Mrocznego Smoka/Lot' && pilot === 'Żołnierz Mrocznego Smoka');
 

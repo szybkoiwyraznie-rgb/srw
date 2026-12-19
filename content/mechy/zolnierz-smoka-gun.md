@@ -1,7 +1,7 @@
 ---
 typ: mech
-slug: zolnierz-mrocznego-smoka-lot
-tytul: "Żołnierz Mrocznego Smoka/Lot"
+slug: zolnierz-smoka-gun
+tytul: "Żołnierz Smoka Gun"
 seria: ryu-knight
 gry: [srw-oe]
 piloci: []
@@ -15,12 +15,21 @@ utworzono: 2026-12-01
 ---
 {{skrypt gra=srw-oe
 
-Latająca odmiana [[zolnierz-mrocznego-smoka-jednostka|Żołnierza Mrocznego Smoka]] z [[srw-oe-ep5-niedobitki-klanu-mrocznego-smoka|oddziału piratów]]. Ma odnowę EN i inne parametry broni: miecz szczególnie skuteczny przeciw celom powietrznym oraz karabin z premią przeciw okrętom. Podobnie jak pozostali [[zolnierz-mrocznego-smoka|żołnierze klanu]] walczy własnym ciałem, nie zasiada w kokpicie robota.
+Wersja [[zolnierz-mrocznego-smoka-jednostka|Żołnierza Smoka]] z karabinem z [[srw-oe-ep5-niedobitki-klanu-mrocznego-smoka|oddziału piratów]]. Karabin wyróżnia go od [[zolnierz-mrocznego-smoka-jednostka|żołnierza z mieczem]]. Ma odnowę EN; uzbrojenie obejmuje też miecz skuteczny przeciw celom powietrznym oraz karabin z premią przeciw okrętom. Podobnie jak pozostali [[zolnierz-mrocznego-smoka|żołnierze klanu]] walczy własnym ciałem, nie zasiada w kokpicie robota.
 }}
 
 {{zrodlo gra=wspolne
 
 W pierwowzorze żołnierze Helldragon są wielkimi smoczymi istotami; nie należy utożsamiać ich z pilotowanymi przez żołnierzy maszynami Doom. Lista stworów rozdziela te kategorie ([/m/-mecha Wikia, Helldragon Tribe i Dooms](https://mmecha.fandom.com/wiki/Mecha_and_Monsters_from_Ryu_Knight); sprawdzono 2026-12-01).
+}}
+
+{{menu gra=srw-oe
+
+## Ilustracje
+
+![Żołnierz Smoka Gun — ilustracja 1 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/%C5%BBo%C5%82nierz%20Smoka%20Gun.png)
+
+![Żołnierz Smoka Gun — ilustracja 2 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/%C5%BBo%C5%82nierz%20Smoka%20Gun%202.png)
 }}
 
 {{menu gra=srw-oe

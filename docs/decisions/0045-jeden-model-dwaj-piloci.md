@@ -111,3 +111,29 @@ mają dwukierunkowe relacje załogi. W scenie i epizodzie są tylko cztery Scope
 `scopedog-tc-rs` i `scopedog-tc-rs-m` nie są dodatkowymi encjami ani przekierowaniami.
 Surowa dostawa i skrypt pozostają niezmienione. Nie oznacza to, że przeciwnicy
 używają tego samego fizycznego egzemplarza co bohater.
+
+## Korekta właściciela — OE 5-8 (2026-12-01)
+
+Dostawa ilustracji i odpowiedź właściciela rozstrzygają tożsamość jednostek niezależnie
+od technicznych sufiksów katalogu. Obowiązuje **pięć osobnych stron jednostek**:
+
+- `dark-knight-steru` — **Dark Knight Steru**, forma podstawowa;
+- `rune-knight-steru` — **Rune Knight Steru**, forma przy Morale 120;
+- `zolnierz-mrocznego-smoka-jednostka` — **Żołnierz Smoka**, wersja z mieczem;
+- `zolnierz-smoka-gun` — **Żołnierz Smoka Gun**, osobna jednostka z karabinem;
+- `okret-eskorty-mrocznego-smoka` — **Dragon Escort / Okręt eskorty Mrocznego Smoka**,
+  okręt-baza, jako piąta strona jednostki.
+
+Nie powstaje trzecia forma Steru ani dodatkowa szósta jednostka `/Lot`.
+Poprzednie slugi `dark-knight-steru-dark-dragon-form` i
+`zolnierz-mrocznego-smoka-lot` zastąpiono odpowiednio `dark-knight-steru` oraz
+`zolnierz-smoka-gun` we wszystkich aktualnych relacjach i odsyłaczach, bez przekierowań.
+Galden jest osobną postacią, pilotem obu form Steru; jego portret nie tworzy szóstej
+strony jednostki.
+
+Źródłowe nazwy profili `D.Steru/Dragon (Dark Knight Steru/Dark Dragon Form)` oraz
+`Żołnierz Smoka (Żołnierz Mrocznego Smoka/Lot)` pozostają w `w_gre`, wraz z pełnymi
+tabelami. Nazwa modelu i przypisanie ilustracji wynikają z wyjaśnienia właściciela.
+Nie usuwamy broni z tabel tylko dlatego, że ilustracje rozróżniają wersję z mieczem
+i Gun — oba oryginalne zestawy nadal mają oba wiersze uzbrojenia. Bez zmian surowej
+dostawy, archiwum dialogu i liczby uczestników.

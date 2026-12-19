@@ -1,7 +1,7 @@
 ---
 typ: mech
-slug: dark-knight-steru-dark-dragon-form
-tytul: "Dark Knight Steru/Dark Dragon Form"
+slug: dark-knight-steru
+tytul: "Dark Knight Steru"
 seria: ryu-knight
 gry: [srw-oe]
 piloci: [galden]
@@ -13,7 +13,16 @@ utworzono: 2026-12-01
 ---
 {{skrypt gra=srw-oe
 
-Maszyna [[galden|Galdena]] w smoczej postaci. W [[srw-oe-ep5-niedobitki-klanu-mrocznego-smoka|starciu z piratami]] rycerz wyrusza w niej samotnie, pozostawiając oddział przy obronie własnego okrętu. Gdy przeciwnicy zaczynają go przeważać, nie wycofuje się, lecz dokonuje zmiany klasy w [[rune-knight-steru|Rune Knight Steru]].
+Podstawowa forma maszyny [[galden|Galdena]]. W [[srw-oe-ep5-niedobitki-klanu-mrocznego-smoka|starciu z piratami]] rycerz wyrusza w niej samotnie, pozostawiając oddział przy obronie własnego okrętu. Gdy przeciwnicy zaczynają go przeważać, nie wycofuje się, lecz przy Morale 120 lub wyższym dokonuje zmiany klasy w [[rune-knight-steru|Rune Knight Steru]].
+}}
+
+{{menu gra=srw-oe
+
+## Ilustracje
+
+![Dark Knight Steru — ilustracja 1 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Dark%20Knight%20Steru.png)
+
+![Dark Knight Steru — ilustracja 2 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Dark%20Knight%20Steru%202.png)
 }}
 
 {{menu gra=srw-oe

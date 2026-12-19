@@ -151,3 +151,12 @@ nie zwolnienie rzeczywistych załóg z audytu. Audyt rozpoznaje dokładnie parę
 `Żołnierz Mrocznego Smoka/Lot` → `Żołnierz Mrocznego Smoka`; nie usuwa ogólnie
 sufiksów form ani nie wnioskuje o braku pilota innych jednostek. Regresje chronią
 zarówno tę parę, jak i rzeczywistą załogę okrętu oraz obie formy Steru z Galdenem.
+
+### Korekta tożsamości przy ilustracjach OE 5-8 (2026-12-01)
+
+Właściciel rozstrzygnął, że dawniej nazywany tutaj `/Lot` odpowiada osobnej
+jednostce **Żołnierz Smoka Gun** (`zolnierz-smoka-gun`), nie trzeciemu wariantowi
+obok wersji z mieczem i Gun. Pełny profil z sufiksem `/Lot` zostaje zachowany
+jako nazwa źródłowa; szczegóły korekty pięciu jednostek w ADR 0045. Zasady serii
+postaci i bojowych jednostek, osobnej załogi okrętu i pustego `piloci` dla
+samych istot nie zmieniają się. Audyt nadal czyta oryginalne nazwy z dostawy.

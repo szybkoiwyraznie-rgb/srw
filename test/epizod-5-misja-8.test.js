@@ -23,7 +23,7 @@ const sourceProfile = name => profiles.split(`\n## ${name}\n`)[1].split('\n---\n
 const sourcePilot = name => raw.split('#### Piloci i postacie w misji')[1].split(`\n#### ${name}\n`)[1].split('\n---\n')[0];
 const stages = ['Niedobitki Klanu Mrocznego Smoka', 'Oddział Mrocznego Smoka Galdena / Okręt flagowy', 'Piraci Mrocznego Smoka', 'Kapitulacja piratów', 'Oddział Mrocznego Smoka Galdena / Okręt flagowy'];
 const chars = ['galden', 'zolnierz-mrocznego-smoka'];
-const machines = ['dark-knight-steru-dark-dragon-form', 'rune-knight-steru', 'okret-eskorty-mrocznego-smoka', 'zolnierz-mrocznego-smoka-jednostka', 'zolnierz-mrocznego-smoka-lot'];
+const machines = ['dark-knight-steru', 'rune-knight-steru', 'okret-eskorty-mrocznego-smoka', 'zolnierz-mrocznego-smoka-jednostka', 'zolnierz-smoka-gun'];
 
 test('OE 5-8: oryginał bajtowy i archiwum wcześniejszych siedmiu misji niezmienione', () => {
   assert.equal(bytes.length, 20491);

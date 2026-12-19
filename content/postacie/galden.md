@@ -5,7 +5,7 @@ tytul: "Galden"
 seria: ryu-knight
 rola: pilot
 gry: [srw-oe]
-mechy: [dark-knight-steru-dark-dragon-form, rune-knight-steru]
+mechy: [dark-knight-steru, rune-knight-steru]
 pochodzenie: skrypt
 zrodla:
   - https://en.wikipedia.org/wiki/Lord_of_Lords:_Ry%C5%AB_Knight
@@ -18,7 +18,7 @@ Mroczny rycerz Ryu, w którego żyłach płynie krew [[klan-mrocznego-smoka|Mroc
 
 Od nawróconych dowiaduje się o piratach grasujących poza Earthtią. W [[srw-oe-ep5-niedobitki-klanu-mrocznego-smoka|„Niedobitkach Klanu Mrocznego Smoka”]] wyrusza do [[doki-doki-space|Doki Doki Space]] na czele własnego oddziału. W rozmowie z [[zolnierz-mrocznego-smoka|podkomendnym]] stwierdza, że przyszłość klanu zależy od rozwijania serc, nie samej siły.
 
-Sam atakuje piratów w [[dark-knight-steru-dark-dragon-form|Dark Knight Steru/Dark Dragon Form]], nakazując swoim ludziom obronę okrętu. Gdy walka staje się trudna, dokonuje zmiany klasy w [[rune-knight-steru|Rune Knight Steru]]. Niszczy okręt przeciwnika i przyjmuje kapitulację załogi. Żałuje później słów „Ugnijcie się przed moją władzą”, choć użył ich, by oszczędzić pokonanych.
+Sam atakuje piratów w [[dark-knight-steru|Dark Knight Steru]], nakazując swoim ludziom obronę okrętu. Gdy walka staje się trudna, dokonuje zmiany klasy w [[rune-knight-steru|Rune Knight Steru]]. Niszczy okręt przeciwnika i przyjmuje kapitulację załogi. Żałuje później słów „Ugnijcie się przed moją władzą”, choć użył ich, by oszczędzić pokonanych.
 
 Podkomendny proponuje mu zjednoczenie klanu i objęcie władzy w [[kraina-mrocznego-smoka|Krainie Mrocznego Smoka]]. Galden nie udziela odpowiedzi. Nie jest to przyjęta korona ani dowód na nawrócenie pojmanych piratów.
 }}
@@ -26,6 +26,13 @@ Podkomendny proponuje mu zjednoczenie klanu i objęcie władzy w [[kraina-mroczn
 {{zrodlo gra=wspolne
 
 W serialu [[ryu-knight|Ryu Knight]] Galden jest użytkownikiem Dark Knight Steru, którego wyższą klasą jest Rune Knight Steru. Obie nazwy oznaczają formy maszyny tego samego rycerza, nie dwóch różnych pilotów ([Wikipedia, Characters and their Ryū Units](https://en.wikipedia.org/wiki/Lord_of_Lords:_Ry%C5%AB_Knight); sprawdzono 2026-12-01).
+}}
+
+{{menu gra=srw-oe
+
+## Ilustracje
+
+![Galden — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Galden.png)
 }}
 
 {{menu gra=srw-oe

@@ -15,14 +15,23 @@ utworzono: 2026-12-01
 ---
 {{skrypt gra=srw-oe
 
-Bojowa postać wojownika [[klan-mrocznego-smoka|Klanu Mrocznego Smoka]], wystawiona przeciw [[galden|Galdenowi]] w [[srw-oe-ep5-niedobitki-klanu-mrocznego-smoka|starciu z kosmicznymi piratami]]. Posługuje się mieczem i karabinem szturmowym. Wprowadzenie podkreśla, że nawet pojedynczy żołnierz potrafi zniszczyć wieś lub miasto; w walce załoga piracka ulega dopiero po utracie okrętu-matki.
+Bojowa postać wojownika [[klan-mrocznego-smoka|Klanu Mrocznego Smoka]], wystawiona przeciw [[galden|Galdenowi]] w [[srw-oe-ep5-niedobitki-klanu-mrocznego-smoka|starciu z kosmicznymi piratami]]. Wersja z mieczem, odrębna od [[zolnierz-smoka-gun|Żołnierza Smoka Gun]]. Wprowadzenie podkreśla, że nawet pojedynczy żołnierz potrafi zniszczyć wieś lub miasto; w walce załoga piracka ulega dopiero po utracie okrętu-matki.
 
-Wśród [[zolnierz-mrocznego-smoka|żołnierzy klanu]] są zarówno piraci, jak i nawróceni towarzysze Galdena. Ci wielcy wojownicy walczą własnymi ciałami, nie pilotują robotów. [[zolnierz-mrocznego-smoka-lot|Odmiana latająca]] inaczej wykorzystuje miecz i karabin.
+Wśród [[zolnierz-mrocznego-smoka|żołnierzy klanu]] są zarówno piraci, jak i nawróceni towarzysze Galdena. Ci wielcy wojownicy walczą własnymi ciałami, nie pilotują robotów. [[zolnierz-smoka-gun|Żołnierz Smoka Gun]] wyróżnia się karabinem.
 }}
 
 {{zrodlo gra=wspolne
 
 W pierwowzorze żołnierze Helldragon są wielkimi smoczymi istotami; nie należy utożsamiać ich z pilotowanymi przez żołnierzy maszynami Doom. Lista stworów rozdziela te kategorie ([/m/-mecha Wikia, Helldragon Tribe i Dooms](https://mmecha.fandom.com/wiki/Mecha_and_Monsters_from_Ryu_Knight); sprawdzono 2026-12-01).
+}}
+
+{{menu gra=srw-oe
+
+## Ilustracje
+
+![Żołnierz Smoka — ilustracja 1 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/%C5%BBo%C5%82nierz%20Smoka.png)
+
+![Żołnierz Smoka — ilustracja 2 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/%C5%BBo%C5%82nierz%20Smoka%202.png)
 }}
 
 {{menu gra=srw-oe

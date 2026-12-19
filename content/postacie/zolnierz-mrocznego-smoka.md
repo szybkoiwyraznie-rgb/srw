@@ -19,7 +19,7 @@ W [[srw-oe-ep5-niedobitki-klanu-mrocznego-smoka|wyprawie do Doki Doki Space]] po
 
 Piraci chwalą się łupem, odrzucają wezwanie do kapitulacji i uznają władzę Galdena dopiero po utracie okrętu-matki. Ich poddanie nie oznacza przyjęcia jego ideałów. Rozmowa kończy się propozycją, by Galden został władcą Krainy.
 
-Żołnierze służą także jako załoga [[okret-eskorty-mrocznego-smoka|okrętu eskorty]]. [[zolnierz-mrocznego-smoka-jednostka|Bojowy Żołnierz Mrocznego Smoka]] i [[zolnierz-mrocznego-smoka-lot|odmiana latająca]] przedstawiają samych wojowników, nie pojazdy z dodatkowymi ludźmi w kokpitach.
+Żołnierze służą także jako załoga [[okret-eskorty-mrocznego-smoka|okrętu eskorty]]. [[zolnierz-mrocznego-smoka-jednostka|Bojowy Żołnierz Mrocznego Smoka]] i [[zolnierz-smoka-gun|Żołnierz Smoka Gun]] przedstawiają samych wojowników, nie pojazdy z dodatkowymi ludźmi w kokpitach.
 }}
 
 {{menu gra=srw-oe

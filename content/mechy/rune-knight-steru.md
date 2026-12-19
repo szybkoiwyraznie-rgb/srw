@@ -13,7 +13,16 @@ utworzono: 2026-12-01
 ---
 {{skrypt gra=srw-oe
 
-Wyższa klasa [[dark-knight-steru-dark-dragon-form|Steru]] [[galden|Galdena]]. Zmiana klasy w [[srw-oe-ep5-niedobitki-klanu-mrocznego-smoka|walce z piratami]] zaskakuje przeciwników i pozwala rycerzowi przełamać opór. Po zniszczeniu okrętu-matki Galden przyjmuje kapitulację załogi, zamiast ją wybić. Nie jest to nowa osoba ani osobny egzemplarz maszyny.
+Wyższa klasa [[dark-knight-steru|Dark Knight Steru]] [[galden|Galdena]], dostępna przy Morale 120 lub wyższym. Zmiana klasy w [[srw-oe-ep5-niedobitki-klanu-mrocznego-smoka|walce z piratami]] zaskakuje przeciwników i pozwala rycerzowi przełamać opór. Po zniszczeniu okrętu-matki Galden przyjmuje kapitulację załogi, zamiast ją wybić. Nie jest to nowa osoba ani osobny egzemplarz maszyny.
+}}
+
+{{menu gra=srw-oe
+
+## Ilustracje
+
+![Rune Knight Steru — ilustracja 1 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Rune%20Knight%20Steru.png)
+
+![Rune Knight Steru — ilustracja 2 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Rune%20Knight%20Steru%202.png)
 }}
 
 {{menu gra=srw-oe

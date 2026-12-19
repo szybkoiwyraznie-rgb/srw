@@ -16,7 +16,7 @@ utworzono: 2026-12-01
 ---
 {{skrypt gra=srw-oe
 
-W [[srw-oe-ep5-niedobitki-klanu-mrocznego-smoka|„Niedobitkach Klanu Mrocznego Smoka”]] [[galden|Galden]] opuszcza [[earthtia|Earthtię]] z nawróconymi żołnierzami i tropi piratów w Doki Doki Space. Korzysta z [[dark-knight-steru-dark-dragon-form|Dark Knight Steru/Dark Dragon Form]] i jego wyższej klasy, [[rune-knight-steru|Rune Knight Steru]]. Przeciwnicy wystawiają [[okret-eskorty-mrocznego-smoka|okręt eskorty]], [[zolnierz-mrocznego-smoka-jednostka|Żołnierza Mrocznego Smoka]] i [[zolnierz-mrocznego-smoka-lot|odmianę /Lot]]. Kapitulacja daje mu jeńców, nie od razu nowych zwolenników jego ideału.
+W [[srw-oe-ep5-niedobitki-klanu-mrocznego-smoka|„Niedobitkach Klanu Mrocznego Smoka”]] [[galden|Galden]] opuszcza [[earthtia|Earthtię]] z nawróconymi żołnierzami i tropi piratów w Doki Doki Space. Korzysta z [[dark-knight-steru|Dark Knight Steru]] i jego wyższej klasy, [[rune-knight-steru|Rune Knight Steru]]. Przeciwnicy wystawiają [[okret-eskorty-mrocznego-smoka|okręt eskorty]], [[zolnierz-mrocznego-smoka-jednostka|Żołnierza Mrocznego Smoka]] i [[zolnierz-smoka-gun|Żołnierza Smoka Gun]]. Kapitulacja daje mu jeńców, nie od razu nowych zwolenników jego ideału.
 }}
 
 {{zrodlo gra=wspolne

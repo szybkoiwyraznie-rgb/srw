@@ -13,9 +13,16 @@ utworzono: 2026-12-01
 ---
 {{skrypt gra=srw-oe
 
-Okręt [[klan-mrocznego-smoka|Mrocznych Smoków]] z [[srw-oe-ep5-niedobitki-klanu-mrocznego-smoka|bitwy Galdena z piratami]]. Po zniszczeniu okrętu przeciwnicy tracą możliwość powrotu do kryjówki, co staje się argumentem za kapitulacją. Listę załogi reprezentuje [[zolnierz-mrocznego-smoka|Żołnierz Mrocznego Smoka]].
+**Dragon Escort** — okręt-baza [[klan-mrocznego-smoka|Mrocznych Smoków]] z [[srw-oe-ep5-niedobitki-klanu-mrocznego-smoka|bitwy Galdena z piratami]]. Po zniszczeniu okrętu przeciwnicy tracą możliwość powrotu do kryjówki, co staje się argumentem za kapitulacją. Listę załogi reprezentuje [[zolnierz-mrocznego-smoka|Żołnierz Mrocznego Smoka]].
 
 Własny okręt flagowy Galdena pozostaje odrębnym miejscem akcji. Scena nie podaje jego modelu, dlatego nie utożsamiamy go automatycznie z okrętem eskorty z listy wrogów.
+}}
+
+{{menu gra=srw-oe
+
+## Ilustracje
+
+![Okręt eskorty Mrocznego Smoka — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Dragon%20Escort.png)
 }}
 
 {{menu gra=srw-oe
