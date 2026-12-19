@@ -61,6 +61,11 @@ const TAG_SERII = {
   'goshogun': 'goshogun',
   'code-geass': 'code-geass',
   'heavy-metal-l-gaim': 'l-gaim',
+  'zoids-chaotic-century': 'zoids',
+  'ng-knight-lamune-40': 'lamune-40',
+  'ryu-knight': 'ryu',
+  'votoms': 'votoms',
+  'votoms-red-shoulder-document': 'votoms',
 };
 
 test('pole kategoria zniknęło z całej bazy', () => {
@@ -130,15 +135,18 @@ test('maszyny bez podanej klasy świadomie nie dostają tagu rodzaju jednostki',
     .map((s) => s.slug)
     .sort();
   // Heavy Metale z L-Gaima (bat-shu, l-gaim, novel-d-sserd) i Knightmare Frame z Code Geass
-  // (gawain) to — jak SPT Layznera — klasy własne serii, nie klasa z katalogu OE.
+  // (gawain), a także Zoidy z Zi, mają klasy własne serii, nie klasę z katalogu OE.
   assert.deepEqual(bezKlasy, [
     'bat-shu', 'bolt-robo-anti-air', 'bolt-robo-long-range', 'bolt-robo-melee', 'bolt-robo-standard',
     // SPT Layznera to maszyny własne serii, nie klasa z katalogu OE.
-    'braver', 'cybird', 'cybuster', 'daljan', 'enh-layzner', 'enkidu', 'exart', 'gandoppler',
-    'gawain', 'goshogun-robo', 'guntank', 'insector',
-    'invader-air', 'invader-ground', 'keroro-jet', 'keroro-robo-mk-ii', 'l-gaim', 'metal-beast-muszla',
-    'nekton-assault', 'nekton-creek', 'novel-d-sserd', 'real-pg-gundam', 'rvf-25-messiah-battroid', 'shalbandes',
-    'vasage', 'vf-25f-messiah-battroid', 'vf-25g-messiah-battroid', 'zordo-xx',
+    'braver', 'command-wolf-black-upgraded', 'cybird', 'cybuster', 'daljan', 'dark-knight-steru', 'death-army', 'enh-layzner', 'enkidu', 'exart', 'gandoppler',
+    'gawain', 'god-gundam-hyper-mode', 'goshogun-robo', 'gundam-head', 'guntank', 'insector',
+    'invader-air', 'invader-ground', 'iron-kong-ss', 'keroro-jet', 'keroro-robo-mk-ii', 'l-gaim', 'lancelot', 'lct-05-at-space-landing-craft', 'metal-beast-muszla', 'molga', 'monskar-medessa', 'monskar-neppoon',
+    'nekton-assault', 'nekton-creek', 'nekton-hauser', 'novel-d-sserd', 'real-pg-gundam', 'redler', 'redler-viola', 'rune-knight-steru', 'rvf-25-messiah-battroid',
+    // Scopedogi mają własną klasę AT; nie są Mobile Suitami ani Super Robotami.
+    'scopedog-rsc-byman', 'scopedog-rsc-chirico', 'scopedog-rsc-gregore', 'scopedog-rsc-murza', 'scopedog-standard',
+    'shalbandes', 'shield-liger',
+    'vasage', 'vf-25f-messiah-battroid', 'vf-25g-messiah-battroid', 'zolnierz-mrocznego-smoka-jednostka', 'zolnierz-smoka-gun', 'zordo-xx',
   ]);
 });
 

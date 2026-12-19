@@ -7,7 +7,7 @@ numer_sceny: "5-1"
 streszczenie: Przygotowania do skoku do układu Frontier przerywa atak Mucus pod wodzą Virala. Connect ujawnia rolę Vasage w obsłudze bramy, a Exart i Gurren Lagann ruszają za Viralem w stronę Ark Shipu, pozostawiając obronę stacji oddziałowi White Base.
 postacie: [simon, kamina, yoko, boota, seishiro, himari-yaegaki, viral, mucus, bright-noa, mirai-yashima, noa-izumi, kei, shinobu-fujiwara, koji-kabuto, kiichi-goto, oscar-dublin, fraw-bow, maria-shiratori, hiroshi-takamori, jeffrey-wilder, mina-roshan, ram-hoa, catherine-glass, monica-lang, bobby-margot, alan-igor, suol]
 mechy: [gurren-lagann, exart, white-base, enkidu, nekton-assault, nekton-creek, vasage]
-pojecia: [connect-force, stacja-connect, brama-warp, ark-ship]
+pojecia: [connect-force, stacja-mars, brama-warp, ark-ship]
 pochodzenie: skrypt
 zrodla:
   - https://en.wikipedia.org/wiki/List_of_Gurren_Lagann_episodes
@@ -298,7 +298,7 @@ Kolejne fale wiążą obrońców przy stacji, podczas gdy główne siły Mucus r
 
 Wydarzenia z tej sceny — pojawienie się [[enkidu|Enkidu]] i żądanie zwrotu hełmu — odsyłają do wcześniejszej rywalizacji Virala z drużyną Kaminy w *Tengen Toppa Gurren Lagann*. Zmodernizowana maszyna Virala debiutuje pod koniec **szóstego odcinka**, „Sit in the Hot Tub 'Til You're Sick!!”. W OE jej pojawienie się w kosmosie łączy się z atakiem Mucus na infrastrukturę Connect, nie z miejscem ani przebiegiem tego odcinka ([Wikipedia, *List of Gurren Lagann episodes*](https://en.wikipedia.org/wiki/List_of_Gurren_Lagann_episodes); [Gurren Lagann Wiki, *Episode 6*](https://gurrenlagann.fandom.com/wiki/Episode_6); sprawdzono 2026-11-27).
 
-Sam Viral debiutuje w **trzecim odcinku**, „Who Do You Think You Are, Having Two Faces?!”, w którym mierzy się z Kaminą i Simonem. OE zachowuje jego wrogość wobec ludzi i osobisty konflikt z drużyną, lecz podporządkowanie Mucus oraz atak na Ark Ship należą do fabuły gry, nie do tego starcia w anime ([Gurren Lagann Wiki, *Viral*](https://gurrenlagann.fandom.com/wiki/Viral); [Wikipedia, *List of Gurren Lagann episodes*](https://en.wikipedia.org/wiki/List_of_Gurren_Lagann_episodes); sprawdzono 2026-11-27).
+Sam Viral debiutuje w **trzecim odcinku**, „Who Do You Think You Are, Having Two Faces?!”, w którym mierzy się z Kaminą i Simonem. Jego wrogość wobec ludzi i osobisty konflikt z drużyną trwają także tutaj, lecz podporządkowanie Mucus oraz atak na Ark Ship nie mają odpowiednika w tym starciu w anime ([Gurren Lagann Wiki, *Viral*](https://gurrenlagann.fandom.com/wiki/Viral); [Wikipedia, *List of Gurren Lagann episodes*](https://en.wikipedia.org/wiki/List_of_Gurren_Lagann_episodes); sprawdzono 2026-11-27).
 
 Nazwa Dai-Gurren Team pochodzi z serialu, w którym zespół Gurren powiększa się o nowych członków. Na stacji Kamina próbuje objąć tą nazwą całe Connect Force — Seishiro zwraca mu uwagę, że to jednak inna organizacja ([Wikipedia, *Gurren Lagann*](https://en.wikipedia.org/wiki/Gurren_Lagann); sprawdzono 2026-11-27).
 }}
@@ -310,9 +310,10 @@ Nazwa Dai-Gurren Team pochodzi z serialu, w którym zespół Gurren powiększa s
 | Motyw w scenie | Źródło | Odcinek w źródle | Różnice |
 |---|---|---|---|
 | Kamina nazywa zespół Dai-Gurren Team | [[tengen-toppa-gurren-lagann\|Tengen Toppa Gurren Lagann]] | cała seria | Nazwa drużyny z anime zostaje użyta wobec Connect Force, mimo sprostowania Seishira. |
-| Powrót Virala i rywalizacja z Kaminą i Simonem | [[tengen-toppa-gurren-lagann\|Tengen Toppa Gurren Lagann]] | odc. 3 „Who Do You Think You Are, Having Two Faces?!” | Osobista wrogość trwa, ale w obcym świecie Viral dowodzi Mucus. |
-| Enkidu jako maszyna Virala | [[tengen-toppa-gurren-lagann\|Tengen Toppa Gurren Lagann]] | odc. 6 „Sit in the Hot Tub 'Til You're Sick!!” | Maszyna debiutująca pod koniec odcinka zostaje przeciwnikiem obrońców Stacji Connect. |
 | Vasage — żywa istota i sekret Connect | [[srw-oe\|Super Robot Wars OE]] | n/d | Suol ujawnia, że pomoc Vasage skraca przygotowania warpu i zmniejsza zużycie energii. |
 | Himari wyczuwa Mucus szybciej niż czujniki | [[srw-oe\|Super Robot Wars OE]] | n/d | Rozpoznaje kierunek i odległość roju, zmianę jego głosów przy przybyciu Virala oraz wezwanie Vasage. |
-| Podział obrony i pościg w stronę Ark Shipu | [[srw-oe\|Super Robot Wars OE]] | n/d | Macross Quarter osłania bramę i statek, oddział White Base broni stacji; Exart i Gurren Lagann ruszają za Viralem. |
+| Podział obrony bramy, statku i stacji | [[srw-oe\|Super Robot Wars OE]] | n/d | Macross Quarter osłania bramę i Ark Ship, a oddział White Base broni stacji. |
+| Powrót Virala i rywalizacja z Kaminą i Simonem | [[tengen-toppa-gurren-lagann\|Tengen Toppa Gurren Lagann]] | odc. 3 „Who Do You Think You Are, Having Two Faces?!” | Osobista wrogość trwa, ale w obcym świecie Viral dowodzi Mucus. |
+| Enkidu jako maszyna Virala | [[tengen-toppa-gurren-lagann\|Tengen Toppa Gurren Lagann]] | odc. 6 „Sit in the Hot Tub 'Til You're Sick!!” | Maszyna debiutująca pod koniec odcinka zostaje przeciwnikiem obrońców Stacji Connect. |
+| Pościg za Viralem w stronę Ark Shipu | [[srw-oe\|Super Robot Wars OE]] | n/d | Exart i Gurren Lagann ruszają za Viralem, pozostawiając obronę stacji oddziałowi White Base. |
 }}

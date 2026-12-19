@@ -150,7 +150,7 @@ test('wieżyczka uniwersalna i Żołnierz Zeonu mają własne strony z danymi do
   assert.equal(turret.seria, undefined, 'wieżyczka bez wpisu w słowniku serii');
   assert.deepEqual(turret.gry, ['srw-oe']);
   const tstats = JSON.parse(turret.w_gre['srw-oe']);
-  assert.equal(tstats.dostawa, 'dostawy/srw-oe/dostawa_1_2.txt');
+  assert.equal(tstats.dostawa, 'dostawy/srw-oe/OE_5_4.md', 'ADR 0044: najnowszy profil tej samej wieżyczki');
   assert.ok(delivery.includes(tstats.profil), 'profil wieżyczki w dostawie');
   assert.match(turret.body, /\*\*Obiekt stały \(bez poziomu\):\*\*/);
   const trows = turret.body.split('\n').filter((line) => /^\|\s+\d+\s+\|/.test(line));

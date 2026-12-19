@@ -1,5 +1,65 @@
 # Co nowego
 
+## 2026-12-01 22:48
+
+- W [[srw-oe-ep5-niedobitki-klanu-mrocznego-smoka|„Niedobitkach Klanu Mrocznego Smoka”]] [[galden|Galden]] rusza z [[earthtia|Earthtii]] przeciw piratom w [[doki-doki-space|Doki Doki Space]]. Zmiana klasy w [[rune-knight-steru|Rune Knight Steru]] przełamuje opór, a zniszczenie okrętu skłania przeciwników do kapitulacji.
+- Ocalenie życia jeńców nie oznacza ich nawrócenia. Podkomendny proponuje Galdenowi objęcie rządów w [[kraina-mrocznego-smoka|Krainie Mrocznego Smoka]], lecz rycerz pozostawia tę propozycję bez odpowiedzi.
+
+## 2026-12-01 22:47
+
+- W [[srw-oe-ep5-groza-komorek-dg|„Grozie komórek DG”]] [[domon-kasshu|Domon Kasshu]] tropi pozostałości Devil Gundama w [[doki-doki-space|Doki Doki Space]]. Jego [[burning-gundam|God Gundam]] niszczy [[death-army|Death Army]] i [[gundam-head|Gundam Head]], podczas gdy [[bouleuse-gotho|Gotho]] oraz [[pilot-at|piloci AT]] czekają, by zapewnić mu powrót.
+- Wspólne ryzyko prowadzi do osobistej umowy: Gotho ma szukać śladów [[dg-cells|Komórek DG]] przez kontakty, do których nie dociera [[connect-force|Connect]], za zapłatę od wyników.
+
+## 2026-12-01 22:46
+
+- W [[srw-oe-ep5-bialy-rycerz|„Białym rycerzu”]] [[suzaku-kururugi|Suzaku]], [[cecile-croomy|Cecile]] i [[lloyd-asplund|Lloyd]] trafiają na [[planeta-zi|Zi]]. [[lancelot|Lancelot]] i [[iron-kong-ss|Iron Kong SS]] odpierają bandytów, a [[karl-lichten-schubaltz|Schubaltz]] bierze przybyszy pod opiekę. Suzaku, który celowo oszczędzał kokpity wrogów, dobrowolnie przyjmuje służbę u majora.
+- Wojna [[imperium-guylos|Guylos]] z [[republika-helic|Helic]] splata się z przybyszami spoza planety: [[connect-force|Connect]] próbuje dotrzeć do Republiki, podczas gdy z Imperium kontaktują się potajemnie inni, nieujawnieni obcy.
+
+## 2026-12-01 22:45
+
+- [[assam-postac|Assam]] i [[seirohm-postac|Seirohm]] to świadomi [[rycerze-straznicy|Rycerze Strażnicy]]: pierwszy kieruje się bushidō, drugi rycerskim kodeksem. [[king-squasher|King Squasher]] przyjmuje formę [[samurion|Samurion]], a [[queen-cideron|Queen Cideron]] — [[yari-panther|Yari Panther]].
+
+## 2026-12-01 22:44
+
+- W [[srw-oe-ep5-bohater-lamuness-znow-wyrusza|„Bohater Lamuness znów wyrusza”]] [[hero-lamuness|Lamuness]] i [[da-cider|Da Cider]] wracają do [[swiat-hara-hara|Świata Hara-Hara]], gdzie spotykają [[natsumi-hinata|Natsumi]]. Po walce z [[monskar|Monskarami]] dziewczyna sama kończy starcie przez przemianę; przybycie [[milk-arara|Milk]], [[cafe-au-lait-arara|Leski]] i [[cocoa-arara|Cocoi]] zmienia ratunek w pościg i podejrzenie pułapki.
+- [[ng-knight-lamune-40|NG Knight Lamune & 40]] splata się z [[sgt-frog|Sgt. Frog]] w [[srw-oe-ep5|epizodzie 5]]: [[king-squasher|King Squasher]] i [[queen-cideron|Queen Cideron]], wspierani przez [[tama-q|Tamę-Q]] i [[hebi-metako|Hebi Metako]], stają przeciw [[monskar-medessa|Medessom]] i [[monskar-neppoon|Neppoonom]]. Powrót [[goburiki|Goburikiego]] pozostaje podejrzeniem, nie ujawnionym faktem.
+
+## 2026-12-01 22:43
+
+- W [[srw-oe-ep5-zrodla-ambicji|„Źródłach ambicji”]] [[chirico-cuvie|Chirico]] przeżywa próbę zabójstwa na [[odon|Odonie]], a [[gregore-garosh|Gregore]], [[murza-melym|Murza]] i [[byman-hagard|Byman]] stają się jego towarzyszami ucieczki. [[yoran-pailsen|Pailsen]] i [[inge-riemann|Riemann]] spierają się o znaczenie [[anomalny-ocalaly|niezwykłego ocalenia]].
+- [[votoms-red-shoulder-document|Red Shoulder Document]] i [[votoms|VOTOMS]] w [[srw-oe-ep5|epizodzie 5]]: [[red-shoulder|Krwiopijcy]], [[wojna-stuletnia|Wojna Stuletnia]] w [[astragius|Astragius]] oraz inaczej wyposażone Scopedogi [[scopedog-rsc-chirico|Chirico]], [[scopedog-rsc-gregore|Gregore’a]], [[scopedog-rsc-murza|Murzy]] i [[scopedog-rsc-byman|Bymana]].
+
+## 2026-12-01 22:42
+
+- [[redler|Redler szeregowych bandytów]] i [[redler-viola|Redler Violi]] różnią się malowaniem. Maszyna [[viola|Violi]] ma też silniejsze uzbrojenie i dalszy zasięg ostrza laserowego niż [[zoidy|Zoidy]] [[pilot-zoida|jej podwładnych]].
+
+## 2026-12-01 22:41
+
+- W [[srw-oe-ep5-chlopiec-z-planety-zi|„Chłopcu z planety Zi”]] [[zeke|Zeke]] ożywia [[shield-liger|Shield Ligera]], a [[van-flyheight|Van]] z [[fiona-elisi-linette|Fioną]] odpierają bandytów [[viola|Violi]]. [[irvine|Irvine]] i [[moonbay|Moonbay]] pomagają, choć spierają się z chłopcem o cennego [[organoid|Organoida]]. Decyzja o podróży chroni wioskę przed kolejnym napadem.
+- Początek [[zoids-chaotic-century|Zoids: Chaotic Century]] w [[srw-oe-ep5|epizodzie 5]]: metaliczne [[zoidy|Zoidy]] z [[planeta-zi|Zi]], [[command-wolf-black-upgraded|Command Wolf Irvine’a]], [[gustav-moonbay-special|Gustav Moonbay]] oraz [[molga|Molgi]] i [[redler|Redlery]] z załogą [[pilot-zoida|bandytów]].
+
+## 2026-12-01 22:40
+
+- W [[srw-oe-ep5-viral-zwierzoczlowiek|„Viralu, zwierzoczłowieku”]] [[gundam-exia|Exia]] [[setsuna-f-seiei|Setsuny]] wspiera obronę bramy na mocy paktu. [[viral|Viral]] ujawnia dar nieśmiertelności od [[lordgenome|Lordgenome’a]], a [[enkidu|Enkidu]] regeneruje się dzięki [[mucus|Mucus]]. Dopiero wielkie wyładowanie [[vasage|Vasage]] zmusza rój do odwrotu, kosztem opóźnienia podróży.
+- Obok [[nekton-assault|Nekton Assault]] i [[nekton-creek|Nekton Creek]] bramę atakuje [[nekton-hauser|Nekton Hauser]]. [[mucus-gate-s|Mucus Gate S]] jest nieruchomą, nieuzbrojoną bramą, a nie pilotowaną maszyną.
+- [[yoko|Yoko]] zostaje kosmiczną wychowawczynią [[klasa-obrony-ziemi|Klasy Obrony Ziemi]] na prośbę [[shinoda|Shinody]]. Po kilku dniach oczekiwania [[white-base|White Base]] i [[macross-quarter|Macross Quarter]] przygotowują się do transportu [[ark-ship|Ark Shipem]] przez [[brama-warp|bramę warp]].
+
+## 2026-12-01 22:39
+
+- [[seishiro|Seishiro]] zna tajnego sprzymierzeńca [[connect-force|Connect]], [[vasage|Vasage]], zanim poznaje go [[himari-yaegaki|Himari]], ale nie słyszy zapowiadającego go głosu. W starciu z [[viral|Viralem]] szuka możliwości rozmowy o [[mucus|Mucus]] i przyjmuje jego wyzwanie, by zasłużyć na wysłuchanie siłą. Później, podejrzewając atak na [[vasage-postac|Vasage]], uzyskuje zgodę [[bright-noa|Brighta]] na pościg [[exart|Exarta]] ku [[ark-ship|Ark Shipowi]].
+
+## 2026-12-01 22:37
+
+- [[kamina|Kamina]] zalicza całe [[connect-force|Connect Force]] do Dai-Gurren Teamu, ale [[seishiro|Seishiro]] prostuje nazwę organizacji. Powrót [[viral|Virala]] odnawia rywalizację z [[gurren-team|drużyną Gurren]]: [[simon|Simon]] przezwycięża niepewność dzięki wsparciu Kaminy i [[yoko|Yoko]], a po ataku na [[ark-ship|Ark Ship]] drużyna rusza za przeciwnikiem za zgodą [[bright-noa|Brighta]].
+
+## 2026-12-01 22:33
+
+- [[brama-warp|Połączenie Marsa z układem Frontier]] powstaje dzięki współpracy [[connect-force|Connect]] i floty Frontier. Według [[suol|Suola]] pomoc żywego [[vasage|Vasage]] skraca obliczenia i zmniejsza energię potrzebną do przygotowania skoku. Kiedy rój [[mucus|Mucus]] uderza na [[ark-ship|Ark Ship]], [[macross-quarter|Macross Quarter]] osłania statek i bramę, a oddział [[white-base|White Base]] broni [[stacja-mars|stacji marsjańskiej]].
+
+## 2026-12-01 22:31
+
+- Podczas [[srw-oe-ep5-brama-warp|przygotowań do warpu]] na [[stacja-mars|Stacji Connect w sektorze Marsa]] [[himari-yaegaki|Himari]] najpierw słyszy [[vasage|Vasage]], sprzymierzeńca organizacji. Dopiero później wyczuwa nadciągających [[mucus|Mucus]], a z kolejną falą pojawia się [[viral|Viral]] w [[enkidu|Enkidu]].
+
 ## 2026-11-27 21:45
 
 - W [[srw-oe-ep5-brama-warp|bitwie o bramę warp]] przygotowania [[connect-force|Connect Force]] do podróży do układu Frontier przerywa rój [[mucus|Mucus]] pod wodzą [[viral|Virala]] w [[enkidu|Enkidu]]. Zwierzoczłowiek ponownie mierzy się z drużyną Kaminy i tłumaczy posłuszeństwo roju prawem silniejszego.

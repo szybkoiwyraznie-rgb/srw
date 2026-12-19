@@ -27,7 +27,8 @@ test('dostawa 5-1 pozostaje bajt w bajt, a pełny skrypt otwiera epizod 5', () =
     '459308ca1b6f89f71b5faeea238bf32b8180b273e2a78636052247e5d80de69b');
   assert.equal(fs.existsSync('google_drive'), false, 'katalog roboczy z Drive usunięty');
   assert.match(raw, /^### Odcinek 5 — Brama warp \(`DL105_11`\)$/m);
-  assert.equal(archive, `# Super Robot Wars OE — Epizod 5\n\n---\n\n${delivered}\n\n---\n`);
+  assert.ok(archive.startsWith(`# Super Robot Wars OE — Epizod 5\n\n---\n\n${delivered}\n\n---\n`),
+    'misja 5-1 pozostaje niezmienionym początkiem archiwum po dopisaniu 5-2');
   assert.doesNotMatch(archive, /UCZESTNICY|Entry ID|DL105|Dialogi warunkowe/);
   assert.equal(episode.numer, 5);
   assert.equal(episode.skrypt, 'episodes/srw-oe/ep005.md');
@@ -47,7 +48,7 @@ test('scena 5-1 cytuje całą dostawę i mapuje siedem etapów analizy', () => {
   assert.match(analiza, /ani wynik bitwy, ani uruchomienie bramy nie są jeszcze rozstrzygnięte/);
 });
 
-test('obsada 5-1 obejmuje mówców i pełne załogi, ale Vasage nie jest osobną postacią', () => {
+test('obsada 5-1 obejmuje mówców i pełne załogi, a jednostka Vasage nie otrzymuje fikcyjnego pilota', () => {
   const zalogi = {
     exart: ['seishiro', 'himari-yaegaki'],
     'gurren-lagann': ['simon', 'kamina', 'yoko', 'boota'],
@@ -117,6 +118,113 @@ test('ilustracje OE 5-1: dwa ujęcia Enkidu i Vasage oraz portret Virala przed p
       const key = file.split('/').map(encodeURIComponent).join('/');
       assert.ok(gallery.includes(`${manifest.baseUrl}/${key}`));
       assert.ok(gallery.includes(`ilustracja ${i + 1} z ${files.length}`));
+    }
+  }
+});
+
+test('wątki 5-1 zachowują kolejność ujawnień z dialogów, od Vasage do pościgu', () => {
+  const motywy = [
+    ['Kamina nazywa zespół Dai-Gurren Team', '**Kamina:** A nie, sorry.'],
+    ['Vasage — żywa istota i sekret Connect', '**Seishiro:** To jest Vasage.'],
+    ['Himari wyczuwa Mucus szybciej niż czujniki', '**Himari:** Ngh...?! Mucus nadlatują!'],
+    ['Podział obrony bramy, statku i stacji', '**Jeffrey:** Macross Quarter będzie osłaniał'],
+    ['Powrót Virala i rywalizacja z Kaminą i Simonem', '**Viral:** Heh... Kto by pomyślał'],
+    ['Enkidu jako maszyna Virala', '**Yoko:** Viral!'],
+    ['Pościg za Viralem w stronę Ark Shipu', '**Seishiro:** Kapitanie Bright, Exart rusza za Viralem!'],
+  ];
+  // Nazwę Enkidu rozstrzyga lista uczestników, nie dokładamy jej do dialogu Yoko.
+  assert.match(raw, /\*\*Enkidu\*\* — pilot główny: Viral/);
+  let poprzedni = -1;
+  for (const [, kwestia] of motywy) {
+    const pozycja = delivered.indexOf(kwestia);
+    assert.ok(pozycja > poprzedni, `kolejność w materiale: ${kwestia}`);
+    poprzedni = pozycja;
+  }
+  for (const page of [episode, scene]) {
+    const naglowek = page.typ === 'epizod' ? '## Wątki fabularne' : '## Wątki w scenie';
+    const tabela = page.body.split(naglowek)[1].split('\n}}')[0];
+    const nazwy = tabela.split('\n').filter((l) => /^\| /.test(l)).slice(1)
+      .map((l) => l.split('|')[1].trim());
+    assert.deepEqual(page.typ === 'epizod' ? nazwy.slice(0, motywy.length) : nazwy,
+      motywy.map(([motyw]) => motyw), page.slug);
+  }
+});
+
+test('Stacja Connect w misji 5-1 oznacza bazę marsjańską, nie bazę przy Ziemi', () => {
+  assert.match(delivered, /bramy warp między Marsem a układem Frontier/);
+  assert.match(bySlug.get('stacja-mars').body, /nazywanej tu także Stacją Connect/);
+  for (const page of [episode, scene]) {
+    assert.ok(page.pojecia.includes('stacja-mars'), page.slug);
+    assert.ok(!page.pojecia.includes('stacja-connect'), `${page.slug}: bez relacji do bazy przy Ziemi`);
+  }
+  assert.ok(episode.body.includes('[[stacja-mars|Stacji Connect w sektorze Marsa]]'));
+});
+
+test('ujawnienie Vasage łączy bramę, Ark Ship, Stację Mars i Suola w opisach OE', () => {
+  // Źródłem uzupełnień są słowa Suola oraz rozkazy Jeffreya/Brighta w 5-1.
+  for (const kwestia of [
+    '**Szef Suol:** Dzięki jego pomocy obliczanie współrzędnych, kontrola energii',
+    '**Szef Suol:** Zgadza się. I jeden z nas.',
+    '**Szef Suol:** Vasage poleciał do Ark Ship. Być może chce przyspieszyć warp.',
+    '**Jeffrey:** Macross Quarter będzie osłaniał bramę warp i Ark Ship.',
+    '**Bright:** Zgoda! Tutaj poradzimy sobie sami!',
+  ]) assert.ok(delivered.includes(kwestia), `ustalenie obecne w dostawie: ${kwestia}`);
+
+  const powiazania = {
+    'brama-warp': ['vasage', 'suol', 'ark-ship', 'stacja-mars', 'macross-quarter', 'white-base'],
+    'ark-ship': ['vasage', 'suol', 'viral', 'macross-quarter', 'exart', 'gurren-lagann'],
+    'stacja-mars': ['vasage', 'suol', 'brama-warp', 'ark-ship', 'bright-noa'],
+    suol: ['vasage', 'himari-yaegaki', 'brama-warp', 'ark-ship', 'stacja-mars'],
+  };
+  for (const [slug, cele] of Object.entries(powiazania)) {
+    const page = bySlug.get(slug);
+    const blok = /\{\{skrypt gra=srw-oe\n([\s\S]*?)\n\}\}/.exec(page.body)?.[1];
+    assert.ok(blok, `${slug}: opis OE na poziomie skryptu`);
+    assert.ok(blok.includes(`[[${scene.slug}|`), `${slug}: przejście do wydarzeń 5-1`);
+    for (const cel of cele) {
+      assert.ok(blok.includes(`[[${cel}|`) || blok.includes(`[[${cel}]]`), `${slug} → ${cel}`);
+    }
+    assert.equal([...page.body.matchAll(/\{\{skrypt gra=srw-oe\n/g)].length, 1,
+      `${slug}: uzupełnienie w dotychczasowym boksie, bez dublowania opisu gry`);
+  }
+});
+
+test('drużyna Gurren ma na swoich stronach relacje z powrotu Virala w 5-1', () => {
+  for (const kwestia of [
+    '**Seishiro:** Właściwie to nie Gurren Team, tylko Connect Force...',
+    '**Kamina:** A nie, sorry. Od teraz powinienem mówić "Dai-Gurren Team".',
+    '**Yoko:** Simon, dasz radę!',
+    '**Yoko:** A kto będzie tu bronił?!',
+    '**Bright:** Nie szkodzi. Wy też lećcie! Priorytetem jest pokonanie Virala!',
+  ]) assert.ok(delivered.includes(kwestia), kwestia);
+  const cele = {
+    'gurren-team': ['connect-force', 'seishiro', 'viral', 'mucus', 'exart'],
+    kamina: ['connect-force', 'viral', 'simon', 'exart'],
+    simon: ['himari-yaegaki', 'viral', 'kamina', 'yoko'],
+    yoko: ['simon', 'kamina', 'seishiro', 'viral'],
+  };
+  for (const [slug, linki] of Object.entries(cele)) {
+    const blok = /\{\{skrypt gra=srw-oe\n([\s\S]*?)\n\}\}/.exec(bySlug.get(slug).body)?.[1];
+    assert.ok(blok?.includes(`[[${scene.slug}|`), `${slug}: wydarzenia 5-1 w opisie OE`);
+    for (const cel of [...linki, 'ark-ship', 'bright-noa', 'gurren-lagann']) {
+      assert.ok(blok.includes(`[[${cel}|`) || blok.includes(`[[${cel}]]`), `${slug} → ${cel}`);
+    }
+  }
+});
+
+test('Seishiro i Connect opisują ujawnienie sojusznika i spotkanie z Viralem', () => {
+  for (const kwestia of [
+    '**Seishiro:** Nie, nic nie słyszałem...',
+    '**Seishiro:** To jest Vasage. Sprzymierzeniec Connect.',
+    '**Seishiro:** Jeśli dowiodę swojej siły, porozmawiasz ze mną?!',
+    '**Viral:** Przynajmniej cię wysłucham...',
+    '**Seishiro:** Kapitanie Bright, Exart rusza za Viralem!',
+  ]) assert.ok(delivered.includes(kwestia), kwestia);
+  for (const slug of ['seishiro', 'connect-force']) {
+    const blok = /\{\{skrypt gra=srw-oe\n([\s\S]*?)\n\}\}/.exec(bySlug.get(slug).body)?.[1];
+    assert.ok(blok?.includes(`[[${scene.slug}|`), `${slug}: powiązanie z 5-1 na poziomie skryptu`);
+    for (const cel of ['vasage', 'himari-yaegaki', 'viral', 'mucus', 'ark-ship', 'exart', 'bright-noa']) {
+      assert.ok(blok.includes(`[[${cel}|`) || blok.includes(`[[${cel}]]`), `${slug} → ${cel}`);
     }
   }
 });

@@ -18,6 +18,8 @@ utworzono: 2026-10-17
 {{skrypt gra=srw-oe
 
 Świat Super Robot Wars OE łączy historie różnych serii o wielkich robotach. [[srw-oe-ep0|Prolog]] przedstawia osłabioną [[earth-federation|Federację Ziemską]], samodzielnie zbrojące się państwa i kolonie oraz zagrożenia związane z nieznanymi energiami. W [[uc-0079|U.C. 0079]] [[seishiro|Seishiro Kusanagi]] i [[himari-yaegaki|Himari Yaegaki]] pracują w [[connect-force|Connect Force]], gdzie rozpoczyna się szkolenie na [[exart|Exarcie]].
+
+W [[srw-oe-ep5-chlopiec-z-planety-zi|piątym epizodzie]] pojawia się także odległa [[planeta-zi|planeta Zi]], gdzie [[van-flyheight|Van Flyheight]] rozpoczyna podróż z [[fiona-elisi-linette|Fioną]] i [[zeke|Zekiem]], po przebudzeniu [[shield-liger|Shield Ligera]].
 }}
 
 {{zrodlo gra=srw-oe
