@@ -6,7 +6,7 @@ epizod: srw-oe-ep5
 numer_sceny: "5-8"
 streszczenie: Galden tropi piratów Mrocznego Smoka poza Earthtią. Wymusza kapitulację, lecz nie jest pewien, czy przewaga siły może zmienić serca pokonanych.
 postacie: [galden, zolnierz-mrocznego-smoka]
-mechy: [dark-knight-steru, rune-knight-steru, okret-eskorty-mrocznego-smoka, zolnierz-mrocznego-smoka-jednostka, zolnierz-smoka-gun]
+mechy: [dark-knight-steru, rune-knight-steru, dragon-escort, zolnierz-mrocznego-smoka-jednostka, zolnierz-smoka-gun]
 pojecia: [earthtia, klan-mrocznego-smoka, kraina-mrocznego-smoka, rycerze-ryu, doki-doki-space]
 pochodzenie: skrypt
 zrodla:

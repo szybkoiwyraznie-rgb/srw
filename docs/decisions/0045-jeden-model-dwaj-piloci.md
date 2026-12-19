@@ -121,7 +121,7 @@ od technicznych sufiksów katalogu. Obowiązuje **pięć osobnych stron jednoste
 - `rune-knight-steru` — **Rune Knight Steru**, forma przy Morale 120;
 - `zolnierz-mrocznego-smoka-jednostka` — **Żołnierz Smoka**, wersja z mieczem;
 - `zolnierz-smoka-gun` — **Żołnierz Smoka Gun**, osobna jednostka z karabinem;
-- `okret-eskorty-mrocznego-smoka` — **Dragon Escort / Okręt eskorty Mrocznego Smoka**,
+- `dragon-escort` — **Dragon Escort**,
   okręt-baza, jako piąta strona jednostki.
 
 Nie powstaje trzecia forma Steru ani dodatkowa szósta jednostka `/Lot`.
@@ -137,3 +137,9 @@ tabelami. Nazwa modelu i przypisanie ilustracji wynikają z wyjaśnienia właśc
 Nie usuwamy broni z tabel tylko dlatego, że ilustracje rozróżniają wersję z mieczem
 i Gun — oba oryginalne zestawy nadal mają oba wiersze uzbrojenia. Bez zmian surowej
 dostawy, archiwum dialogu i liczby uczestników.
+
+Właściciel doprecyzował: nazwa własna to wyłącznie **Dragon Escort**. Nie zastępujemy
+jej tłumaczeniem „Okręt eskorty Mrocznego Smoka”. Tytuł, slug `dragon-escort`,
+podpis ilustracji i odsyłacze zachowują nazwę. Dawne brzmienie zostaje tylko
+w niezmiennym oryginale dostawy oraz pełnej nazwie profilu źródłowego, nie jako
+nowa nazwa modelu. Dotychczasowy polski slug usunięto bez przekierowania.

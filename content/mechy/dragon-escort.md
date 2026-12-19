@@ -1,7 +1,7 @@
 ---
 typ: mech
-slug: okret-eskorty-mrocznego-smoka
-tytul: "Okręt eskorty Mrocznego Smoka"
+slug: dragon-escort
+tytul: "Dragon Escort"
 seria: ryu-knight
 gry: [srw-oe]
 piloci: [zolnierz-mrocznego-smoka]
@@ -22,7 +22,7 @@ Własny okręt flagowy Galdena pozostaje odrębnym miejscem akcji. Scena nie pod
 
 ## Ilustracje
 
-![Okręt eskorty Mrocznego Smoka — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Dragon%20Escort.png)
+![Dragon Escort — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Dragon%20Escort.png)
 }}
 
 {{menu gra=srw-oe
