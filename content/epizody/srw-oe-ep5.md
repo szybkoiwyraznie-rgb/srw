@@ -5,12 +5,15 @@ tytul: Epizod 5
 gra: srw-oe
 numer: 5
 skrypt: episodes/srw-oe/ep005.md
-postacie: [simon, kamina, yoko, boota, seishiro, himari-yaegaki, viral, mucus, bright-noa, mirai-yashima, noa-izumi, kei, shinobu-fujiwara, koji-kabuto, kiichi-goto, oscar-dublin, fraw-bow, maria-shiratori, hiroshi-takamori, jeffrey-wilder, mina-roshan, ram-hoa, catherine-glass, monica-lang, bobby-margot, alan-igor, suol, remy-shimada, killy-gagley, shingo-hojo, alto-saotome, luca-angeloni, setsuna-f-seiei, ryo-shiba, masato-shikibu, sara-yuki, michael-blanc, asuma-shinohara, akira-imamura, koji-hoshiyama, jin-hyuga, asuka-tsukishiro, tsutomu-kojima, aiko-shimada, kirara-haruno, miki-mano, isao-ota, kanuka-clancy, seitaro-sakaki, shigeo-shiba, mikiyasu-shinshi, hiromi-yamazaki, albatro-null-eiji-asuka, hayato-kobayashi, michel-ninorich, shiro-amada, karen-joshua, amuro-ray, sayla-mass, kai-shiden, vasage-postac, van-flyheight, fiona-elisi-linette, zeke, irvine, moonbay, viola, pilot-zoida, chirico-cuvie, gregore-garosh, murza-melym, byman-hagard, inge-riemann, yoran-pailsen, zolnierz-red-shoulder, oficer-gilgameshu, control-ai, hero-lamuness, da-cider, tama-q, hebi-metako, monskar, cafe-au-lait-arara, cocoa-arara, milk-arara, natsumi-hinata, suzaku-kururugi, cecile-croomy, lloyd-asplund, karl-lichten-schubaltz, zolnierz-guylos, domon-kasshu, bouleuse-gotho, pilot-at, dg-cells]
-mechy: [gurren-lagann, exart, white-base, enkidu, nekton-assault, nekton-creek, vasage, final-dancouga, goshogun-robo, gundam-exia, macross-quarter, vf-25f-messiah, mucus-gate-s, nekton-hauser, shield-liger, command-wolf-black-upgraded, gustav-moonbay-special, molga, redler, redler-viola, scopedog-rsc-chirico, scopedog-rsc-gregore, scopedog-rsc-murza, scopedog-rsc-byman, turret, king-squasher, queen-cideron, monskar-medessa, monskar-neppoon, iron-kong-ss, lancelot, burning-gundam, lct-05-at-space-landing-craft, scopedog-standard, death-army, gundam-head]
-pojecia: [connect-force, stacja-mars, brama-warp, ark-ship, lordgenome, shinoda, klasa-obrony-ziemi, sily-kolonii, earth-federation, planeta-zi, zoidy, organoid, astragius, odon, melkia, zwiazek-gilgamesh, balarant, wojna-stuletnia, armored-trooper, red-shoulder, anomalny-ocalaly, doki-doki-space, swiat-hara-hara, krolestwo-arary, goburiki, rycerze-straznicy, transporter-czasoprzestrzenny, hulk-gunship, imperium-guylos, republika-helic, swiete-imperium-britannii, warp-wymiarowy, krol-kier, devil-gundam-incident]
-serie: [tengen-toppa-gurren-lagann, super-robot-wars-original, mobile-suit-gundam-1979, super-beast-machine-god-dancouga, mobile-police-patlabor, getter-robo-armageddon, mazinger-edition-z-the-impact, matchless-raijin-oh, macross-frontier, goshogun, mobile-suit-gundam-00, blue-comet-spt-layzner, mobile-suit-gundam-08th-ms-team, zoids-chaotic-century, votoms, votoms-red-shoulder-document, ng-knight-lamune-40, sgt-frog, code-geass, mobile-fighter-g-gundam]
+postacie: [simon, kamina, yoko, boota, seishiro, himari-yaegaki, viral, mucus, bright-noa, mirai-yashima, noa-izumi, kei, shinobu-fujiwara, koji-kabuto, kiichi-goto, oscar-dublin, fraw-bow, maria-shiratori, hiroshi-takamori, jeffrey-wilder, mina-roshan, ram-hoa, catherine-glass, monica-lang, bobby-margot, alan-igor, suol, remy-shimada, killy-gagley, shingo-hojo, alto-saotome, luca-angeloni, setsuna-f-seiei, ryo-shiba, masato-shikibu, sara-yuki, michael-blanc, asuma-shinohara, akira-imamura, koji-hoshiyama, jin-hyuga, asuka-tsukishiro, tsutomu-kojima, aiko-shimada, kirara-haruno, miki-mano, isao-ota, kanuka-clancy, seitaro-sakaki, shigeo-shiba, mikiyasu-shinshi, hiromi-yamazaki, albatro-null-eiji-asuka, hayato-kobayashi, michel-ninorich, shiro-amada, karen-joshua, amuro-ray, sayla-mass, kai-shiden, vasage-postac, van-flyheight, fiona-elisi-linette, zeke, irvine, moonbay, viola, pilot-zoida, chirico-cuvie, gregore-garosh, murza-melym, byman-hagard, inge-riemann, yoran-pailsen, zolnierz-red-shoulder, oficer-gilgameshu, control-ai, hero-lamuness, da-cider, tama-q, hebi-metako, monskar, cafe-au-lait-arara, cocoa-arara, milk-arara, natsumi-hinata, suzaku-kururugi, cecile-croomy, lloyd-asplund, karl-lichten-schubaltz, zolnierz-guylos, domon-kasshu, bouleuse-gotho, pilot-at, dg-cells, galden, zolnierz-mrocznego-smoka]
+mechy: [gurren-lagann, exart, white-base, enkidu, nekton-assault, nekton-creek, vasage, final-dancouga, goshogun-robo, gundam-exia, macross-quarter, vf-25f-messiah, mucus-gate-s, nekton-hauser, shield-liger, command-wolf-black-upgraded, gustav-moonbay-special, molga, redler, redler-viola, scopedog-rsc-chirico, scopedog-rsc-gregore, scopedog-rsc-murza, scopedog-rsc-byman, turret, king-squasher, queen-cideron, monskar-medessa, monskar-neppoon, iron-kong-ss, lancelot, burning-gundam, lct-05-at-space-landing-craft, scopedog-standard, death-army, gundam-head, dark-knight-steru-dark-dragon-form, rune-knight-steru, okret-eskorty-mrocznego-smoka, zolnierz-mrocznego-smoka-jednostka, zolnierz-mrocznego-smoka-lot]
+pojecia: [connect-force, stacja-mars, brama-warp, ark-ship, lordgenome, shinoda, klasa-obrony-ziemi, sily-kolonii, earth-federation, planeta-zi, zoidy, organoid, astragius, odon, melkia, zwiazek-gilgamesh, balarant, wojna-stuletnia, armored-trooper, red-shoulder, anomalny-ocalaly, doki-doki-space, swiat-hara-hara, krolestwo-arary, goburiki, rycerze-straznicy, transporter-czasoprzestrzenny, hulk-gunship, imperium-guylos, republika-helic, swiete-imperium-britannii, warp-wymiarowy, krol-kier, devil-gundam-incident, earthtia, klan-mrocznego-smoka, kraina-mrocznego-smoka, rycerze-ryu]
+serie: [tengen-toppa-gurren-lagann, super-robot-wars-original, mobile-suit-gundam-1979, super-beast-machine-god-dancouga, mobile-police-patlabor, getter-robo-armageddon, mazinger-edition-z-the-impact, matchless-raijin-oh, macross-frontier, goshogun, mobile-suit-gundam-00, blue-comet-spt-layzner, mobile-suit-gundam-08th-ms-team, zoids-chaotic-century, votoms, votoms-red-shoulder-document, ng-knight-lamune-40, sgt-frog, code-geass, mobile-fighter-g-gundam, ryu-knight]
 pochodzenie: skrypt
 zrodla:
+  - https://akurasu.net/wiki/Lord_of_Lords_Ryu_Knight
+  - https://anime.astronerdboy.com/2007/12/haou-taikei-ryuu-knight-51.html
+  - https://anime.astronerdboy.com/2007/12/haou-taikei-ryuu-knight-52.html
   - https://en.wikipedia.org/wiki/Armored_Trooper_VOTOMS
   - https://gundam.fandom.com/wiki/God_Gundam%27s_Great_Triumph:_A_Hopeful_Future;_Ready,_Go!
   - https://en.wikipedia.org/wiki/List_of_Mobile_Fighter_G_Gundam_episodes
@@ -30,7 +33,7 @@ zrodla:
   - https://gurrenlagann.fandom.com/wiki/Viral
   - https://en.wikipedia.org/wiki/Gurren_Lagann
   - https://akurasu.net/wiki/Units_List/Banpresto_Originals
-tagi: [srw-oe, connect, tengen-toppa, mucus, macross, gundam-1979, zoids, planeta-zi, votoms, red-shoulder, lamune-40, sgt-frog, code-geass, g-gundam]
+tagi: [srw-oe, connect, tengen-toppa, mucus, macross, gundam-1979, zoids, planeta-zi, votoms, red-shoulder, lamune-40, sgt-frog, code-geass, g-gundam, ryu]
 utworzono: 2026-11-27
 ---
 {{skrypt gra=srw-oe
@@ -97,6 +100,14 @@ Nadciągają [[death-army|Death Army]], których nie zatrzymuje broń AT. Domon 
 
 W hangarze wyjaśnia, że oba rodzaje robotów rodzą się z Komórek DG, a szczegóły ma Gotho poznać od Connect. Przewoźnik otrzyma dodatek za niebezpieczeństwo i nie chce zawyżać uczciwemu klientowi rachunku. Domon docenia jego odwagę i osobiście zleca mu szukanie śladów zagrożenia przez kontakty poza zasięgiem Connect. Umawiają się na zapłatę od wyników; Gotho może też podsyłać mu pracę przeciw piratom.
 
+### [[srw-oe-ep5-niedobitki-klanu-mrocznego-smoka|Misja 8: Niedobitki Klanu Mrocznego Smoka]]
+
+Po zakończeniu wojny w [[earthtia|Earthtii]] [[galden|Galden]] gromadzi nawrócone [[klan-mrocznego-smoka|Mroczne Smoki]] i pomaga mieszkańcom zwalczać rozbójników. Od pobratymców dowiaduje się o piratach grasujących w [[doki-doki-space|Doki Doki Space]]. Opuszcza planetę na czele własnego oddziału, widząc w tej misji obowiązek wobec klanu i pokutę za ludzi zabitych własnymi rękami.
+
+Spotkanych piratów wzywa do poddania, pozostawiając swoich żołnierzy przy obronie okrętu flagowego. Walcząc samotnie w [[dark-knight-steru-dark-dragon-form|Steru]], dokonuje zmiany klasy w [[rune-knight-steru|Rune Knight Steru]]. Niszczy okręt przeciwników i daruje im życie w zamian za kapitulację. Pokonani przyznają, że słuchają tylko silnych.
+
+Na własnym pokładzie Galden żałuje grubiańskiego wezwania do uznania jego władzy. Podkomendny wskazuje surowe warunki [[kraina-mrocznego-smoka|Krainy Mrocznego Smoka]] jako źródło dalszego piractwa; nie wierzy w natychmiastową przemianę jeńców. Proponuje Galdenowi zjednoczenie klanu i objęcie rządów. Rycerz milczy. Położenie kryjówki ma dopiero przynieść przesłuchanie.
+
 ## Wątki fabularne
 
 | Motyw w epizodzie | Źródło | Odcinek w źródle | Różnice |
@@ -147,6 +158,12 @@ W hangarze wyjaśnia, że oba rodzaje robotów rodzą się z Komórek DG, a szcz
 | Dwie eskorty AT i zabezpieczenie odwrotu | [[srw-oe\|Super Robot Wars OE]] | n/d | Odwaga pilotów nie wystarcza do przebicia pancerza wroga, lecz zapewnia grupie możliwość powrotu. |
 | God Gundam przejmuje walkę ze skupiskiem DG | [[srw-oe\|Super Robot Wars OE]] | n/d | Domon oczyszcza asteroidę, a pozostali chronią Gotho i czekają przy wyjściu z jaskini. |
 | Umowa na informacje poza zasięgiem Connect | [[srw-oe\|Super Robot Wars OE]] | n/d | Wzajemne zaufanie prowadzi do osobistego zlecenia rozliczanego od wyników, nie do znalezienia kolejnego tropu. |
+| Zwycięstwo rycerzy Ryu i powojenny punkt wyjścia | [[ryu-knight\|Ryu Knight]] | odc. 52 „Shine, Paladin! Adeu’s New Journey!!” | Koniec wojny staje się przeszłością; OE rozwija nowy problem niedobitków i wyprawę poza Earthtię. |
+| Galden i zmiana klasy Steru | [[ryu-knight\|Ryu Knight]] | odc. 51 „A Miraculous Turn of Events!? Come forth, Ryu Users!!” | Serialowa przemiana wspiera sojusz rycerzy; tutaj znana forma przełamuje opór piratów, nie jest ponownym debiutem. |
+| Pochodzenie nie przesądza o moralności rodu | [[srw-oe\|Super Robot Wars OE]] | n/d | Nawróceni żołnierze i piraci należą do tego samego klanu; przyszłość zależy od samokontroli i doświadczenia. |
+| Kapitulacja dzięki sile zamiast wybicia przeciwników | [[srw-oe\|Super Robot Wars OE]] | n/d | Utrata okrętu-matki wymusza uznanie przewagi Galdena, lecz nie nawraca pokonanych. |
+| Kryjówka jako cel przesłuchania | [[srw-oe\|Super Robot Wars OE]] | n/d | Pojmanie żywych jeńców daje możliwość zdobycia informacji, nie gotowe położenie bazy. |
+| Propozycja władzy w Krainie Mrocznego Smoka | [[srw-oe\|Super Robot Wars OE]] | n/d | Podkomendny proponuje polityczne rozwiązanie źródła piractwa; Galden pozostawia je bez odpowiedzi. |
 
 ## Komentarz
 
@@ -168,6 +185,8 @@ Piąta misja odwraca ponury ton Odonu w komedię pobudek i nieporozumień. Lamun
 Szósta misja wraca na Zi z perspektywy innych przybyszy. Lelouch znalazł oparcie u rebeliantów Pentagony, Suzaku zaś u oficera Imperium Guylos; wspólna utrata dawnego świata prowadzi ich do różnych struktur politycznych. Schubaltz zdobywa zaufanie ochroną ludzi i prawem odmowy, nie samym stopniem wojskowym. Oszczędzanie kokpitów przez Suzaku uzupełnia aresztowaniem napastników: darowanie życia nie oznacza pozostawienia wioski bez ochrony. Connect próbuje rozmawiać z Helic, ale ani spotkanie z Suzaku, ani sojusz z Republiką nie są jeszcze dokonane; tożsamość obcych przy Guylos pozostaje nieujawniona.
 
 Siódma misja wraca do pracy Connect, ale poza główną wyprawą Ark Shipu. Domon i Gotho pokazują dwie odmienne motywacje podwykonawców: osobisty obowiązek ścigania zagrożenia oraz interes prowadzony według własnych zasad. Różnica siły między God Gundamem a Scopedogami nie unieważnia odwagi eskorty. Przeciwnie, zaufanie powstaje właśnie wtedy, gdy słabsi nie zostawiają silniejszego bez drogi powrotu. Handlowe rozliczenie zamienia się w partnerską umowę na informacje, nie w podporządkowanie Gotho Connect. Oczyszczenie asteroidy zamyka walkę, ale otwiera dalszy pościg. Obecność Domona w Doki Doki Space nie oznacza jeszcze spotkania z Lamunessem.
+
+Wyprawa Galdena dopełnia motyw zagrożeń pozostałych po wielkich zwycięstwach: podobnie jak Domon nie może poprzestać na dawnym triumfie. Nie prowadzi jednak do ich spotkania. Jej zasadniczym napięciem jest różnica między kapitulacją a przemianą: siła ocala piratów od śmierci, lecz nie daje im jeszcze ideałów rycerza. Propozycja władzy w Krainie pozostaje otwartym pytaniem, a nie przyjętym planem.
 }}
 
 {{zrodlo gra=wspolne
@@ -233,4 +252,15 @@ Nie jest to ponowne rozegranie finału: wyprawa do Doki Doki Space, transport Go
 **God Gundam** i **Burning Gundam** to dwa brzmienia nazwy tej samej konstrukcji: wersja anglojęzyczna zastąpiła God przez Burning, a Devil przez Dark. Dlatego nazwa God w tej wyprawie nie oznacza następcy Burning Gundama ([Wikipedia, *List of Mobile Fighter G Gundam episodes*](https://en.wikipedia.org/wiki/List_of_Mobile_Fighter_G_Gundam_episodes); sprawdzono 2026-12-01).
 
 Wypowiedź eskorty o „VOTOMS” i przeżytych piekielnych walkach odsyła do znaczenia tej nazwy w [[votoms|VOTOMS]]: obejmuje ona zarówno Armored Troopery, jak i ich pilotów, a brzmieniem odpowiada określeniu „bottoms” — ludzi z samego dna. Tytułowa gra słów wiąże się z małą przeżywalnością załóg lekkich maszyn. Tutaj piloci podkreślają doświadczenie i godność żołnierzy, choć ich broń nie wystarcza przeciw Death Army. To kontekst całego serialu, nie odtworzenie konkretnego odcinka ([Wikipedia, *Armored Trooper VOTOMS*, Synopsis](https://en.wikipedia.org/wiki/Armored_Trooper_VOTOMS); sprawdzono 2026-12-01).
+}}
+
+{{zrodlo gra=wspolne
+
+## Galden po wojnie o Earthtię
+
+Wydarzenia z tej sceny — wspomniane zwycięstwo nad cesarzem i powojenne drogi rycerzy — nawiązują do **odcinka 52 „Shine, Paladin! Adeu’s New Journey!!”** serialu [[ryu-knight|Ryu Knight]]. Opis finału potwierdza wspólne zwycięstwo rycerzy i późniejsze rozstanie, w tym zamiar Galdena odwiedzenia kraju urodzenia. Tutaj zakończona wojna jest punktem wyjścia do nowej wyprawy antypirackiej w Doki Doki Space, a nie ponowną walką z cesarzem ([Akurasu, lista odcinków](https://akurasu.net/wiki/Lord_of_Lords_Ryu_Knight); [AstroNerdBoy, odcinek 52](https://anime.astronerdboy.com/2007/12/haou-taikei-ryuu-knight-52.html); sprawdzono 2026-12-01).
+
+Zmiana klasy Dark Knight Steru w Rune Knight Steru ma odpowiednik w **odcinku 51 „A Miraculous Turn of Events!? Come forth, Ryu Users!!”**. Opis odcinka wiąże przemianę Galdena ze wsparciem pozostałych rycerzy. W OE rycerz zna już ten poziom mocy i używa go przeciw piratom. Nie uznajemy tej walki za pierwszy debiut Rune Knighta ani nie przenosimy do niej pozostałych uczestników serialowego starcia ([Akurasu, lista odcinków](https://akurasu.net/wiki/Lord_of_Lords_Ryu_Knight); [AstroNerdBoy, odcinek 51](https://anime.astronerdboy.com/2007/12/haou-taikei-ryuu-knight-51.html); sprawdzono 2026-12-01).
+
+Nawrócony oddział, piraci w Doki Doki Space i propozycja objęcia władzy są wydarzeniami obecnej wyprawy w [[srw-oe|Super Robot Wars OE]]. Odcinki 51–52 stanowią odniesienie dla przemiany i powojennego tła, nie potwierdzenie tych nowych wydarzeń w serialu.
 }}

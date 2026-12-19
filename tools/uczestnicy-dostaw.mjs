@@ -200,7 +200,10 @@ const zawieraNazwe = (pilot, jednostka) => {
  * W obu razach to techniczny rekord silnika, nie osoba — para „jednostka —
  * pilot” nie powstaje, a strona mecha ma puste `piloci`.
  */
-const samJestPilotem = (jednostka, pilot) => zawieraNazwe(pilot, jednostka);
+const samJestPilotem = (jednostka, pilot) => zawieraNazwe(pilot, jednostka)
+  // OE 5-8: /Lot jest bojową odmianą tej samej istoty, nie nowym pojazdem.
+  // Wyłącznie potwierdzona para; nie obcinamy sufiksów wszystkich maszyn.
+  || (jednostka === 'Żołnierz Mrocznego Smoka/Lot' && pilot === 'Żołnierz Mrocznego Smoka');
 
 /** Czy wiersz listy misji podaje w miejscu pilota samą jednostkę, nie osobę. */
 export const rekordBezOsoby = samJestPilotem;

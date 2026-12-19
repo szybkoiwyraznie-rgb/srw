@@ -63,6 +63,7 @@ const TAG_SERII = {
   'heavy-metal-l-gaim': 'l-gaim',
   'zoids-chaotic-century': 'zoids',
   'ng-knight-lamune-40': 'lamune-40',
+  'ryu-knight': 'ryu',
   'votoms': 'votoms',
   'votoms-red-shoulder-document': 'votoms',
 };
@@ -138,14 +139,14 @@ test('maszyny bez podanej klasy świadomie nie dostają tagu rodzaju jednostki',
   assert.deepEqual(bezKlasy, [
     'bat-shu', 'bolt-robo-anti-air', 'bolt-robo-long-range', 'bolt-robo-melee', 'bolt-robo-standard',
     // SPT Layznera to maszyny własne serii, nie klasa z katalogu OE.
-    'braver', 'command-wolf-black-upgraded', 'cybird', 'cybuster', 'daljan', 'death-army', 'enh-layzner', 'enkidu', 'exart', 'gandoppler',
+    'braver', 'command-wolf-black-upgraded', 'cybird', 'cybuster', 'daljan', 'dark-knight-steru-dark-dragon-form', 'death-army', 'enh-layzner', 'enkidu', 'exart', 'gandoppler',
     'gawain', 'god-gundam-hyper-mode', 'goshogun-robo', 'gundam-head', 'guntank', 'insector',
     'invader-air', 'invader-ground', 'iron-kong-ss', 'keroro-jet', 'keroro-robo-mk-ii', 'l-gaim', 'lancelot', 'lct-05-at-space-landing-craft', 'metal-beast-muszla', 'molga', 'monskar-medessa', 'monskar-neppoon',
-    'nekton-assault', 'nekton-creek', 'nekton-hauser', 'novel-d-sserd', 'real-pg-gundam', 'redler', 'redler-viola', 'rvf-25-messiah-battroid',
+    'nekton-assault', 'nekton-creek', 'nekton-hauser', 'novel-d-sserd', 'real-pg-gundam', 'redler', 'redler-viola', 'rune-knight-steru', 'rvf-25-messiah-battroid',
     // Scopedogi mają własną klasę AT; nie są Mobile Suitami ani Super Robotami.
     'scopedog-rsc-byman', 'scopedog-rsc-chirico', 'scopedog-rsc-gregore', 'scopedog-rsc-murza', 'scopedog-standard',
     'shalbandes', 'shield-liger',
-    'vasage', 'vf-25f-messiah-battroid', 'vf-25g-messiah-battroid', 'zordo-xx',
+    'vasage', 'vf-25f-messiah-battroid', 'vf-25g-messiah-battroid', 'zolnierz-mrocznego-smoka-jednostka', 'zolnierz-mrocznego-smoka-lot', 'zordo-xx',
   ]);
 });
 

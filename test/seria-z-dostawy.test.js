@@ -171,7 +171,9 @@ test('sama nazwa jednostki nie daje strony pilota bez rozpoznania postaci', () =
     // Wyjątek wynika z jawnej identyfikacji właściciela przy portrecie,
     // nie z odgadnięcia osoby na podstawie powtórzonej nazwy w silniku.
     const rozpoznane = rekord.gra === 'srw-oe' && rekord.pilot === 'Vasage'
-      ? ['vasage-postac'] : [];
+      ? ['vasage-postac']
+      : rekord.gra === 'srw-oe' && rekord.pilot === 'Żołnierz Mrocznego Smoka'
+        ? ['zolnierz-mrocznego-smoka'] : [];
     assert.deepEqual(trafione.map((s) => s.slug), rozpoznane,
       `„${rekord.pilot}” (${rekord.plik}:${rekord.wiersz}): wyłącznie postać rozpoznana niezależnie od nazwy rekordu`);
   }

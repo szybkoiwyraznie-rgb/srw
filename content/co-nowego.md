@@ -1,5 +1,10 @@
 # Co nowego
 
+## 2026-12-01 22:48
+
+- W [[srw-oe-ep5-niedobitki-klanu-mrocznego-smoka|„Niedobitkach Klanu Mrocznego Smoka”]] [[galden|Galden]] rusza z [[earthtia|Earthtii]] przeciw piratom w [[doki-doki-space|Doki Doki Space]]. Zmiana klasy w [[rune-knight-steru|Rune Knight Steru]] przełamuje opór, a zniszczenie okrętu skłania przeciwników do kapitulacji.
+- Ocalenie życia jeńców nie oznacza ich nawrócenia. Podkomendny proponuje Galdenowi objęcie rządów w [[kraina-mrocznego-smoka|Krainie Mrocznego Smoka]], lecz rycerz pozostawia tę propozycję bez odpowiedzi.
+
 ## 2026-12-01 22:47
 
 - W [[srw-oe-ep5-groza-komorek-dg|„Grozie komórek DG”]] [[domon-kasshu|Domon Kasshu]] tropi pozostałości Devil Gundama w [[doki-doki-space|Doki Doki Space]]. Jego [[burning-gundam|God Gundam]] niszczy [[death-army|Death Army]] i [[gundam-head|Gundam Head]], podczas gdy [[bouleuse-gotho|Gotho]] oraz [[pilot-at|piloci AT]] czekają, by zapewnić mu powrót.
