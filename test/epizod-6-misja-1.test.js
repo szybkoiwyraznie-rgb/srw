@@ -30,10 +30,16 @@ const rows = text => text.split('\n').filter(l => l.startsWith('|') && !/^\|[\s|
 const profileRecords = slug => [...Object.values(bySlug.get(slug).w_gre ?? {}), ...(bySlug.get(slug).w_gre_dodatkowe ?? [])].map(JSON.parse);
 const menu = slug => [...bySlug.get(slug).body.matchAll(/\{\{menu gra=srw-oe\n([\s\S]*?)\n\}\}/g)].filter(m => /## Parametry/.test(m[1])).map(m => m[1]);
 
-test('OE 6-1: oryginał bajtowy, nowy skrypt i nietykalne wcześniejsze archiwa', () => {
-  assert.equal(bytes.length, 36363);
-  assert.equal(createHash('md5').update(bytes).digest('hex'), '7e5105a52e120e4aade5745dd81b7d0d');
-  assert.equal(hash(bytes), '2ad04eb660e1941e7ff630f8705ba605e43d135da92b0d8b15f545b9abc72cff');
+test('OE 6-1: dostawa po zatwierdzonej korekcie Bobby’ego i nietykalne wcześniejsze archiwa', () => {
+  assert.equal(bytes.length, 36362);
+  assert.equal(createHash('md5').update(bytes).digest('hex'), 'fa694696986796c5611d44dbe918fa0c');
+  assert.equal(hash(bytes), '9aa04e065b2920a7e51fea9ea6930026b4ca50d6b192624340eec00807a0e692');
+  // Jedyna zmiana w dostawie i archiwach na wyraźne polecenie właściciela.
+  const bobby = '**Bobby:** Gdybym aż tak to sknocił, statek byłby już w kawałkach.';
+  for (const text of [raw, archive, scene.body]) {
+    assert.equal(text.split(bobby).length - 1, 1);
+    assert.ok(!text.includes('Gdybym aż tak to sknociła'));
+  }
   assert.match(raw, /DL206_11/);
   assert.equal(scene.numer_sceny, '6-1');
   assert.equal(scene.epizod, episode.slug);
