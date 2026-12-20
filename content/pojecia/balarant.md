@@ -18,6 +18,8 @@ Samych sił zbrojnych Balarantu nikt w Connect nie lekceważy: w służbie pozos
 [[albatro-null-eiji-asuka|Eiji]] wiąże z kontaktem Balarantu przyspieszoną ekspansję [[grados|Gradosu]]: skoro Balarant dotarł do Gradosu przez bramę, Grados mógł dzięki niemu sięgnąć po sąsiednie przestrzenie.
 
 W [[srw-oe-ep5-zrodla-ambicji|opowieści o przeszłości Chirico na Odonie]] Balarant pozostaje stroną [[wojna-stuletnia|Wojny Stuletniej]], rozpoczętej na rubieżach [[astragius|Astragius]] w roku 7113. W roku 7212 wojna nadal trwa, a walka na planetach opiera się już na [[armored-trooper|AT]].
+
+W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] [[fatty|Fatty]] i [[fatty-na-okrety|Fatty/Na okręty]] walczą razem z siłami [[grados|Gradosu]]. Jeffrey wskazuje Balarant jako jedyną poza Connect potęgę potrafiącą korzystać z [[brama-warp|bram warp]], a Cathy podejrzewa jego udział w przedostaniu się przeciwnika do Frontier.
 }}
 
 {{zrodlo gra=wspolne

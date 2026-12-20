@@ -121,7 +121,8 @@ test('OE 5-8: motywy i źródła w epizodzie; odcinki 51–52 nie stają się no
   assert.match(analysis, /nie jest zgodą na koronę/);
   assert.match(analysis, /Uznanie władzy nie jest jednak przyjęciem ideałów/);
   assert.ok(!scene.postacie.includes('domon-kasshu') && !scene.postacie.includes('hero-lamuness'));
-  assert.ok(!bySlug.has('adeu-waltham'), 'wspomniany bohater finału nie staje się nowym uczestnikiem');
+  assert.ok(!scene.postacie.includes('adeu-waltham') && !episode.postacie.includes('adeu-waltham'),
+    'Adeu z późniejszej listy uczestników 6-1 nie trafia wstecz do obsady 5-8');
 });
 test('OE 5-8: zdolności i warunki maszyn pochodzą w całości z menu, bez komentarza ekstraktora', () => {
   const diagnostic = '### Macierzyste zdolności maszyny\n\nBrak niezerowego przypisania w trzech polach macierzystych umiejętności maszyny. Nie wyklucza to efektów grupy, stosu, wyposażenia ani skryptów.\n\n';

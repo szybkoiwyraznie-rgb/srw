@@ -299,7 +299,10 @@ test('każdy mówca w scenie należy do jej obsady i obsady epizodu', () => {
     const mowcy = new Set([...tekst.matchAll(/^(?:>\s*)?\*\*([^*\n:]+):\*\*/gm)].map((m) => m[1].trim()));
     for (const etykieta of mowcy) {
       if (GLOSY_BEZIMIENNE.has(etykieta)) continue;
-      const osoby = dopasuj(etykieta, epizod.gra);
+      // Lista uczestników 6-1 wskazuje Michaela Blanca z Macross Frontier;
+      // etykieta Michel nie oznacza tutaj Michela Ninoricha z 08th MS Team.
+      const osoby = scena.slug === 'srw-oe-ep6-macross-frontier' && etykieta === 'Michel'
+        ? [poSlugu.get('michael-blanc')] : dopasuj(etykieta, epizod.gra);
       if (osoby.length === 0) {
         const jednostki = jednostkiMowiace(etykieta, epizod.gra);
         if (jednostki.length > 0) {

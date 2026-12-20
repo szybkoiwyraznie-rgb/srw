@@ -37,6 +37,8 @@ W [[srw-oe-ep5-viral-zwierzoczlowiek|kolejnej walce o bramę]] pakt z [[sily-kol
 W czasie [[srw-oe-ep5-bialy-rycerz|przybycia Suzaku na Zi]] Connect próbuje nawiązać kontakt z [[republika-helic|Republiką Helic]]. Równocześnie inni, nieujawnieni obcy potajemnie kontaktują się z [[imperium-guylos|Imperium Guylos]]. Nie oznacza to jeszcze spotkania Suzaku z organizacją ani zawarcia sojuszu z którymkolwiek państwem.
 
 W [[srw-oe-ep5-groza-komorek-dg|wyprawie przeciw Komórkom DG]] Connect jest wspólnym zleceniodawcą [[domon-kasshu|Domona]] i przewoźnika [[bouleuse-gotho|Gotho]]. Obaj zachowują niezależność w doborze pracy. Organizacja zapewnia Gotho dodatek za niebezpieczeństwo, a Domon osobno zamawia u niego informacje spoza zasięgu jej siatki kontaktów.
+
+W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] główne siły docierają do [[uklad-frontier|Frontier]]. Jeffrey opisuje formację jako mobilny zespół wysyłany prosto w strefy walk, podczas gdy stała osłona bram pozostaje zadaniem miejscowych sojuszników. Pierwszą operacją po przybyciu jest obrona planety kolonistów i ratowanie rozbitków po walce orbitalnej.
 }}
 
 {{zrodlo gra=srw-oe

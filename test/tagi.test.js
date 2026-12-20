@@ -25,7 +25,7 @@ const tagi = (s) => s.tagi ?? [];
 const RODZAJE_TRESCI = new Set([
   'technologia', 'organizacja', 'miejsce', 'jednostka-wojskowa', 'panstwo', 'najazd',
   'wydarzenie', 'era', 'czas-akcji', 'taktyka', 'traktat-wojenny', 'zjawisko',
-  'odznaczenie', 'postac-z-innej-serii', 'postac-wspominana',
+  'odznaczenie', 'postac-z-innej-serii', 'postac-wspominana', 'rasa',
 ]);
 
 const RODZAJE_JEDNOSTEK = ['mobile-suit', 'mobile-armor', 'labor', 'okret', 'mysliwiec', 'super-robot', 'pojazd-wsparcia', 'pocisk', 'bezzalogowy'];
@@ -139,7 +139,7 @@ test('maszyny bez podanej klasy świadomie nie dostają tagu rodzaju jednostki',
   assert.deepEqual(bezKlasy, [
     'bat-shu', 'bolt-robo-anti-air', 'bolt-robo-long-range', 'bolt-robo-melee', 'bolt-robo-standard',
     // SPT Layznera to maszyny własne serii, nie klasa z katalogu OE.
-    'braver', 'command-wolf-black-upgraded', 'cybird', 'cybuster', 'daljan', 'dark-knight-steru', 'death-army', 'enh-layzner', 'enkidu', 'exart', 'gandoppler',
+    'braver', 'command-wolf-black-upgraded', 'cybird', 'cybuster', 'daljan', 'dark-knight-steru', 'death-army', 'enh-layzner', 'enkidu', 'exart', 'fatty', 'fatty-na-okrety', 'gandoppler',
     'gawain', 'god-gundam-hyper-mode', 'goshogun-robo', 'gundam-head', 'guntank', 'insector',
     'invader-air', 'invader-ground', 'iron-kong-ss', 'keroro-jet', 'keroro-robo-mk-ii', 'l-gaim', 'lancelot', 'lct-05-at-space-landing-craft', 'metal-beast-muszla', 'molga', 'monskar-medessa', 'monskar-neppoon',
     'nekton-assault', 'nekton-creek', 'nekton-hauser', 'novel-d-sserd', 'real-pg-gundam', 'redler', 'redler-viola', 'rune-knight-steru', 'rvf-25-messiah-battroid',

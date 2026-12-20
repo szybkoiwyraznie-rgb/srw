@@ -13,6 +13,11 @@ zrodla:
 tagi: [layzner, wsparcie]
 utworzono: 2026-11-19
 ---
+{{skrypt gra=srw-oe
+
+W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] odpowiada „GOTOWOŚĆ” na wezwanie [[albatro-null-eiji-asuka|Eijiego]] do powstrzymania inwazji Gradosu. Pilot deklaruje, że nie odda najeźdźcom ani Ziemi, ani planety kolonistów.
+}}
+
 {{zrodlo gra=wspolne
 
 Sztuczna inteligencja pokładowa maszyny SPT-LZ-00X Layzner z [[blue-comet-spt-layzner|*Blue Comet SPT Layzner*]], obdarzona osobowością, którą pilot [[albatro-null-eiji-asuka|Eiji Asuka]] nazywa Rei ([Wikipedia, *Blue Comet SPT Layzner*](https://en.wikipedia.org/wiki/Blue_Comet_SPT_Layzner); sprawdzono 2026-11-20). Głosu użycza jej Eriko Hara ([Wikipedia, „Eriko Hara”](https://en.wikipedia.org/wiki/Eriko_Hara); sprawdzono 2026-11-20).

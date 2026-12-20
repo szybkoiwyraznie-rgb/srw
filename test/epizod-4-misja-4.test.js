@@ -95,7 +95,7 @@ test('skład misji 4-4 trafia do sceny, epizodu i pól pilotów', () => {
     'l-gaim': ['daba-myroad', 'lilis-faw'],
     'novel-d-sserd': ['gaw-ha-leccee'],
     turner: ['mirawoo-kyao'],
-    'bat-shu': ['zolnierz-posaydala'],
+    'bat-shu': ['zolnierz-posaydala', 'gavlet-gablae'],
   };
   for (const [mech, pilots] of Object.entries(zalogi)) {
     const strona = bySlug.get(mech);

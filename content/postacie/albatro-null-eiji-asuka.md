@@ -19,6 +19,8 @@ Pół Ziemianin, pół Gradosjanin, dezerter z armii [[grados|Gradosu]]. W armii
 W [[srw-oe-ep4-atak-na-okret-gradosu|„Ataku na okręt Gradosu”]] prowadzi [[connect-force|Connect Force]] do okrętu awangardy [[grados|Gradosu]], ukrytego w marsjańskiej dolinie. Na odprawie ujawnia, że to jego ojciec odkrył ruiny pradawnej cywilizacji podczas badań Marsa w ramach projektu [[apollo-x|Apollo X]] i że to dzięki nim Grados przeskoczył czasoprzestrzeń. [[suol|Szef Suol]] rozpoznaje w nim syna doktora Asuki, a Eiji w starciu z [[gosterro|Gosterrem]] mówi, że nie może przegrać dla przyjaciół, którzy mu zaufali. Po zwycięstwie myśli już o planecie cierpiącej jako kolonia Gradosu i przyjmuje odmowę Suola bez pretensji, czekając na właściwy moment.
 
 Przed [[srw-oe-ep5-viral-zwierzoczlowiek|wymarszem do układu Frontier]] [[alan-igor|Alan]] przeprasza Eijiego, że mimo przybycia do Układu Słonecznego nie udało mu się odwiedzić Ziemi. Eiji odpowiada, że sam pobyt tutaj wystarczył, by nabrał pewności, iż Ziemianie i [[grados|Gradosjanie]] mogą się porozumieć. Nie przedstawia tego jako odbytej wizyty na planecie.
+
+W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] odrzuca przypuszczenie, że w [[uklad-frontier|Frontier]] mogłyby istnieć ruiny Gradosu takie jak na Marsie. Próbuje nakłonić [[zolnierz-gradosu|gradosiańskiego żołnierza]] do kapitulacji i mówi, że większość Gradosjan nie chce wojny. Rozmówca uznaje go za dezertera i odrzuca poddanie bez walki. Eiji postanawia bronić zarówno Ziemi, jak i nowego domu kolonistów.
 }}
 
 {{menu gra=srw-oe

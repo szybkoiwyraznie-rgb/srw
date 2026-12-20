@@ -16,6 +16,8 @@ utworzono: 2026-11-27
 {{skrypt gra=srw-oe
 
 W misji [[srw-oe-ep4-lelouch-buntownik|„Lelouch buntownik”]] rebelianci z planety Mizun w układzie [[pentagona|Pentagona]] są zabarykadowani w bazie Little Sei i otoczeni przez regularną armię [[oldna-posaydal|Oldny Posaydala]]. [[daba-myroad|Daba Myroad]] w [[l-gaim|L-Gaimie]], z [[lilis-faw|Lilis Faw]] na pokładzie, oraz [[gaw-ha-leccee|Gaw Ha Leccee]] w [[novel-d-sserd|Novel D-Sserdzie]] odciągają wroga. [[mirawoo-kyao|Mirawoo Kyao]] i [[fannaria-amm|Fannaria Amm]] ładują w tym czasie rebeliantów na statek [[turner|Turner]]. Bazę atakują [[bat-shu|Bat-Shu]], prowadzone przez [[zolnierz-posaydala|żołnierzy Posaydala]]. Pomoc przychodzi niespodziewanie od Zero, czyli [[lelouch-vi-britannia|Leloucha]], który przejmuje dowodzenie i wyprowadza rebeliantów z okrążenia.
+
+W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] [[gavlet-gablae|Gavlet Gablae]] w [[bat-shu|Bat-Shu]] prowadzi zwiad daleko od Pentagony. Groźba kolonizacji spotyka się z oporem mieszkańców Frontier, a pilot wycofuje się po wykonaniu rozpoznania.
 }}
 
 {{zrodlo gra=wspolne

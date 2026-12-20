@@ -14,4 +14,6 @@ Eskadra myśliwska floty Frontier, którą w [[srw-oe-ep3-napasc-na-baze-marsjan
 Po walce eskadra ląduje na pokładzie [[macross-quarter|Macross Quartera]]. Na odprawie na [[stacja-mars|Stacji Mars]] zostaje przydzielona do [[connect-force|Connect Force]] razem z [[macross-quarter|Macross Quarterem]]. Trzy maszyny walczą w grupie jako Eskadra Skull, a ich zestaw dopełnia rozpoznanie: [[rvf-25-messiah|RVF-25]] zakłóca celność i unik wrogów w zasięgu.
 
 W [[srw-oe-ep4-atak-na-okret-gradosu|„Ataku na okręt Gradosu”]] eskadra ćwiczy z [[connect-force|Connect Force]] w przestrzeni wokół Marsa, a planowane manewry zamieniają się w prawdziwą walkę o okręt awangardy [[grados|Gradosu]]. [[alto-saotome|Alto]] pyta wtedy [[gosterro|Gosterra]], czy najazd na Ziemię jest słuszny, i przyznaje, że nie chce pociągać za spust z nienawiści.
+
+W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] [[ozma-lee|Ozma]] występuje jako dawny dowódca eskadry i obecny szef obrony stolicy. [[alto-saotome|Alto]], [[michael-blanc|Michael]] i [[luca-angeloni|Luca]] bronią nowego domu kolonistów na orbicie; Luca przekazuje rozpoznanie, a koncert [[sheryl-nome|Sheryl]] towarzyszy bitwie.
 }}

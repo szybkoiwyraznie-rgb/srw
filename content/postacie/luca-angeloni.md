@@ -15,6 +15,8 @@ utworzono: 2026-11-19
 Operator rozpoznania [[eskadra-skull|Eskadry Skull]], prowadzi [[rvf-25-messiah|RVF-25 Messiah]]. W [[srw-oe-ep3-napasc-na-baze-marsjanska|„Napaści na bazę marsjańską”]] odbiera transmisję z bazy i jako pierwszy mówi [[alto-saotome|Altowi]], że niebieska maszyna nie jest wrogiem; rozpoznaje też, że przybysz musiał zdezerterować z armii [[grados|Gradosu]]. Gdy [[gosterro|Gosterro]] atakuje raz po raz, przypomina, że najważniejsza jest obrona bazy.
 
 Po bitwie staje w obronie Alta, gdy [[michael-blanc|Michael]] znowu go drażni, i przypomina mu, że to Alto dowodzi eskadrą.
+
+W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] broni sensu śpiewania podczas walki: piosenki [[ranka-lee|Ranki]] i [[sheryl-nome|Sheryl]] dodają odwagi nawet wtedy, gdy przeciwnikiem są ludzie. Przesyła ukończone rozpoznanie pozycji wroga i odrzuca roszczenia kolonizacyjne [[gavlet-gablae|Gablae'a]] wobec rodzinnej planety.
 }}
 
 {{menu gra=srw-oe

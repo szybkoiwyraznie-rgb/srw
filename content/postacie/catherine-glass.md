@@ -18,6 +18,8 @@ utworzono: 2026-11-19
 Załoga [[macross-quarter|Macross Quartera]]. W [[srw-oe-ep3-napasc-na-baze-marsjanska|„Napaści na bazę marsjańską”]] eskadra i okręt wchodzą do walki razem, a po odparciu ataku kapitan [[jeffrey-wilder|Jeffrey]] rozkazuje wszystkim jednostkom lądować na pokładzie.
 
 W [[srw-oe-ep4-szpony-invaderow|scenie „Szpony Invaderów”]] Cathy przekłada raport z Marsa na planowanie: flota potrzebuje okrętów, na których można polegać, bo to daje więcej możliwości przy kolejnych operacjach.
+
+W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] podkreśla zalety zdalnego sterowania [[ark-ship|Ark Shipem]] z [[macross-quarter|Quartera]]. Wiąże przybycie Gradosu z działalnością [[balarant|Balarantu]]. Po walce rozkazuje wszystkim jednostkom zakończyć atak i zrobić wszystko, by uratować ocalałych.
 }}
 
 {{zrodlo gra=wspolne

@@ -1,5 +1,10 @@
 # Co nowego
 
+## 2026-12-01 22:49
+
+- W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] główne siły [[connect-force|Connect Force]] docierają do [[uklad-frontier|nowego domu kolonistów]]. [[ozma-lee|Ozma]] kieruje obroną stolicy, a [[ranka-lee|Ranka]] i [[sheryl-nome|Sheryl]] chcą wesprzeć obrońców i mieszkańców schronów śpiewem.
+- [[macross-quarter|Quarter]] odcina odwrót siłom Gradosu i Balarantu. [[gavlet-gablae|Gablae]] wycofuje się po zwiadzie, a po zwycięstwie rozpoczyna się ratowanie rozbitków. [[white-base|White Base]] nadal walczy na powierzchni.
+
 ## 2026-12-01 22:48
 
 - W [[srw-oe-ep5-niedobitki-klanu-mrocznego-smoka|„Niedobitkach Klanu Mrocznego Smoka”]] [[galden|Galden]] rusza z [[earthtia|Earthtii]] przeciw piratom w [[doki-doki-space|Doki Doki Space]]. Zmiana klasy w [[rune-knight-steru|Rune Knight Steru]] przełamuje opór, a zniszczenie okrętu skłania przeciwników do kapitulacji.

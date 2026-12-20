@@ -29,6 +29,8 @@ W [[srw-oe-ep2-w-poscigu-za-zanzibarem|ostatnim pościgu epizodu]] okręt docier
 W [[srw-oe-ep4-atak-na-okret-gradosu|„Ataku na okręt Gradosu”]] okręt jest miejscem odprawy przed wyprawą do marsjańskiej doliny: [[bright-noa|Bright]], [[mirai-yashima|Mirai]], [[oscar-dublin|Oscar]] i [[marker|Marker]] śledzą pojawienie się wrogiego okrętu i jego eksplozję, a [[fraw-bow|Fraw]] zbiera meldunki z pola walki. Bright decyduje o ataku na okręt i o kolejności działań przy ruinach.
 
 W [[srw-oe-ep4-szpony-invaderow|„Szponach Invaderów”]] okręt schodzi nad powierzchnię Marsa jako oddział desantowy: [[mirai-yashima|Mirai]] naprowadza go na miejsce wykrycia sygnału, [[oscar-dublin|Oscar]] rozpoznaje przed dziobem bramę [[mucus-gate-s-in|Mucus Gate]], a po jej zniszczeniu [[bright-noa|Bright]] odsyła wszystkie jednostki na pokład i zostawia zbieranie próbek [[connect-force|Connect]].
+
+W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] [[bright-noa|Bright]] potwierdza gotowość okrętu i mobile suitów. White Base wchodzi w atmosferę, by odnaleźć i unieszkodliwić siły naziemne, podczas gdy Quarter pozostaje na orbicie. Po zakończeniu bitwy kosmicznej okręt nawiązał kontakt z przeciwnikiem na powierzchni i na razie nie prosi o wsparcie.
 }}
 
 {{zrodlo gra=wspolne

@@ -15,6 +15,8 @@ utworzono: 2026-11-19
 Snajper [[eskadra-skull|Eskadry Skull]], prowadzi [[vf-25g-messiah|VF-25G Messiah]]. W [[srw-oe-ep3-napasc-na-baze-marsjanska|„Napaści na bazę marsjańską”]] osłania [[alto-saotome|Alta]], gdy ten wysuwa się do przodu, i upomina go, żeby pamiętał, kto go kryje. Widząc [[enh-layzner|Enhanced Layzner]] [[albatro-null-eiji-asuka|Eijiego]], chce najpierw zobaczyć, co potrafią sojusznicy z Connect.
 
 Po bitwie drażni się z Altem, że ten wciąż traktuje go jak ucznia — a gdy Luca staje w obronie dowódcy, przyznaje z rozbawieniem, że tylko go sprawdzał.
+
+W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] popiera koncert [[ranka-lee|Ranki]] i [[sheryl-nome|Sheryl]] dla walczących. Odpowiada [[gavlet-gablae|Gablae'owi]], że koloniści wreszcie znaleźli dom i nie zamierzają go oddać. W rozpoznaniu przed bitwą zauważa, że przeciwnicy rozwinęli się po obu stronach i celują w [[macross-quarter|Quartera]].
 }}
 
 {{menu gra=srw-oe
