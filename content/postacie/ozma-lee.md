@@ -16,3 +16,10 @@ Szef obrony stolicy [[planeta-vajr|ojczystej planety Vajr]] w [[uklad-frontier|u
 
 [[ranka-lee|Ranka]] zwraca się do niego jak do brata. Ozma zapewnia ją, że mieszkańcy są już w schronach, i próbuje przywrócić porządek na oficjalnym kanale łączności. Uważa, że przeciw ludziom piosenki nie będą potrzebne; po uwagach [[luca-angeloni|Luki]] i [[michael-blanc|Michaela]] zgadza się jednak na przygotowanie koncertu.
 }}
+
+{{menu gra=srw-oe
+
+## Ilustracje
+
+![Ozma Lee — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Ozma%20Lee.png)
+}}

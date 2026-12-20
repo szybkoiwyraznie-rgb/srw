@@ -16,3 +16,10 @@ Zawodowa piosenkarka, jedna z największych gwiazd [[uklad-frontier|Frontier]]. 
 
 Proponuje koncert na powitanie [[connect-force|Connect Force]], a przed bitwą postanawia dotrzeć również do fanów w schronach. Na orbicie [[ram-hoa|Ram Hoa]] uruchamia transmisję jej koncertu na [[macross-quarter|Macrossie Quarterze]].
 }}
+
+{{menu gra=srw-oe
+
+## Ilustracje
+
+![Sheryl Nome — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Sheryl%20Nome.png)
+}}

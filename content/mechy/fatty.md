@@ -27,6 +27,15 @@ W pierwowzorze [[votoms|VOTOMS]] Fatty nosi oznaczenie B-ATM-03 i jest seryjnym 
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+![Fatty — ilustracja 1 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Fatty.png)
+
+![Fatty — ilustracja 2 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Fatty%202.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 **Seria:** VOTOMS

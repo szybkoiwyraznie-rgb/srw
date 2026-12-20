@@ -27,6 +27,15 @@ W pierwowzorze [[votoms|VOTOMS]] Fatty nosi oznaczenie B-ATM-03 i jest seryjnym 
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+![Fatty/Na okręty — ilustracja 1 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Fatty%20(na%20okr%C4%99ty).png)
+
+![Fatty/Na okręty — ilustracja 2 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Fatty%20(na%20okr%C4%99ty)%202.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 **Seria:** VOTOMS

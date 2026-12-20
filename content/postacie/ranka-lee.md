@@ -16,3 +16,10 @@ Jedna z najpopularniejszych piosenkarek [[uklad-frontier|układu Frontier]], bli
 
 Chce śpiewać dla walczących i mieszkańców. Po zgodzie Ozmy dołącza do Sheryl w przygotowaniach, a Alto podczas walki obiecuje wrócić do obu piosenkarek.
 }}
+
+{{menu gra=srw-oe
+
+## Ilustracje
+
+![Ranka Lee — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Ranka%20Lee.png)
+}}
