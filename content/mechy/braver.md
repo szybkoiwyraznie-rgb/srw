@@ -20,6 +20,8 @@ SPT armii [[grados|Gradosu]], podstawowa maszyna jej żołnierzy. W [[srw-oe-ep3
 W [[srw-oe-ep4-atak-na-okret-gradosu|„Ataku na okręt Gradosu”]] Bravery bronią podejścia do ruin po wysadzeniu własnego okrętu przez [[oficer-gradosu|Oficera Gradosu]] — [[bright-noa|Bright]] nie pozwala iść prosto do doliny, dopóki reszta maszyn bojowych nie zostanie rozbita.
 
 W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] Bravery wspierają działania [[lotniskowiec-gradosu|lotniskowca Gradosu]] na orbicie [[planeta-vajr|planety Vajr]], obok [[fatty|Fatty]] [[balarant|Balarantu]]. Dla [[albatro-null-eiji-asuka|Eijiego]] spotkanie z ich pilotem staje się próbą przekonania żołnierzy Gradosu do porzucenia najazdów.
+
+W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] Bravery wspierają jednostki [[balarant|Balarantu]] na powierzchni planety, gdzie [[white-base|White Base]] atakuje ukryty pancernik. To druga część operacji prowadzonej wspólnie z siłami balaranckimi.
 }}
 
 {{zrodlo gra=wspolne

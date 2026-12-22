@@ -19,6 +19,8 @@ Z tej serii pochodzą [[bouleuse-gotho|Bouleuse Gotho]], [[scopedog-standard|Sco
 Gotho współpracuje z [[domon-kasshu|Domonem]] w [[srw-oe-ep5-groza-komorek-dg|„Grozie komórek DG”]] jako przewoźnik Connect. Dwa Scopedogi eskorty nie dorównują God Gundamowi siłą ognia, ale ich piloci nie porzucają towarzyszy i zabezpieczają im drogę odwrotu.
 
 W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] pojawiają się [[fatty|Fatty]] i [[fatty-na-okrety|Fatty/Na okręty]] sił [[balarant|Balarantu]], pilotowane przez [[zolnierz-balarantu|Żołnierza Balarantu]]. Współdziałają z Gradosem przeciw obrońcom Frontier.
+
+W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] do balaranckich maszyn dołączają [[fatty-ground|Fatty (Ground)]], [[b-fh-14-mysliwiec-dwuzadaniowy|B-FH-14/Myśliwiec dwuzadaniowy]] i [[pancernik-kosmiczny-klasy-lesrion|pancernik kosmiczny klasy Lesrion]]. Małe AT zaskakują White Base, ukrywając podejście w terenie.
 }}
 
 {{zrodlo gra=wspolne

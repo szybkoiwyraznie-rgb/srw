@@ -16,4 +16,6 @@ Armia spoza Układu Słonecznego, którą w [[srw-oe-ep3-napasc-na-baze-marsjans
 Eiji mówi [[shiro-amada|Shirowi]], że w jego żyłach płynie w połowie krew Ziemian; to jego powód, by porzucić własną armię. Po odparciu ataku Connect Force wie, że kolejnym celem musi być okręt-matka awangardy Gradosu.
 
 W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] jego SPT ostrzeliwują zwiadowczy VF w [[uklad-frontier|Frontier]]. Eiji wyklucza miejscowe ruiny takie jak na Marsie. Obecność sił Gradosu i [[balarant|Balarantu]] skłania obrońców do podejrzenia wykorzystania bramy warp. Duży lotniskowiec próbuje opuścić atmosferę, ale na orbicie przechwytuje go Quarter.
+
+W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] załoga White Base otrzymuje potwierdzenie odparcia SPT nad stolicą i zniszczenia wrogiego okrętu na orbicie. [[braver|Bravery]] nadal wspierają balaranckie siły wykryte na powierzchni.
 }}

@@ -18,6 +18,8 @@ utworzono: 2026-12-01
 Przeciwokrętowa jednostka z rodziny [[fatty|Fatty]], pilotowana przez [[zolnierz-balarantu|Żołnierza Balarantu]]. W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] współdziała z [[grados|Gradosem]] przeciw [[connect-force|Connect Force]].
 
 Zamiast Catapult Launchera korzysta z Hard Bread Gun. Zwykły ostrzał odpycha trafionego przeciwnika, a tryb przeciwokrętowy zyskuje skuteczność wobec okrętów i innych większych jednostek, osłabiając obronę celu.
+
+W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] walczy także [[fatty-ground|Fatty (Ground)]], inny członek tej samej rodziny, uzbrojony w działko Gatling i naramienny zasobnik rakiet.
 }}
 
 {{zrodlo gra=wspolne

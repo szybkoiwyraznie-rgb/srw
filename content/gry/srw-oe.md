@@ -22,6 +22,8 @@ utworzono: 2026-10-17
 W [[srw-oe-ep5-chlopiec-z-planety-zi|piątym epizodzie]] pojawia się także odległa [[planeta-zi|planeta Zi]], gdzie [[van-flyheight|Van Flyheight]] rozpoczyna podróż z [[fiona-elisi-linette|Fioną]] i [[zeke|Zekiem]], po przebudzeniu [[shield-liger|Shield Ligera]].
 
 [[srw-oe-ep6|Epizod 6]] otwiera przybycie do [[uklad-frontier|układu Frontier]], gdzie koloniści Macross Frontier bronią nowego domu. Główne siły Connect Force natychmiast wchodzą do walki orbitalnej, podczas gdy White Base schodzi w atmosferę.
+
+W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] White Base kończy starcie na powierzchni, a Ranka i Sheryl dołączają do wyprawy Connect jako piosenkarki trasy koncertów dobrej woli.
 }}
 
 {{zrodlo gra=srw-oe

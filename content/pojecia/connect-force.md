@@ -39,6 +39,8 @@ W czasie [[srw-oe-ep5-bialy-rycerz|przybycia Suzaku na Zi]] Connect próbuje naw
 W [[srw-oe-ep5-groza-komorek-dg|wyprawie przeciw Komórkom DG]] Connect jest wspólnym zleceniodawcą [[domon-kasshu|Domona]] i przewoźnika [[bouleuse-gotho|Gotho]]. Obaj zachowują niezależność w doborze pracy. Organizacja zapewnia Gotho dodatek za niebezpieczeństwo, a Domon osobno zamawia u niego informacje spoza zasięgu jej siatki kontaktów.
 
 W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] główne siły docierają do [[uklad-frontier|Frontier]]. Jeffrey opisuje formację jako mobilny zespół wysyłany prosto w strefy walk, podczas gdy stała osłona bram pozostaje zadaniem miejscowych sojuszników. Pierwszą operacją po przybyciu jest obrona planety kolonistów i ratowanie rozbitków po walce orbitalnej.
+
+Po [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] do mobilnej floty dołączają [[ranka-lee|Ranka]] i [[sheryl-nome|Sheryl]]. Connect sponsoruje ich trasę koncertową po zewnętrznych wszechświatach, łącząc koncerty dobrej woli ze wsparciem walczących. Jednocześnie dowództwo White Base uzgadnia z rządem Frontier przejęcie nadzoru nad rejonem bitwy.
 }}
 
 {{zrodlo gra=srw-oe

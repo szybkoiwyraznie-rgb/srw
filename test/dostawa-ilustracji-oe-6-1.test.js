@@ -56,7 +56,7 @@ test('OE 6-1: siedem kluczy R2 w pięciu galeriach OE, także nawiasy i polskie 
   }
 });
 test('OE 6-1: Fatty i Fatty/Na okręty mają odrębne galerie, bez dodatkowych jednostek od drugiego ujęcia', () => {
-  assert.deepEqual([...pages.values()].filter(p => p.typ === 'mech' && p.slug.startsWith('fatty')).map(p => p.slug).sort(), ['fatty', 'fatty-na-okrety']);
+  assert.deepEqual([...pages.values()].filter(p => p.typ === 'mech' && p.slug.startsWith('fatty')).map(p => p.slug).sort(), ['fatty', 'fatty-ground', 'fatty-na-okrety']);
   for (const slug of ['fatty', 'fatty-na-okrety']) {
     const other = slug === 'fatty' ? 'fatty-na-okrety' : 'fatty';
     assert.deepEqual(pages.get(slug).piloci, ['zolnierz-balarantu']);
@@ -64,9 +64,10 @@ test('OE 6-1: Fatty i Fatty/Na okręty mają odrębne galerie, bez dodatkowych j
   }
   for (const slug of ['ozma-lee', 'ranka-lee', 'sheryl-nome']) assert.deepEqual(pages.get(slug).mechy, []);
 });
-test('OE 6-1: galerie nie zmieniają wcześniejszych opisów, relacji i pełnych parametrów pięciu stron', () => {
+// Dopiski fabularne 6-2 są sprawdzane oddzielnie; odcisk chroni starszą treść.
+test('OE 6-1: galerie zachowują wcześniejszą treść pięciu stron, niezależnie od dopisków 6-2', () => {
   for (const [file, hash] of Object.entries(originals)) {
-    const withoutGallery = fs.readFileSync(file, 'utf8').replace(galleryPattern, '').trimEnd() + '\n';
+    const withoutGallery = fs.readFileSync(file, 'utf8').replace(galleryPattern, '').replace(/\n\n[^\n]*\[\[srw-oe-ep6-rodzima-planeta-vajra\|[^\n]*(?=\n)/g, '').trimEnd() + '\n';
     assert.equal(createHash('sha256').update(withoutGallery).digest('hex'), hash, file);
   }
 });

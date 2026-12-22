@@ -31,6 +31,8 @@ W [[srw-oe-ep4-atak-na-okret-gradosu|„Ataku na okręt Gradosu”]] okręt jest
 W [[srw-oe-ep4-szpony-invaderow|„Szponach Invaderów”]] okręt schodzi nad powierzchnię Marsa jako oddział desantowy: [[mirai-yashima|Mirai]] naprowadza go na miejsce wykrycia sygnału, [[oscar-dublin|Oscar]] rozpoznaje przed dziobem bramę [[mucus-gate-s-in|Mucus Gate]], a po jej zniszczeniu [[bright-noa|Bright]] odsyła wszystkie jednostki na pokład i zostawia zbieranie próbek [[connect-force|Connect]].
 
 W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] [[bright-noa|Bright]] potwierdza gotowość okrętu i mobile suitów. White Base wchodzi w atmosferę, by odnaleźć i unieszkodliwić siły naziemne, podczas gdy Quarter pozostaje na orbicie. Po zakończeniu bitwy kosmicznej okręt nawiązał kontakt z przeciwnikiem na powierzchni i na razie nie prosi o wsparcie.
+
+W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] okręt wykrywa [[pancernik-kosmiczny-klasy-lesrion|pancernik Balarantu]], odpiera atak [[armored-trooper|AT]] od tyłu i z flanki oraz niszczy wrogą jednostkę. Pozostałe cele zostają rozbite albo się poddają. Po propozycji Mirai White Base czeka na miejscowe wsparcie, które ma przejąć nadzór nad terenem.
 }}
 
 {{zrodlo gra=wspolne

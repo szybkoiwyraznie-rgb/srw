@@ -19,6 +19,8 @@ Chorąży i dowódca [[08-pluton-ms|08. Plutonu MS]], pilot [[gundam-ez8|Gundama
 Podczas ataku wycofuje [[karen-joshua|Karen]] do hangaru, dzieli obrońców na sektory i nakazuje nie przepuścić żadnego wroga. Chroni wahadłowiec także własną maszyną, a po walce przekazuje, że wszystkie siły atakujące zostały odparte.
 
 Po wezwaniu [[medea|Medei]] natychmiast wysyła cały oddział na ratunek. Nadaje osłonie klucza najwyższy priorytet, nakazuje najpierw zdjąć Doppy i powierza Michelowi oraz Eledore’owi prowadzenie transportowca z dala od ognia przeciwlotniczego. Po serwisie i odpoczynku zarządza lot do [[jaburo|Jaburo]] tą samą Medeą.
+
+W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] występuje przeciw wciąganiu pięknej [[planeta-vajr|planety Vajr]] w wojnę. Walka z małymi [[armored-trooper|AT]] nie zmienia jego sprzeciwu wobec niszczenia nowego domu kolonistów.
 }}
 
 {{zrodlo gra=wspolne

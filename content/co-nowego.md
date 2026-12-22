@@ -1,5 +1,10 @@
 # Co nowego
 
+## 2026-12-01 22:50
+
+- W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] [[white-base|White Base]] niszczy [[pancernik-kosmiczny-klasy-lesrion|pancernik Balarantu]] i odpiera zasadzkę [[armored-trooper|AT]]. Po kapitulacji części przeciwników okręt czeka na miejscowe wsparcie, które ma zabezpieczyć teren.
+- [[ranka-lee|Ranka]] i [[sheryl-nome|Sheryl]] dołączają do [[connect-force|Connect Force]]. Sponsorowana przez Connect trasa koncertów dobrej woli ma poprowadzić je do publiczności w innych wszechświatach.
+
 ## 2026-12-01 22:49
 
 - W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] główne siły [[connect-force|Connect Force]] docierają do [[uklad-frontier|nowego domu kolonistów]]. [[ozma-lee|Ozma]] kieruje obroną stolicy, a [[ranka-lee|Ranka]] i [[sheryl-nome|Sheryl]] chcą wesprzeć obrońców i mieszkańców schronów śpiewem.

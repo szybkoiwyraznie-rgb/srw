@@ -17,6 +17,8 @@ Operator rozpoznania [[eskadra-skull|Eskadry Skull]], prowadzi [[rvf-25-messiah|
 Po bitwie staje w obronie Alta, gdy [[michael-blanc|Michael]] znowu go drażni, i przypomina mu, że to Alto dowodzi eskadrą.
 
 W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] broni sensu śpiewania podczas walki: piosenki [[ranka-lee|Ranki]] i [[sheryl-nome|Sheryl]] dodają odwagi nawet wtedy, gdy przeciwnikiem są ludzie. Przesyła ukończone rozpoznanie pozycji wroga i odrzuca roszczenia kolonizacyjne [[gavlet-gablae|Gablae'a]] wobec rodzinnej planety.
+
+Po [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] przypomina, że [[ranka-lee|Ranka]] i [[sheryl-nome|Sheryl]] już śpiewały dla pilotów podczas ciężkich walk. Dopytuje o powód ich wspólnej podróży z Connect i żartuje z [[alto-saotome|Alta]], że obu piosenkarek nie da się powstrzymać.
 }}
 
 {{menu gra=srw-oe

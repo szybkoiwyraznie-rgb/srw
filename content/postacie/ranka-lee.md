@@ -15,6 +15,8 @@ utworzono: 2026-12-01
 Jedna z najpopularniejszych piosenkarek [[uklad-frontier|układu Frontier]], blisko związana z [[alto-saotome|Altem]]. W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] wita go przez oficjalną łączność. Wraz z [[sheryl-nome|Sheryl]] miała wystąpić podczas koncertu z pokazem lotniczym, ale alarm kieruje je na lotnisko. Jej pierwszą troską jest bezpieczeństwo publiczności; [[ozma-lee|Ozma]], do którego mówi „braciszku”, potwierdza ewakuację do schronów.
 
 Chce śpiewać dla walczących i mieszkańców. Po zgodzie Ozmy dołącza do Sheryl w przygotowaniach, a Alto podczas walki obiecuje wrócić do obu piosenkarek.
+
+Po walce na [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] dołącza razem z [[sheryl-nome|Sheryl]] do [[connect-force|Connect Force]]. Chce pomagać, zamiast czekać bezczynnie. Oprócz śpiewu towarzyszącego bitwom będzie dawać koncerty dobrej woli podczas trasy po zewnętrznych wszechświatach, sponsorowanej przez Connect.
 }}
 
 {{menu gra=srw-oe

@@ -19,6 +19,8 @@ Serial telewizyjny z 2008 roku o flocie kolonizacyjnej Frontier i eskadrze Skull
 W *Super Robot Wars OE* serię reprezentują zmienne myśliwce Eskadry Skull — [[vf-25f-messiah|VF-25F Messiah/Fighter]] i jego forma battroida [[vf-25f-messiah-battroid|VF-25F Messiah/Battroid]] [[alto-saotome|Alta Saotome]], snajperski [[vf-25g-messiah|VF-25G Messiah/Fighter]] oraz [[vf-25g-messiah-battroid|VF-25G Messiah/Battroid]] [[michael-blanc|Michaela Blanca]], zwiadowczy [[rvf-25-messiah|RVF-25 Messiah/Fighter]] i [[rvf-25-messiah-battroid|RVF-25 Messiah/Battroid]] [[luca-angeloni|Luki Angeloniego]], a także okręt flagowy w trybie fortecy [[macross-quarter|Macross Quarter (forteca)]] oraz w konfiguracji szturmowej [[macross-quarter-attack-mode|Macross Quarter Attack Mode]] z kapitanem [[jeffrey-wilder|Jeffreyem Wilderem]] i załogą mostka — [[bobby-margot|Bobbym]], [[catherine-glass|Catherine]], [[monica-lang|Monicą Lang]], [[mina-roshan|Miną Roshan]] i [[ram-hoa|Ram Hoa]]. Flota Frontier dołącza do [[connect-force|Connect Force]] po [[srw-oe-ep3-napasc-na-baze-marsjanska|obronie bazy na Marsie]].
 
 W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] poznajemy [[uklad-frontier|nowy dom kolonistów]] na [[planeta-vajr|planecie Vajr]], [[ozma-lee|Ozmę Lee]], [[ranka-lee|Rankę Lee]] i [[sheryl-nome|Sheryl Nome]]. Ozma koordynuje obronę stolicy, piosenkarki chcą wesprzeć walczących i cywilów, a Quarter ze Skull odpiera siły Gradosu i Balarantu. Historia zaczyna się po osiedleniu floty.
+
+Po [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] [[ranka-lee|Ranka]] i [[sheryl-nome|Sheryl]] decydują się na podróż z Connect Force. Trasa koncertów dobrej woli rozszerza więź między nowym domem kolonistów a innymi wszechświatami.
 }}
 
 {{zrodlo gra=wspolne

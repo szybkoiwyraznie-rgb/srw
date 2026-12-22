@@ -18,6 +18,8 @@ utworzono: 2026-12-01
 Maszyna bojowa sił [[balarant|Balarantu]], pilotowany przez [[zolnierz-balarantu|Żołnierza Balarantu]]. W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] walczy w przestrzeni [[uklad-frontier|układu Frontier]] obok [[braver|SPT Gradosu]]. Jest uzbrojony w Catapult Launcher do ostrzału na dystans.
 
 [[fatty-na-okrety|Fatty/Na okręty]] używa innego zestawu broni, przeznaczonego zwłaszcza do atakowania dużych celów.
+
+W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] [[zolnierz-balarantu|żołnierze Balarantu]] używają tej maszyny także na powierzchni. Obok niej występuje [[fatty-ground|Fatty (Ground)]], uzbrojony w działko Gatling i rakiety. Nie jest nim [[fatty-na-okrety|Fatty/Na okręty]].
 }}
 
 {{zrodlo gra=wspolne
