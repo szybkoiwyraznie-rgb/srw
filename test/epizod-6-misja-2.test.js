@@ -163,7 +163,6 @@ const historic = {
       "srw-oe": "{\"dostawa\": \"dostawy/srw-oe/OE_6_1.md\", \"profil\": \"Fatty\", \"dane\": \"**Seria:** VOTOMS\\n\\n### Uzbrojenie i wymienione działania\\n\\n#### Broń i działania z niezerowym selektorem\\n\\n| Miejsce | Nazwa             | Moc bazowa | Zasięg | Trafienie |  EN | Morale | Warunek         | Zdolności — opisy bazowe                    |\\n| ------: | ----------------- | ---------: | :----: | --------: | --: | -----: | --------------- | ------------------------------------------- |\\n|       0 | Catapult Launcher |       1400 |  1–4   |       +50 |   5 |      — | Brak w tym polu | Brak odwołania w dwóch polach efektów broni |\"}"
     }
   },
-  "manifest": "401b5683f4088a78fe9265ad07f9122cb204f5d98c4b3bc8117d667b05b3ce12",
   "galleries": {
     "albatro-null-eiji-asuka": [
       "![Albatro Null Eiji Asuka — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Albatro%20Null%20Eiji%20Asuka.png)"
@@ -352,9 +351,15 @@ test('OE 6-2: granica losu oficera, oczekiwanie na wsparcie i własna trasa Conn
   assert.match(bySlug.get('connect-force').body, /trasę koncertową/);
   assert.match(bySlug.get('pancernik-kosmiczny-klasy-lesrion').body, /indywidualny los dowódcy pozostaje nierozstrzygnięty/);
 });
-test('OE 6-2: wszystkie ilustracje i dotychczasowe załogi poza nowymi parami zachowane', () => {
-  assert.equal(sha(fs.readFileSync('media/ilustracje.json')), historic.manifest);
+test('OE 6-2: wcześniejsze galerie i przypisania pozostają mimo kolejnych dostaw ilustracji', () => {
+  const manifest = JSON.parse(fs.readFileSync('media/ilustracje.json', 'utf8'));
+  assert.equal(manifest.weryfikacjaZdalna, false);
   for (const [slug, gallery] of Object.entries(historic.galleries)) {
     assert.deepEqual([...bySlug.get(slug).body.matchAll(/!\[[^\n]+/g)].map(m => m[0]), gallery, slug);
+    for (const image of gallery) {
+      const url = image.slice(image.indexOf('](') + 2, -1);
+      const file = decodeURIComponent(url.slice(manifest.baseUrl.length + 1));
+      assert.ok(manifest.encje[slug].includes(file), `${slug}: ${file}`);
+    }
   }
 });

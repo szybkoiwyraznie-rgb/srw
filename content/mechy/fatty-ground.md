@@ -27,6 +27,15 @@ Naziemna rodzina Ground Fatty wywodzi się z [[fatty|Fatty]] Balarantu. Opisany 
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+![Fatty (Ground) — ilustracja 1 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Ground%20Fatty.png)
+
+![Fatty (Ground) — ilustracja 2 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Ground%20Fatty%202.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 **Seria:** VOTOMS

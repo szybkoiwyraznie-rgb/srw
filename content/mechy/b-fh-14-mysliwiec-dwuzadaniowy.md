@@ -27,6 +27,13 @@ W pierwowzorze *VOTOMS* B-FH-14 występuje pod nazwą **Peteshia** i jest klasyf
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+![B-FH-14/Myśliwiec dwuzadaniowy — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Balarant%20Fighter.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 **Seria:** VOTOMS
