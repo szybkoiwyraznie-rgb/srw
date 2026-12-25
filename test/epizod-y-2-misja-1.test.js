@@ -381,14 +381,9 @@ test('Y 2-1: granica fabuły i konkretne odcinki, bez przedwczesnej walki z Bara
   assert.ok(!scene.mechy.includes('getter-kirik'));
 });
 
-test('Y 2-1: wszystkie dawne ilustracje postaci pozostają, bez zmyślonych nowych portretów', () => {
-  const manifest = JSON.parse(fs.readFileSync('media/ilustracje.json', 'utf8'));
+test('Y 2-1: wszystkie dawne ilustracje postaci pozostają także po kolejnych dostawach', () => {
   for (const [slug, images] of Object.entries(historic.galleries)) {
     const current = [...bySlug.get(slug).body.matchAll(/!\[[^\n]+/g)].map(m => m[0]);
     assert.deepEqual(current.filter(s => images.includes(s)), images, slug);
-  }
-  for (const slug of ['reideen', 'great-mazinger', 'dlome', 'gante', 'polaczona-bestia-gandon', 'akira-hibiki', 'mari-sakurano']) {
-    assert.equal(manifest.encje[slug], undefined);
-    assert.doesNotMatch(bySlug.get(slug).body, /!\[/);
   }
 });

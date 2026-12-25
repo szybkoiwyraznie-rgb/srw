@@ -28,6 +28,13 @@ Oficjalne streszczenie *Yūsha Reideen* w serwisie Super Robot Wars Y identyfiku
 
 {{menu gra=srw-y
 
+## Ilustracje
+
+![Akira Hibiki — portret](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Akira%20Hibiki.png)
+}}
+
+{{menu gra=srw-y
+
 ## Parametry
 
 | Parametr    | Wartość bazowa |

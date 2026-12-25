@@ -20,6 +20,13 @@ W [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym z
 
 {{menu gra=srw-y
 
+## Ilustracje
+
+![Połączona Bestia Gandon — ilustracja](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Po%C5%82%C4%85czona%20Bestia%20Gandon.png)
+}}
+
+{{menu gra=srw-y
+
 ## Parametry
 
 | Parametr           | Wartość bazowa |

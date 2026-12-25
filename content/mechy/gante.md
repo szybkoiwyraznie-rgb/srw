@@ -20,6 +20,13 @@ W [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym z
 
 {{menu gra=srw-y
 
+## Ilustracje
+
+![Gante — ilustracja](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Gante.png)
+}}
+
+{{menu gra=srw-y
+
 ## Parametry
 
 | Parametr           | Wartość bazowa |

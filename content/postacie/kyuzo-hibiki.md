@@ -15,3 +15,9 @@ Profesor archeologii, dziadek Akiry. Ze starych zapisków kontynentu Mu wyczyta�
 
 W [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym zaufano”]] przypomina, że odbudowa [[mutropolis|Mutropolis]] stoi w miejscu, więc kolejny atak Barao zastałby bazę nieprzygotowaną. Po zwycięstwie zapowiada dalsze badania wroga razem z [[ichiro-hibiki|Ichirem]]; nie wyrusza z oddziałem Cross.
 }}
+{{menu gra=srw-y
+
+## Ilustracje
+
+![Kyuzo Hibiki — portret](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Kyuzo%20Hibiki.png)
+}}

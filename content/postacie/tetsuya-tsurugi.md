@@ -37,6 +37,13 @@ Wykaz obsady oficjalnej strony *Mazinkaiser: Death Battle! Dark General* wymieni
 
 {{menu gra=srw-y
 
+## Ilustracje
+
+![Tetsuya Tsurugi — portret](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Tetsuya%20Tsurgi.png)
+}}
+
+{{menu gra=srw-y
+
 ## Parametry
 
 | Parametr    | Wartość bazowa |

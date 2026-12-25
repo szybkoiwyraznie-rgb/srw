@@ -15,3 +15,9 @@ Matka Akiry i księżniczka starożytnego Imperium Mu, gdzie nosiła imię Lemur
 
 W [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym zaufano”]] jako matka [[akira-hibiki|Akiry]] i księżniczka Lemuria odrzuca jego samotną szarżę w jej obronie: radzi mu zebrać towarzyszy i walczyć o wolność oraz pokój. Użycie [[gwiazda-ra-mu|Gwiazdy Ra Mu]] kosztowałoby jej życie, lecz w tej walce do niego nie dochodzi. Prosi, by Akira i Reideen dołączyli do A. Adventu, a sama zamierza osobno zbadać, na co czeka Barao. Wyczuwa wielką moc strzegącą Echiki, ale nie podaje jej natury.
 }}
+{{menu gra=srw-y
+
+## Ilustracje
+
+![Reiko Hibiki — portret](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Reiko%20Hibiki.png)
+}}

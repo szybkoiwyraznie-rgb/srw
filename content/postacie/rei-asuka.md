@@ -15,3 +15,9 @@ Członkini Co-oplanders obdarzona mocą parapsychiczną. Jej wyostrzone zmysły 
 
 W [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym zaufano”]] ostrzega [[akira-hibiki|Akirę]], że pośpiech źle wpływa również na Reideena, i melduje start Sparkera oraz nadejście Gante. Po walce chce pomagać [[reiko-hibiki|Reiko]] w jej osobnej podróży; Ichiro wyraża zgodę.
 }}
+{{menu gra=srw-y
+
+## Ilustracje
+
+![Rei Asuka — portret](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Rei%20Asuka.png)
+}}
