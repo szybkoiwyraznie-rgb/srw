@@ -20,6 +20,8 @@ w_gre:
 Mobile fighter zbudowany jako prototyp Shining Gundama, przygotowany przez Ulubego do walki z Dark Gundamem. Jego bronią są m.in. Beam Naginata i łuk wiązkowy. Osiągami dorównuje Shining Gundamowi, lecz nie może użyć Super Mode; dla odchudzenia usunięto z niego część podzespołów. Odłączone naramienniki łączą się z lewym przedramieniem w Rising Shield.
 
 Mobile fighter pilotowany przez [[rain-mikamura|Rain Mikamurę]]. W [[srw-y-ep1-misja-4-drzwi-staja-otworem|misji „Drzwi stają otworem”]] włącza się do obrony [[a-advent|A. Adventu]] i Tokio przed [[val-x|VAL-X]] u boku [[burning-gundam|Burning Gundama]]. Rain zaznacza, że na pokładzie maszyny działa układ naprawczy pozwalający na doraźne łatanie uszkodzonych sojuszników, co docenia [[gauma|Gauma]]. W walce łączy wsparcie naprawcze i tarczę z ogniem działek, ostrzem Beam Naginata oraz przebijającym bariery łukiem Ultimate Bullseye Rising Arrow.
+
+W [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym zaufano”]] rain wspiera obronę Mutropolis u boku Domona i porównuje ludobójczy cel Yoma do zamiarów Dark Gundama. Jednostka zachowuje własne zdolności Naprawa i Tarcza.
 }}
 
 {{zrodlo gra=wspolne

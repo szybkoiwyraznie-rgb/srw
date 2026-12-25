@@ -192,7 +192,7 @@ test('epizody: grupują się po grze w domyślnie zwiniętych details', () => {
   assert.equal(grupy.length, 2, 'dwie gry mają osobne grupy epizodów');
   assert.doesNotMatch(html, /<details class="grupa-epizodow-gry"[^>]*open/);
   assert.match(grupy[0], /Super Robot Wars OE[\s\S]*(7 epizodów)/);
-  assert.match(grupy[1], /Super Robot Wars Y[\s\S]*\(1 epizod\)/);
+  assert.match(grupy[1], /Super Robot Wars Y[\s\S]*\(2 epizody\)/);
   assert.match(grupy[0], /href="#\/epizod\/srw-oe-ep0"/);
   assert.match(grupy[1], /href="#\/epizod\/srw-y-ep1"/);
   assert.doesNotMatch(grupy[0], /href="#\/gra\/srw-oe"/, 'nazwa gry jest przyciskiem rozwijania');
@@ -205,7 +205,7 @@ test('sceny: grupują się najpierw po grze w domyślnie zwiniętych details', (
   assert.equal(grupy.length, 2, 'dwie gry mają osobne grupy');
   assert.doesNotMatch(html, /<details class="grupa-scen-gry"[^>]*open/);
   assert.match(grupy[0], /Super Robot Wars OE[\s\S]*(37 scen)/, 'pierwsza jest gra z pierwszymi scenami');
-  assert.match(grupy[1], /Super Robot Wars Y[\s\S]*\(4 sceny\)/, 'druga jest gra z nowymi scenami');
+  assert.match(grupy[1], /Super Robot Wars Y[\s\S]*\(5 scen\)/, 'druga jest gra z nowymi scenami');
   assert.match(grupy[0], /href="#\/epizod\/srw-oe-ep1"/, 'rozwinięta grupa pokazuje epizod');
   assert.match(grupy[0], /href="#\/scena\/srw-oe-ep1-szalejacy-prototyp-labora"/, 'rozwinięta grupa pokazuje scenę');
   assert.match(grupy[1], /href="#\/epizod\/srw-y-ep1"/);
@@ -219,7 +219,7 @@ test('sceny: grupują się najpierw po grze w domyślnie zwiniętych details', (
 test('sceny: filtr gry zachowuje licznik i grupowanie epizodów', () => {
   const html = renderListe('scena', { gra: 'srw-y' });
   assert.equal((html.match(/class="grupa-scen-gry"/g) ?? []).length, 1);
-  assert.match(html, /Super Robot Wars Y[\s\S]*\(4 sceny\)/);
+  assert.match(html, /Super Robot Wars Y[\s\S]*\(5 scen\)/);
   assert.match(html, /href="#\/scena\/srw-y-ep1-misja-1-kwiaty-ninja-i-urodziny"/);
   assert.match(html, /href="#\/scena\/srw-y-ep1-misja-2a-przebudzenie-niebianskiego-demona"/);
   assert.doesNotMatch(html, /srw-oe-ep1-szalejacy-prototyp-labora/);

@@ -2,3 +2,4 @@ dostawy/**/dostawa_*.txt whitespace=cr-at-eol
 # Nietykalna dostawa Drive: zachowaj CRLF i źródłowe spacje końcowe.
 dostawy/srw-oe/OE_6_1.md -text whitespace=-blank-at-eol,cr-at-eol
 dostawy/srw-oe/OE_6_2.md -text whitespace=-blank-at-eol,cr-at-eol
+dostawy/srw-y/Y_dostawa_2_1.txt -text whitespace=-blank-at-eol,cr-at-eol

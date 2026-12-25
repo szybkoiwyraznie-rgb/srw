@@ -17,6 +17,8 @@ Guwernantka Echiki. Ma 27 lat. Kobieta. Od trzech lat mieszka w rezydencji i ucz
 W [[srw-y-ep1-misja-2a-przebudzenie-niebianskiego-demona|misji „Przebudzenie niebiańskiego demona”]] towarzyszy [[echika-y-franburnett|Echice]] przed przemówieniem na placu [[miasto-yagami|miasta Yagami]], żałując, że jako zwykła guwernantka nie może jej wyręczyć. Gdy w pobliżu góry Asama pojawiają się [[insector|Insectorzy]], przekazuje z sekcji informacyjnej ich kryptonim oraz meldunki o wystąpieniach na całym świecie, koordynuje obronę [[a-advent|A. Adventu]], a po walce pyta, czy rozsądnie jest przyjmować ofertę ochrony ze strony [[laboratorium-saotome|Laboratorium Saotome]].
 
 W [[srw-y-ep1-misja-3a-smok-z-polaczenia|„Smoku z połączenia”]] jako pierwsza mówi, że kaiju mogły pojawić się wyłącznie z wnętrza miasta i że wiąże się to z unoszeniem samochodów i budynków odnotowanym w [[miasto-yagami|mieście Yagami]].
+
+W [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym zaufano”]] przedstawia spadek liczby mieszkańców do 48,6％ stanu z wypłynięcia i przestrzega przed opieraniem budżetu na walce. Podczas bitwy nie potrafi wyjaśnić wzrostu mocy Nira-Kana-I; w myślach podejrzewa związek z obecnością Yoma, lecz nie jest to potwierdzone rozpoznanie.
 }}
 
 {{menu gra=srw-y

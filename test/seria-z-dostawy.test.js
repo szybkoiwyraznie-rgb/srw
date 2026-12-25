@@ -208,9 +208,10 @@ test('forma połączona ma załogę maszyny, z której powstaje', () => {
     assert.ok(poSlugu.get(baza).piloci.length > 0, `${baza}: załoga`);
     assert.deepEqual(poSlugu.get(forma).piloci, [...poSlugu.get(baza).piloci, ...dochodzi], forma);
   }
-  // Każda maszyna ze zdolnością „Połączenie” (nazwa z gry, wielką literą) jest na liście powyżej.
+  // Czytamy nazwę zdolności, nie zdanie „Połączenie bestii…” z encyklopedii Gandona.
+  // Wszystkie cztery maszyny ze zdolnością nadal muszą trafić na listę.
   const zPolaczeniem = strony
-    .filter((s) => s.typ === 'mech' && /Połączeni[ae]/.test(`${s.body} ${JSON.stringify(s.w_gre ?? {})}`))
+    .filter((s) => s.typ === 'mech' && /\*\*Połączenie\b/.test(`${s.body} ${JSON.stringify(s.w_gre ?? {})}`))
     .map((s) => s.slug);
   const znane = new Set([...Object.keys(formy), ...Object.values(formy).map((f) => f.baza)]);
   assert.ok(zPolaczeniem.length >= 4, 'test rozpoznaje maszyny ze zdolnością Połączenia');

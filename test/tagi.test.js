@@ -54,6 +54,8 @@ const TAG_SERII = {
   'mobile-suit-gundam-seed-destiny': 'gundam-seed',
   'getter-robo-arc': 'getter-robo',
   'ssss-dynazenon': 'dynazenon',
+  'reideen-the-brave': 'reideen',
+  'mazinkaiser-vs-the-great-general-of-darkness': 'mazinkaiser',
   'code-geass-lelouch-of-the-re-surrection': 'code-geass',
   'code-geass-lelouch-of-the-rebellion-iii-glorification': 'code-geass',
   'blue-comet-spt-layzner': 'layzner',
@@ -139,10 +141,10 @@ test('maszyny bez podanej klasy świadomie nie dostają tagu rodzaju jednostki',
   assert.deepEqual(bezKlasy, [
     'bat-shu', 'bolt-robo-anti-air', 'bolt-robo-long-range', 'bolt-robo-melee', 'bolt-robo-standard',
     // SPT Layznera to maszyny własne serii, nie klasa z katalogu OE.
-    'braver', 'command-wolf-black-upgraded', 'cybird', 'cybuster', 'daljan', 'dark-knight-steru', 'death-army', 'enh-layzner', 'enkidu', 'exart', 'fatty', 'fatty-ground', 'fatty-na-okrety', 'gandoppler',
+    'braver', 'command-wolf-black-upgraded', 'cybird', 'cybuster', 'daljan', 'dark-knight-steru', 'death-army', 'dlome', 'enh-layzner', 'enkidu', 'exart', 'fatty', 'fatty-ground', 'fatty-na-okrety', 'gandoppler', 'gante',
     'gawain', 'god-gundam-hyper-mode', 'goshogun-robo', 'gundam-head', 'guntank', 'insector',
     'invader-air', 'invader-ground', 'iron-kong-ss', 'keroro-jet', 'keroro-robo-mk-ii', 'l-gaim', 'lancelot', 'lct-05-at-space-landing-craft', 'metal-beast-muszla', 'molga', 'monskar-medessa', 'monskar-neppoon',
-    'nekton-assault', 'nekton-creek', 'nekton-hauser', 'novel-d-sserd', 'real-pg-gundam', 'redler', 'redler-viola', 'rune-knight-steru', 'rvf-25-messiah-battroid',
+    'nekton-assault', 'nekton-creek', 'nekton-hauser', 'novel-d-sserd', 'polaczona-bestia-gandon', 'real-pg-gundam', 'redler', 'redler-viola', 'rune-knight-steru', 'rvf-25-messiah-battroid',
     // Scopedogi mają własną klasę AT; nie są Mobile Suitami ani Super Robotami.
     'scopedog-rsc-byman', 'scopedog-rsc-chirico', 'scopedog-rsc-gregore', 'scopedog-rsc-murza', 'scopedog-standard',
     'shalbandes', 'shield-liger',

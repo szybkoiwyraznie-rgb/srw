@@ -70,7 +70,9 @@ test('Domon i God/Burning Gundam: portret i jednostka Y nie trafiają do galerii
 });
 test('OE 5-7: dodanie galerii nie zmienia wcześniejszej treści pięciu stron', () => {
   for (const [file, hash] of Object.entries(originals)) {
-    const withoutGallery = fs.readFileSync(file, 'utf8').replace(galleryPattern, '');
+    // Nowe wystąpienie Y 2-1 nie jest zmianą historycznej treści OE 5-7.
+    const withoutGallery = fs.readFileSync(file, 'utf8').replace(galleryPattern, '')
+      .replace(/\n\nW \[\[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano\|[^\n]+/g, '');
     assert.equal(createHash('sha256').update(withoutGallery).digest('hex'), hash, file);
   }
 });

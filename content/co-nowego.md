@@ -1,5 +1,10 @@
 # Co nowego
 
+## 2026-12-01 22:51
+
+- W [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym zaufano”]] [[a-advent|A. Advent]] przybywa sprzedać energię [[mutropolis|Mutropolis]], lecz staje do obrony bazy przed Yoma. [[akira-hibiki|Akira]] odzyskuje zaufanie do towarzyszy, a [[reiko-hibiki|Reiko]] nie musi poświęcać życia.
+- [[reideen|Reideen]], [[great-mazinger|Great Mazinger]], ich piloci i [[mari-sakurano|Mari]] dołączają do [[oddzial-cross|oddziału Cross]]. [[tetsuya-tsurugi|Tetsuya]] obejmuje też szkolenie drużyny Gettera; A. Advent łączy nową działalność gospodarczą z pomocą zagrożonym ludziom.
+
 ## 2026-12-01 22:50
 
 - W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] [[white-base|White Base]] niszczy [[pancernik-kosmiczny-klasy-lesrion|pancernik Balarantu]] i odpiera zasadzkę [[armored-trooper|AT]]. Po kapitulacji części przeciwników okręt czeka na miejscowe wsparcie, które ma zabezpieczyć teren.
@@ -360,7 +365,7 @@
 ## 2026-11-16 17:53
 
 - [[historia-ziemi|Sześćdziesiąt lat Nowej Ery Uniwersalnej]] układa w jedną oś dzieje świata przed [[wojna-rewolucyjna|wojną rewolucyjną]]: od Nowej Wojny Galaktycznej i powstania [[n-u-n-g|N.U.N.G.]] w roku NUC 000, przez pierwszy [[gundam-fight|Gundam Fight]], walki z Imperium Dinozaurów i Imperium Hyakki oraz wojnę jednoroczną w NUC 048, po narodziny [[nowa-federacja-ziemska|Nowej Federacji Ziemskiej]] w NUC 058.
-- Wśród dawnych wrogów ludzkości stają [[campbellianie|Campbellianie]] — najeźdźcy wysyłający na Ziemię bestie magmowe pod wodzą Garudy i cesarzowej Janery, odparci przez Combattlera V, zanim na ich planecie władzę przejęli pacyfiści — oraz [[imperium-yoma|Imperium Yoma]], które upadło niegdyś razem z Imperium Mu i po dwunastu tysiącach lat snu wróciło, by zaprowadzić Erę Demonów.
+- Wśród dawnych wrogów ludzkości stają [[campbellianie|Campbellianie]] — najeźdźcy wysyłający na Ziemię bestie magmowe pod wodzą Garudy i cesarzowej Janery, odparci przez Combattlera V, zanim na ich planecie władzę przejęli pacyfiści — oraz [[imperium-yoma|Imperium Yoma]], które upadło niegdyś razem z [[imperium-mu|Imperium Mu]] i po dwunastu tysiącach lat snu wróciło, by zaprowadzić Erę Demonów.
 - W pobliżu góry Asama [[insector|Insectorzy]] i spadający z góry [[zordo-xx|Zordo XX]] uderzają jako wrogie siły prosto na [[a-advent|A. Advent]]; [[takuma-nagare|Takuma]] i [[baku-yamagishi|Baku]] przejmują zestrzelonego po śmierci pilota [[getter-d2|Gettera D2]], zanim [[show-kamui|Show Kamui]] — pilot Getter Kirika — sprowadzi [[getter-arc|Getter Arca]]. U [[annina-servania|Anniny]], [[gauma|Gaumy]] i [[yomogi-asanaka|Yomogiego]] budzą się kolejne Komendy Ducha: „Błog.”, „Cel.str.” i „Dop.”.
 
 ## 2026-11-16 14:20

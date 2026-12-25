@@ -14,4 +14,6 @@ System Nira-Kana-I, opracowany przez [[tetsuro-yagami|doktora Yagamiego]], jest 
 W [[srw-y-ep1-misja-1-kwiaty-ninja-i-urodziny|rozmowie przy rdzeniu]] Annina wyjaśnia, że system jest kluczem do wydobywania [[pamiec-stg|pamięci STG]]. Mówi, że brakuje do tego danych — doświadczeń samego A. Adventu. Zasilony danymi Nira-Kana-I może wywoływać różne efekty i obdarzać łaską ludzi, którzy się wokół niego gromadzą.
 
 W [[srw-y-ep1-misja-4-drzwi-staja-otworem|misji „Drzwi stają otworem”]] moc A. Adventu nagle rośnie o 20%. Annina zaznacza, że funkcje systemu nie zostały w pełni poznane, więc przyczyna skoku pozostaje niejasna.
+
+W [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym zaufano”]] wydajność rdzenia staje się podstawą planu gospodarczego: sprzedaży energii odbiorcom takim jak Mutropolis. W trakcie obrony bazy rośnie moc A. Adventu. Annina podejrzewa w myślach związek z Yoma, ale nie potrafi go potwierdzić.
 }}
