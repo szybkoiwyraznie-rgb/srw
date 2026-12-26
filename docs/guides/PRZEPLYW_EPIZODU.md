@@ -165,8 +165,12 @@ Zdanie w opisie („W … serię reprezentują…”) pisze się ręcznie: każd
 
 ## 6. Dziennik zmian
 
-Wpis na górze `content/co-nowego.md` z nagłówkiem `## RRRR-MM-DD GG:MM` (godzina publikacji): co doszło do bazy w tej sesji
-(epizod, nowe encje, pogłębione wpisy). Krótko, rzeczowo, po polsku.
+Wpis na górze `content/co-nowego.md` z nagłówkiem `## RRRR-MM-DD GG:MM` (czas zapisu wpisu, `Europe/Warsaw`, ADR 0048): co doszło do bazy w tej sesji
+(epizod, nowe encje, pogłębione wpisy). Krótko, rzeczowo, po polsku. Datę odczytaj z zegara (`TZ=Europe/Warsaw date`),
+nie kopiuj jej ani nie zwiększaj minuty poprzedniego wpisu. Po pierwszym commicie
+uzgodnij nagłówek z czasem tego zapisu w Git. Nie nazywaj go czasem publikacji:
+wdrożenie następuje osobno po scaleniu. Przy odtwarzaniu historii sięgaj także
+do oryginalnych commitów PR sprzed squasha; nie wymyślaj czasu, którego nie znasz.
 
 ## 7. Kontrola i commit
 
