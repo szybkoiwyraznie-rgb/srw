@@ -17,3 +17,14 @@ W [[srw-y-ep1-misja-4-drzwi-staja-otworem|misji „Drzwi stają otworem”]] moc
 
 W [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym zaufano”]] wydajność rdzenia staje się podstawą planu gospodarczego: sprzedaży energii odbiorcom takim jak Mutropolis. W trakcie obrony bazy rośnie moc A. Adventu. Annina podejrzewa w myślach związek z Yoma, ale nie potrafi go potwierdzić.
 }}
+
+{{skrypt gra=srw-y
+
+## Rozmowy pokładowe
+
+W [[srw-y-ep2-rozmowy-pokladowe-o-rozwoju-a-adventu|rozmowach pokładowych]] Annina opisuje system jako archiwum wszystkiego, co dotyczy [[a-advent|A. Adventu]], i źródło nowego wsparcia tworzonego na podstawie tych zapisów. Wymienia łączne aktywa, łączną liczbę zestrzeleń [[oddzial-cross|oddziału Cross]] oraz liczbę [[pilot-as|pilotów-asów]]. To ona zarządza prezentami systemu.
+
+Nira-Kana-I porównuje również liczbowo potencjał państwa z innymi państwami i organizacjami, nadając [[ranga-oddzialu|rangę oddziału]]. A. Advent osiąga rangę F. Większa potęga kraju oznacza więcej danych i doświadczeń, które pozwalają rozwijać się samemu systemowi.
+
+Przekroczenie miliona łącznych przychodów dostarcza mu doświadczeń mających zostać zamienionymi na [[mxp|MXP]] do odblokowywania [[pamiec-stg|pamięci STG]]. Rozmowy wyjaśniają rolę danych i osiągnięć, ale nie rozstrzygają pochodzenia systemu ani przyczyny wcześniejszych skoków jego mocy.
+}}

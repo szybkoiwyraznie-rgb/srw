@@ -1,5 +1,10 @@
 # Co nowego
 
+## 2026-12-01 22:52
+
+- W [[srw-y-ep2-rozmowy-pokladowe-o-rozwoju-a-adventu|rozmowach pokładowych]] [[echika-y-franburnett|Echika]] zgadza się spotykać osobiście z nowymi [[pilot-as|pilotami-asami]] i najbardziej doświadczoną [[zaloga-asysty|załogą asysty]]. [[annina-servania|Annina]] podejmuje się zbierania informacji o [[relikty-pradawnych-supercywilizacji|reliktach]].
+- [[a-advent|A. Advent]] osiąga [[ranga-oddzialu|rangę F]], ponad 30 000 łącznych [[mxp|MXP]] i milion łącznych przychodów. Za wielkimi liczbami wciąż kryją się większe wydatki państwa; Annina zarabia także na zgromadzonych danych.
+
 ## 2026-12-01 22:51
 
 - W [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym zaufano”]] [[a-advent|A. Advent]] przybywa sprzedać energię [[mutropolis|Mutropolis]], lecz staje do obrony bazy przed Yoma. [[akira-hibiki|Akira]] odzyskuje zaufanie do towarzyszy, a [[reiko-hibiki|Reiko]] nie musi poświęcać życia.

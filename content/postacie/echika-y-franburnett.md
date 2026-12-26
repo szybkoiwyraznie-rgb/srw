@@ -23,6 +23,15 @@ W [[srw-y-ep1-misja-4-drzwi-staja-otworem|misji „Drzwi stają otworem”]] zap
 W [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym zaufano”]] podtrzymuje trzy gwarancje dla 18 453 mieszkańców i mierzy się z kosztami niepodległości. Przyjmuje pomysł Hayata, by sprzedawać energię Nira-Kana-I, a w Mutropolis sama decyduje o odsieczy. Odrzuca zapłatę za walkę u boku sojuszników, przyjmuje zaopatrzenie i planuje pomoc innym jako drogę do rozwoju kraju. Opowiada Crossowi, że jej matka zmarła wkrótce po porodzie; Chise nazywa A. Advent prezentem od obojga rodziców.
 }}
 
+{{skrypt gra=srw-y
+
+## Rozmowy pokładowe
+
+W [[srw-y-ep2-rozmowy-pokladowe-o-rozwoju-a-adventu|rozmowach pokładowych]] przyjmuje zadanie nadawania tytułu [[pilot-as|pilota-asa]] po co najmniej 70 zestrzeleniach. Zgadza się rozmawiać osobiście z nowymi asami oraz członkami [[zaloga-asysty|załogi asysty]], którzy osiągną najwyższą rangę. Cieszy ją możliwość poznawania ludzi nie tylko w roli przewodniczącej, lecz także zwyczajnej dziewczyny.
+
+Deklaruje gotowość szukania [[relikty-pradawnych-supercywilizacji|reliktów pradawnych supercywilizacji]], gdy Annina zdobędzie informacje. Osiągniętą [[ranga-oddzialu|rangę F]] traktuje jako zachętę do pracy. Ponad 30 000 łącznych [[mxp|MXP]] przypomina jej o misji rozwijania pamięci STG, a ponad milion przychodów — o kosztach państwa. Chce zwiększać dochody, ale nie pozwolić, by pieniądze rządziły wspólnotą.
+}}
+
 {{menu gra=srw-y
 
 ## Ilustracje

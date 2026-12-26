@@ -25,6 +25,15 @@ W [[srw-y-ep1-misja-4-drzwi-staja-otworem|misji „Drzwi stają otworem”]] A. 
 W [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym zaufano”]] okręt dociera do Mutropolis w celu sprzedaży energii, ale na rozkaz Echiki przystępuje do obrony bazy. W trakcie walki moc rośnie; Annina tylko przypuszcza, że przyczyną jest obecność Yoma. Po bitwie Wren melduje napełnienie magazynów odbiorcy do 62％, z docelowym 90％ przewidywanym na następny ranek. A. Advent otrzymuje amunicję i zaopatrzenie zamiast zapłaty za walkę.
 }}
 
+{{skrypt gra=srw-y
+
+## Rozmowy pokładowe
+
+W [[srw-y-ep2-rozmowy-pokladowe-o-rozwoju-a-adventu|rozmowach pokładowych]] rozwój okrętu jest zarazem rozwojem państwa i jego wspólnoty. Nira-Kana-I rejestruje dokonania i na ich podstawie tworzy wsparcie, którym zarządza Annina. Potencjał kraju osiąga [[ranga-oddzialu|rangę F]], a łączny dorobek przekracza 30 000 [[mxp|MXP]] i milion przychodów. Nie są to bieżące salda punktów ani pieniędzy: wydatki państwa są jeszcze większe niż przychody.
+
+Annina zarabia także na zgromadzonych danych. Zapowiada poszukiwanie informacji o [[relikty-pradawnych-supercywilizacji|reliktach]], a Echika deklaruje gotowość skierowania okrętu ku takim obiektom. Nie oznacza to jeszcze rozpoczętej wyprawy.
+}}
+
 {{menu gra=srw-y
 
 ## Ilustracje

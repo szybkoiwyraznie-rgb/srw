@@ -205,7 +205,9 @@ test('sceny: grupują się najpierw po grze w domyślnie zwiniętych details', (
   assert.equal(grupy.length, 2, 'dwie gry mają osobne grupy');
   assert.doesNotMatch(html, /<details class="grupa-scen-gry"[^>]*open/);
   assert.match(grupy[0], /Super Robot Wars OE[\s\S]*(37 scen)/, 'pierwsza jest gra z pierwszymi scenami');
-  assert.match(grupy[1], /Super Robot Wars Y[\s\S]*\(5 scen\)/, 'druga jest gra z nowymi scenami');
+  const liczbaScenY = Object.values(globalThis.SRW_DATA.strony).filter(s => s.typ === 'scena' && globalThis.SRW_DATA.strony[s.epizod]?.gra === 'srw-y').length;
+  assert.ok(liczbaScenY >= 6);
+  assert.match(grupy[1], new RegExp(`Super Robot Wars Y[\\s\\S]*\\(${liczbaScenY} scen\\)`), 'licznik obejmuje także rozmowy pokładowe');
   assert.match(grupy[0], /href="#\/epizod\/srw-oe-ep1"/, 'rozwinięta grupa pokazuje epizod');
   assert.match(grupy[0], /href="#\/scena\/srw-oe-ep1-szalejacy-prototyp-labora"/, 'rozwinięta grupa pokazuje scenę');
   assert.match(grupy[1], /href="#\/epizod\/srw-y-ep1"/);
@@ -219,7 +221,9 @@ test('sceny: grupują się najpierw po grze w domyślnie zwiniętych details', (
 test('sceny: filtr gry zachowuje licznik i grupowanie epizodów', () => {
   const html = renderListe('scena', { gra: 'srw-y' });
   assert.equal((html.match(/class="grupa-scen-gry"/g) ?? []).length, 1);
-  assert.match(html, /Super Robot Wars Y[\s\S]*\(5 scen\)/);
+  const liczbaScenY = Object.values(globalThis.SRW_DATA.strony).filter(s => s.typ === 'scena' && globalThis.SRW_DATA.strony[s.epizod]?.gra === 'srw-y').length;
+  assert.match(html, new RegExp(`Super Robot Wars Y[\\s\\S]*\\(${liczbaScenY} scen\\)`));
+  assert.ok(html.includes('srw-y-ep2-rozmowy-pokladowe-o-rozwoju-a-adventu'));
   assert.match(html, /href="#\/scena\/srw-y-ep1-misja-1-kwiaty-ninja-i-urodziny"/);
   assert.match(html, /href="#\/scena\/srw-y-ep1-misja-2a-przebudzenie-niebianskiego-demona"/);
   assert.doesNotMatch(html, /srw-oe-ep1-szalejacy-prototyp-labora/);

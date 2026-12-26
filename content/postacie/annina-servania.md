@@ -21,6 +21,15 @@ W [[srw-y-ep1-misja-3a-smok-z-polaczenia|„Smoku z połączenia”]] jako pierw
 W [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym zaufano”]] przedstawia spadek liczby mieszkańców do 48,6％ stanu z wypłynięcia i przestrzega przed opieraniem budżetu na walce. Podczas bitwy nie potrafi wyjaśnić wzrostu mocy Nira-Kana-I; w myślach podejrzewa związek z obecnością Yoma, lecz nie jest to potwierdzone rozpoznanie.
 }}
 
+{{skrypt gra=srw-y
+
+## Rozmowy pokładowe
+
+W [[srw-y-ep2-rozmowy-pokladowe-o-rozwoju-a-adventu|rozmowach pokładowych]] łączy naukę rządzenia z troską o osobisty rozwój [[echika-y-franburnett|Echiki]]. Proponuje rozmowy w cztery oczy z nowymi [[pilot-as|pilotami-asami]] i członkami [[zaloga-asysty|załogi asysty]] po osiągnięciu najwyższej rangi. Zachęca podopieczną, by wystąpiła nie tylko jako przewodnicząca, lecz jak zwyczajna dziewczyna.
+
+Zobowiązuje się zbierać informacje o [[relikty-pradawnych-supercywilizacji|reliktach pradawnych supercywilizacji]], ostrzegając przed konkurencją. Zarządza prezentami Nira-Kana-I i tłumaczy jego ocenę potencjału państwa, w tym osiągniętą [[ranga-oddzialu|rangę F]]. Sprzedaje zgromadzone informacje, między innymi doświadczenia bojowe i raporty regionalne. Po przekroczeniu miliona łącznych przychodów przypomina, że wydatki są jeszcze większe; ma dopiero rozważyć sposoby zwiększania dochodów.
+}}
+
 {{menu gra=srw-y
 
 ## Ilustracje
