@@ -2,9 +2,8 @@
  * Testy podglądu ilustracji: obraz w treści ma być przyciskiem, a szkielet
  * witryny — zawierać okno, które wypełnia ekran po kliknięciu.
  *
- * Zachowanie okna (otwieranie, nawigacja, zamykanie) zależy od DOM, którego
- * testy w Node nie mają. Sprawdzamy więc kontrakt znaczników oraz czyste
- * funkcje licznika i nawigacji; resztę pokrywa przeglądarka.
+ * Sprawdzamy kontrakt znaczników, czyste funkcje licznika i nawigacji oraz
+ * obsługę zdarzeń na lekkich atrapach DOM (otwieranie, zamykanie i fokus).
  */
 
 import test from 'node:test';
@@ -81,15 +80,19 @@ test('podpięcie podglądu jest bezpieczne bez dokumentu i bez okna', () => {
   assert.equal(podepnijPodglad({ getElementById: () => null }), null);
 });
 
-test('klik ilustracji otwiera dialog, blokuje tło i oddaje fokus po zamknięciu', () => {
+for (const sposob of ['obraz', 'tło', 'margines', 'przycisk']) {
+test(`podgląd: ${sposob} zamyka dialog, czyści obraz i oddaje fokus`, () => {
   const zdarzenia = new Map();
   const klasy = new Set();
   const obraz = { removeAttribute(n) { if (n === 'src') delete this.src; } };
-  const zamknij = { addEventListener() {}, focus() { this.fokus = true; } };
+  const przyciskZdarzenia = new Map();
+  const scenaZdarzenia = new Map();
+  const scena = { addEventListener: (t, fn) => scenaZdarzenia.set(t, fn), removeEventListener() {} };
+  const zamknij = { addEventListener(t, fn) { przyciskZdarzenia.set(t, fn); }, focus() { this.fokus = true; } };
   const oknoZdarzenia = new Map();
   const okno = {
     open: false,
-    querySelector(s) { return s === '[data-obraz]' ? obraz : s === '[data-zamknij]' ? zamknij : null; },
+    querySelector(s) { return s === '[data-obraz]' ? obraz : s === '[data-zamknij]' ? zamknij : s === '[data-scena]' ? scena : null; },
     addEventListener(t, fn) { oknoZdarzenia.set(t, fn); },
     removeEventListener() {},
     showModal() { this.open = true; },
@@ -114,12 +117,23 @@ test('klik ilustracji otwiera dialog, blokuje tło i oddaje fokus po zamknięciu
   assert.equal(obraz.src, miniatura.currentSrc);
   assert.ok(klasy.has('podglad-otwarty'));
   assert.equal(zamknij.fokus, true);
-  okno.close();
+  // Kliknięcie innego elementu (np. strzałki lub jej ikony) nie zamyka okna.
+  const innyElement = {};
+  scenaZdarzenia.get('click')({ target: innyElement });
+  zdarzenia.get('click')({ target: innyElement });
+  assert.equal(okno.open, true);
+  if (sposob === 'przycisk') przyciskZdarzenia.get('click')();
+  else if (sposob === 'margines') scenaZdarzenia.get('click')({ target: scena });
+  else zdarzenia.get('click')({ target: sposob === 'obraz' ? obraz : okno });
+  assert.equal(okno.open, false);
   assert.equal(obraz.src, undefined);
   assert.equal(klasy.has('podglad-otwarty'), false);
   assert.equal(przycisk.fokus, true);
+  // Kolejny klik w zamknięty podgląd jest bezpieczny.
+  zdarzenia.get('click')({ target: obraz });
   odepnij();
 });
+}
 
 test('zamknięty dialog jest ukryty także bez natywnej obsługi', () => {
   const css = fs.readFileSync(path.join(ROOT, 'src/srw/style.css'), 'utf8');

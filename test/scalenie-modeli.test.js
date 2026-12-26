@@ -71,7 +71,7 @@ test('Dom jest jednym wpisem z parametrami Black Tri-Stars i Żołnierza Zeonu',
 });
 
 test('modele różniące się kolorem albo uzbrojeniem zostają osobnymi stronami', () => {
-  const osobne = ['gelgoog', 'gelgoog-char', 'zaku-ii-char',
+  const osobne = ['gelgoog', 'gelgoog-char', 'zaku-ii-char', 'redler', 'redler-viola',
     'bolt-robo-standard', 'bolt-robo-melee', 'bolt-robo-long-range', 'bolt-robo-anti-air',
     'kampfer-bazooka', 'kampfer-high-mobility'];
   for (const slug of osobne) {
@@ -82,7 +82,7 @@ test('modele różniące się kolorem albo uzbrojeniem zostają osobnymi stronam
 });
 
 test('każdy zestaw parametrów renderuje się jako tabelę z wierszami dostawy', () => {
-  for (const slug of ['dom', 'gurren-lagann']) {
+  for (const slug of ['dom', 'gurren-lagann', 'scopedog-rsc-chirico', 'scopedog-rsc-gregore']) {
     const strona = bySlug.get(slug);
     const { html } = renderMarkdown(strona.body);
     const zestawy = profile(strona);

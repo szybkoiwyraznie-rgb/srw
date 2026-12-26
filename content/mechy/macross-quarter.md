@@ -20,6 +20,8 @@ Na odprawie na [[stacja-mars|Stacji Mars]] kapitan zapowiada, że okręt razem z
 W [[srw-oe-ep4-szpony-invaderow|„Szponach Invaderów”]] okręt zostaje przy [[stacja-mars|Stacji Connect w sektorze Marsa]] jako jej osłona, gdy [[white-base|White Base]] ląduje na Marsie. Po operacji [[monica-lang|Monica]] przekazuje na mostek wiadomość o sukcesie, a [[jeffrey-wilder|Jeffrey]] uznaje, że flota może działać bez wspólnych ćwiczeń.
 
 W [[srw-oe-ep4-przybysz-z-innego-czasu|misji „Przybysz z innego czasu”]] Macross Quarter wyrusza na Mars, gdy White Base przechodzi przebudowę. Okręt nawiązuje łączność z drużyną Good Thunder i po walce zbiera jej pilotów na odprawę; z mostka [[mina-roshan|Mina Roshan]] i [[ram-hoa|Ram Hoa]] meldują o nieznanej jednostce oraz licznych źródłach ciepła.
+
+W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] jego załoga steruje zdalnie [[ark-ship|Ark Shipem]], a po wyjściu z warpu melduje sprawność łączności i kierowania ogniem. Quarter przechwytuje okręt [[grados|Gradosu]] próbujący opuścić atmosferę. W trakcie bitwy nadaje koncert [[sheryl-nome|Sheryl]], a po zwycięstwie koordynuje ratowanie ocalałych i dozór orbitalny.
 }}
 
 {{menu gra=srw-oe

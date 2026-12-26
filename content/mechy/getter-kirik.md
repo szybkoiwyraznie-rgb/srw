@@ -22,6 +22,8 @@ Getter Robo powstały z połączenia trzech Get Machine w kolejności Kirik, Kha
 Forma transformacji dostępna z [[getter-arc|Getter Arca]] i [[getter-khan|Getter Khana]] dzięki zdolności „Zm. Gettera”, pod głównymi sterami [[show-kamui|Show Kamuia]] ze wsparciem [[takuma-nagare|Takumy Nagare]] i [[baku-yamagishi|Baku Yamagishiego]]. Spośród trzech konfiguracji wyróżnia się największą mobilnością i ruchem oraz zdolnością „Getter Vision” dającą szansę pełnego uniku przy wysokim morale; w walce używa Getter Arm, a także przebijających bariery wroga ataków Getter Drill i Double Drill Storm.
 
 W [[srw-y-ep1-misja-3a-smok-z-polaczenia|„Smoku z połączenia”]] [[show-kamui|Kamui]] obejmuje tę formę na czas walki z kaiju w [[miasto-yagami|mieście Yagami]] i zapowiada, że pokaże [[takuma-nagare|Takumie]], jak walczy się szybciej niż dźwięk.
+
+Możliwa do przyjęcia z [[getter-arc|Getter Arca]] również w [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym zaufano”]], jako forma po transformacji z głównym pilotem [[show-kamui]]. Razem z [[getter-khan]] zachowuje odrębne parametry; nie jest osobnym wystawieniem obok Arca.
 }}
 
 {{zrodlo gra=wspolne

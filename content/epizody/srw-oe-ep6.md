@@ -1,0 +1,68 @@
+---
+typ: epizod
+slug: srw-oe-ep6
+tytul: "Epizod 6"
+gra: srw-oe
+numer: 6
+skrypt: episodes/srw-oe/ep006.md
+postacie: [adeu-waltham, alan-igor, albatro-null-eiji-asuka, asuma-shinohara, bright-noa, himari-yaegaki, isao-ota, kanuka-clancy, kiichi-goto, koji-kabuto, luca-angeloni, maria-shiratori, masaki-andoh, michael-blanc, mikiyasu-shinshi, mina-roshan, monica-lang, noa-izumi, ozma-lee, ram-hoa, ranka-lee, rei, sara-yuki, seishiro, sheryl-nome, shigeo-shiba, shinobu-fujiwara, alto-saotome, jeffrey-wilder, catherine-glass, bobby-margot, zolnierz-gradosu, oficer-gradosu, zolnierz-balarantu, gavlet-gablae, eledore-massis, kai-shiden, mirai-yashima, oficer-balarantu, fraw-bow, marker, oscar-dublin, shiro-amada, sergeant-keroro]
+mechy: [macross-quarter, vf-25f-messiah, bat-shu, braver, fatty, fatty-na-okrety, lotniskowiec-gradosu, white-base, b-fh-14-mysliwiec-dwuzadaniowy, fatty-ground, pancernik-kosmiczny-klasy-lesrion]
+pojecia: [uklad-frontier, planeta-vajr, vajra, stacja-connect-frontier, connect-force, ark-ship, brama-warp, eskadra-skull, grados, balarant, armored-trooper]
+serie: [ryu-knight, super-beast-machine-god-dancouga, blue-comet-spt-layzner, mobile-police-patlabor, mobile-suit-gundam-1979, super-robot-wars-original, mazinger-edition-z-the-impact, macross-frontier, matchless-raijin-oh, heavy-metal-l-gaim, mobile-suit-gundam-08th-ms-team, votoms, sgt-frog]
+pochodzenie: skrypt
+zrodla:
+  - https://en.wikipedia.org/wiki/List_of_Macross_Frontier_episodes
+tagi: [srw-oe, frontier, kosmos]
+utworzono: 2026-12-01
+---
+{{skrypt gra=srw-oe
+
+## Streszczenie
+
+Główne siły [[connect-force|Connect Force]] docierają przez [[brama-warp|bramę warp]] do [[uklad-frontier|układu Frontier]], nowego domu kolonistów [[macross-frontier|Macross Frontier]]. Zdalnie prowadzony z [[macross-quarter|Macrossa Quartera]] [[ark-ship|Ark Ship]] przechodzi z niewielkimi uszkodzeniami. Odprawę po przybyciu przerywa [[ozma-lee|Ozma Lee]], który prosi o zbadanie obcego sygnału wojskowego bez osłabiania obrony stolicy.
+
+[[ranka-lee|Ranka]] i [[sheryl-nome|Sheryl]] chcą zaśpiewać dla przybyłych żołnierzy i cywilów chroniących się w schronach. Gdy zwiad rozpoznaje SPT [[grados|Gradosu]], [[white-base|White Base]] schodzi w atmosferę, a Quarter i [[eskadra-skull|Eskadra Skull]] mają zamknąć drogę odwrotu na orbicie. [[albatro-null-eiji-asuka|Eiji]] bezskutecznie próbuje nakłonić gradosiańskiego żołnierza do poddania się.
+
+[[gavlet-gablae|Gavlet Gablae]] pojawia się z zadaniem zwiadowczym, grozi kolonizacją planety i wycofuje się po zakończeniu rozpoznania. Connect Force rozbija pozostałych przeciwników, po czym ratuje katapultowanych pilotów i pasażerów kapsuł. Na końcu walk orbitalnych White Base nadal prowadzi działania na powierzchni; nie wzywa wsparcia.
+
+W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] [[white-base|White Base]] wykrywa ukryty [[pancernik-kosmiczny-klasy-lesrion|pancernik Balarantu]] i odpiera zasadzkę małych [[armored-trooper|AT]]. Po zniszczeniu okrętu pozostałe cele zostają zniszczone lub się poddają. Bright przyjmuje propozycję [[mirai-yashima|Mirai]], by przekazać nadzór miejscowym, i czeka na wsparcie. Na stacji [[ranka-lee|Ranka]] i [[sheryl-nome|Sheryl]] dołączają do mobilnej floty: Connect sponsoruje ich trasę koncertów dobrej woli po innych wszechświatach.
+}}
+
+{{skrypt gra=srw-oe
+
+## Wątki fabularne
+
+| Motyw w epizodzie | Źródło | Odcinek w źródle | Różnice |
+|---|---|---|---|
+| Nowy dom floty na planecie Vajr | [[macross-frontier\|Macross Frontier]] | odc. 25 „The Sound Of You” | OE zaczyna po osiedleniu; zagrożeniem są przybysze z innych światów. |
+| Ark Ship, ryzyko warpu i podział obrony | [[srw-oe\|Super Robot Wars OE]] | n/d | Zdalne sterowanie z Quartera i sieć bram łączą różne światy. |
+| Koncert Sheryl i walcząca Eskadra Skull | [[macross-frontier\|Macross Frontier]] | odc. 7 „First Attack” | Zamiast ratowania Galaxy przed Vajrami — obrona planety przed siłami Gradosu i Balarantu. |
+| Odmowa kapitulacji przez żołnierza Gradosu | [[srw-oe\|Super Robot Wars OE]] | n/d | Eiji przeciwstawia wojskowemu obowiązkowi przekonanie, że większość Gradosjan nie chce wojny. |
+| Gablae na zwiadzie i spór o kolonizację | [[srw-oe\|Super Robot Wars OE]] | n/d | Pilot z L-Gaima styka się z obrońcami Frontier i Masakim; to skrzyżowanie historii. |
+| Ratowanie rozbitków po walce | [[srw-oe\|Super Robot Wars OE]] | n/d | Zwycięstwo na orbicie przechodzi w akcję ratunkową; działania White Base pozostają otwarte. |
+| Obrona osiedlonej planety Vajr | [[macross-frontier\|Macross Frontier]] | odc. 25 „The Sound Of You” | Po lądowaniu floty przychodzi nowe zagrożenie ze strony Balarantu i Gradosu. |
+| Małe AT przeciw White Base | [[srw-oe\|Super Robot Wars OE]] | n/d | Zasadzka w terenie łączy maszyny VOTOMS z okrętem i załogą Gundama. |
+| Śpiew towarzyszący walce | [[macross-frontier\|Macross Frontier]] | odc. 7 „First Attack” | Transmisja koncertu Ranki wspiera działania naziemne; nie jest to koncert pożegnalny Sheryl podczas ratowania Galaxy. |
+| Kapitulacja i przekazanie nadzoru miejscowym | [[srw-oe\|Super Robot Wars OE]] | n/d | Część przeciwników się poddaje; White Base czeka na miejscowe wsparcie, nie ogłasza odnalezienia wszystkich niedobitków. |
+| Ranka i Sheryl ruszają z Connect | [[srw-oe\|Super Robot Wars OE]] | n/d | Sponsoring i koncerty dobrej woli uzasadniają wspólną podróż do innych światów. |
+}}
+
+{{skrypt gra=srw-oe
+
+## Komentarz
+
+Frontier jest tu już domem, nie celem odległej wyprawy. Alto, Luca i Michael bronią miejsca, w którym osiedlili się po latach wędrówki, podczas gdy Gablae uważa ich za wcześniejszą falę kolonistów. Spór nie rozstrzyga się prostym porównaniem dat przybycia: obrońcy mówią o więzi z ludźmi i planetą, Gablae o prawie kolejnego zdobywcy.
+
+Rozmowa o piosenkach odróżnia oddziaływanie na konkretnego przeciwnika od podtrzymywania odwagi. Ozma zakłada, że przeciw ludziom śpiew jest zbędny; Luca wskazuje, że może wspierać obrońców niezależnie od tego, kto atakuje. Końcowa akcja ratunkowa dopełnia wcześniejsze wezwania do kapitulacji: pokonany pilot staje się człowiekiem do ocalenia, nie kolejnym celem.
+
+Podział zadań jest równie ważny jak zwycięstwo: lokalna obrona chroni stolicę, mobilna flota przechwytuje przeciwnika, a White Base schodzi na powierzchnię. Rozbicie sił orbitalnych nie zamyka całej operacji. Dopiero działania White Base rozbijają wykryte siły na powierzchni, a rząd Frontier ma przejąć nadzór nad terenem. Przejście od bitwy do trasy koncertowej rozszerza współpracę z kolonistami: Connect staje się także sponsorem i organizatorem kontaktu z nową publicznością.
+}}
+
+{{zrodlo gra=wspolne
+
+## Nawiązania
+
+Wydarzenia z tej sceny — zamieszkanie kolonistów na ojczystej planecie Vajr — nawiązują do finału, **odcinka 25 „The Sound Of You” („Anata no Oto”)** serialu *Macross Frontier*. Finał kończy się lądowaniem floty na planecie Vajr. OE zaczyna już od osiedlonej społeczności, a nie od powtórzenia walk prowadzących do tego lądowania. Nowa inwazja Gradosu i sieć bram Connect należą do historii łączącej światy gry ([Wikipedia, lista odcinków *Macross Frontier*, odc. 25](https://en.wikipedia.org/wiki/List_of_Macross_Frontier_episodes); sprawdzono 2026-12-01).
+
+Połączenie koncertu Sheryl z walką Macrossa Quartera i Eskadry Skull przypomina **odcinek 7 „First Attack”**. W serialu koncert pożegnalny trwa podczas akcji ratowania jednostek Macross Galaxy przed Vajrami; tutaj po osiedleniu na planecie transmitowany występ wspiera obrońców walczących z Gradosem i Balarantem. To powrót motywu walki przy śpiewie, nie ta sama operacja ani koncert pożegnalny ([Wikipedia, lista odcinków *Macross Frontier*, odc. 7](https://en.wikipedia.org/wiki/List_of_Macross_Frontier_episodes); sprawdzono 2026-12-01).
+}}

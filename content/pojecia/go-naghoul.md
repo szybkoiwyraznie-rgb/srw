@@ -12,7 +12,7 @@ utworzono: 2026-11-27
 ---
 {{skrypt gra=srw-oe
 
-Go-Naghoul to podróbka GoShoguna od [[docougar|Dokugi]], którą załoda [[goshogun-robo|GoShoguna]] zna ze swojego świata. W [[srw-oe-ep4-przybysz-z-innego-czasu|misji „Przybysz z innego czasu”]] [[remy-shimada|Remy]] na widok [[dark-go-saurer|Dark Go-Saurera]] mówi, że maszyna „pachnie jak Go-Naghoul, podróbka od Docougaru” — dla Good Thunder kopie znanych robotów to stary chwyt dawnego wroga.
+Go-Naghoul to podróbka GoShoguna od [[docougar|Dokugi]], którą załoga [[goshogun-robo|GoShoguna]] zna ze swojego świata. W [[srw-oe-ep4-przybysz-z-innego-czasu|misji „Przybysz z innego czasu”]] [[remy-shimada|Remy]] na widok [[dark-go-saurer|Dark Go-Saurera]] mówi, że maszyna „pachnie jak Go-Naghoul, podróbka od Docougaru” — dla Good Thunder kopie znanych robotów to stary chwyt dawnego wroga.
 }}
 
 {{zrodlo gra=wspolne

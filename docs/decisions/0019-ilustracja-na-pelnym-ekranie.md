@@ -22,7 +22,7 @@ sposób jego wyświetlania nie zmienia zasad przypisywania ani poziomów wiarygo
 2. **Kliknięcie otwiera modalne okno podglądu.** Okno to natywny `<dialog>` w trybie
    `showModal()`, który wypełnia całe okno przeglądarki (`100vw × 100dvh`), a obraz mieści się
    w nim przez `object-fit: contain`. Podpis pochodzi z tekstu alternatywnego obrazu.
-   Zamknięcie: przycisk, klawisz Esc, kliknięcie tła lub marginesu wokół ilustracji;
+   Zamknięcie: przycisk, klawisz Esc, kliknięcie samej ilustracji, tła lub marginesu wokół niej;
    fokus wraca do miniatury.
 3. **Wiele ilustracji to jedna galeria.** Na stronie z kilkoma obrazami okno pokazuje licznik
    „n z m” i strzałki; klawisze ← i → przełączają ilustracje z zawijaniem. Kolejność wynika

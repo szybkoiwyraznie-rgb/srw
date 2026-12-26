@@ -570,3 +570,23 @@ Zasady:
 - **Fakt podany tylko w nazwie pliku albo w manifeście nie jest jeszcze faktem strony.**
   Nazwisko „Lamperouge” było w kluczu ilustracji i w uzasadnieniu manifestu, a na stronie
   Leloucha tylko półsłówkiem — treść strony podaje je wprost, z cytowaniem.
+
+
+## L39 — Kolejna minuta poprzedniego wpisu nie jest zegarem
+
+Przy naprawie dat po rozmowach SRW Y 2-1a okazało się, że agent kopiował datę
+1 grudnia i zwiększał minutę mimo commitów z kolejnych tygodni. Audyt 219 wpisów
+obejmujący oryginalne historie PR sprzed squashów wykazał 202 różnice między
+nagłówkami a minutą pierwszego zapisu. Podstawa korekt:
+`docs/audits/daty-co-nowego.json`, zasady: ADR 0048.
+
+- Datę nowego wpisu odczytaj z zegara w `Europe/Warsaw`; nie z poprzedniego
+  nagłówka, kontekstu rozmowy ani daty materiału fabularnego.
+- Po pierwszym commicie uzgodnij nagłówek z jego czasem. Poprawka daty nie
+  przesuwa daty dodania wpisu; nie zmieniaj historii Git.
+- Blame squasha pokazuje zwykle datę scalenia całej sesji. W razie potrzeby
+  odczytaj oryginalne `refs/pull/<numer>/head` i znajdź pierwszy zapis wpisu.
+- Wspólna minuta dwóch wpisów jest dozwolona. Nie twórz fikcyjnych minut,
+  żeby utrzymać unikatowe nagłówki. Zmiana strefy może zmienić także dzień.
+- Data zapisu w Git nie jest datą rozegrania ani wdrożenia Pages. Jeśli
+  potrzebujesz jednej z tych dat, sprawdź właściwy dowód albo zaznacz niepewność.

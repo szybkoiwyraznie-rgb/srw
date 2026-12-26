@@ -9,7 +9,7 @@ import { wpisyCoNowego } from './data.js';
 import { nazwaMiesiaca, stanPusty } from './render.js';
 
 function listaDziennikaGrupy(wpisy) {
-  return `<ul class="dziennik">${wpisy.map(wpisHtml).join('')}</ul>`;
+  return `<ul class="dziennik" aria-label="Wpisy według daty zapisu, czas Warszawy">${wpisy.map(wpisHtml).join('')}</ul>`;
 }
 
 function wpisHtml(w) {
@@ -49,7 +49,7 @@ export function renderCoNowego() {
 <div class="naglowek-strony">
   <a class="okruszek" href="#/">Baza</a>
   <h1>Co nowego</h1>
-  <p class="podtytul">${wpisy.length} ${wpisy.length === 1 ? 'wpis' : 'wpisów'} w dzienniku zmian</p>
+  <p class="podtytul">${wpisy.length} ${wpisy.length === 1 ? 'wpis' : 'wpisów'} w dzienniku zmian · daty zapisu wpisów, czas Warszawy</p>
 </div>
 ${miesiace.map((m) => `
   <section class="blok">

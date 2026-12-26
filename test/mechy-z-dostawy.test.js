@@ -5,8 +5,8 @@
  * dostawa znała wyłącznie trzy konkretne wersje (Char, bazooka, karabin
  * maszynowy). Takiej strony nie było w żadnym materiale i nie miała ilustracji,
  * więc została usunięta. Test pilnuje, żeby podobna „rodzina” nie wróciła:
- * parametrami każdej jednostki musi być rekord z archiwum dostaw albo profil
- * menu.
+ * jednostka musi mieć rekord z archiwum dostaw, profil menu albo rzeczywistą
+ * dostawę ilustracyjną (ADR 0017). Ilustracja nie jest źródłem parametrów.
  */
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -16,12 +16,19 @@ import { wczytajStrony } from '../tools/content-loader.mjs';
 const pages = wczytajStrony();
 const mechy = pages.filter((p) => p.typ === 'mech');
 
-test('każdy mech ma parametry z dostawy albo z menu gry', () => {
+test('każdy mech ma profil z dostawy/menu albo potwierdzoną dostawę ilustracyjną', () => {
+  const manifest = JSON.parse(fs.readFileSync('media/ilustracje.json', 'utf8'));
   const problemy = [];
   for (const mech of mechy.filter((m) => (m.gry ?? []).includes('srw-oe'))) {
     const wpis = mech.w_gre?.['srw-oe'];
     if (!wpis) {
-      problemy.push(`${mech.slug}: brak wpisu w_gre.srw-oe`);
+      // ADR 0017: dostarczony obraz wystarcza do utworzenia mecha, nie do
+      // wymyślenia jego profilu. Wymagamy rzeczywistych kluczy i galerii menu.
+      const files = manifest.encje[mech.slug] ?? [];
+      const gallery = /\{\{menu gra=srw-oe\n\n## Ilustracje\n([\s\S]*?)\n\}\}/.exec(mech.body)?.[1] ?? '';
+      if (files.length && files.every(file => !file.includes('/') &&
+        gallery.includes(`${manifest.baseUrl}/${encodeURIComponent(file)}`))) continue;
+      problemy.push(`${mech.slug}: brak wpisu w_gre.srw-oe i dostawy ilustracyjnej`);
       continue;
     }
     let dane;

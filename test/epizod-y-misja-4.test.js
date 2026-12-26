@@ -177,7 +177,12 @@ test('Misja 1-4: dostawa ilustracji (2026-11-23) przypisuje cztery pliki jednost
     'rain-mikamura': ['characters/Rain Mikamura.png'],
   };
   for (const [slug, pliki] of Object.entries(oczekiwane)) {
-    assert.deepEqual(manifest.encje[slug], pliki, `${slug}: manifest`);
+    // Kolejna dostawa OE dodaje media do wspólnej encji, nie zastępuje galerii Y.
+    const pozniejszeOE = {
+      'burning-gundam': ['God Gundam.png', 'God Gundam 2.png'],
+      'domon-kasshu': ['characters/Domon (OE).png'],
+    };
+    assert.deepEqual(manifest.encje[slug], [...pliki, ...(pozniejszeOE[slug] ?? [])], `${slug}: manifest`);
     const body = bySlug.get(slug).body;
     assert.match(body, /\{\{menu gra=srw-y\n\n## Ilustracje/, `${slug}: galeria srw-y`);
     for (const plik of pliki) {

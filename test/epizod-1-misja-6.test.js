@@ -169,14 +169,14 @@ test('Sanders, Karen i Michel zachowują pierwszą umiejętność i dostają dru
   }
 });
 
-test('epizod i najnowszy wpis Co nowego opisują misję oraz jej skutki', () => {
+test('epizod i wpis Co nowego opisują misję oraz jej skutki', () => {
   assert.ok(epizod.body.includes('[[srw-oe-ep1-ratuj-transportowiec-medea|Misja 6: Ratuj transportowiec Medea]]'));
   assert.match(epizod.body, /Medea melduje zabezpieczony kurs/);
   assert.match(epizod.body, /nie wiozła części zamiennych/);
   assert.match(epizod.body, /Ratunek klucza Medei i lot do Jaburo/);
   assert.match(scena.body, /nie przenoszą konkretnego odcinka/);
   const changelog = fs.readFileSync('content/co-nowego.md', 'utf8');
-  const wpis = changelog.split(/^## /m).find((entry) => entry.startsWith('2026-10-24 20:55'));
+  const wpis = changelog.split(/^## /m).find((entry) => entry.includes('[[srw-oe-ep1-ratuj-transportowiec-medea|„Ratuj transportowiec Medea”]]'));
   assert.ok(wpis, 'wpis misji 1-6 pozostaje w dzienniku');
   assert.ok(wpis.includes('srw-oe-ep1-ratuj-transportowiec-medea'));
   assert.ok(wpis.includes('**Blok**'));

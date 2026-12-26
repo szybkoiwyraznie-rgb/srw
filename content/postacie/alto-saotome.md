@@ -17,6 +17,10 @@ Dowódca [[eskadra-skull|Eskadry Skull]], prowadzi [[vf-25f-messiah|VF-25F Messi
 Po walce nie rusza w pościg za [[gosterro|Gosterrem]], bo nie zna sił wroga — czym ściąga na siebie docinki Michaela, że wciąż traktuje dowódcę jak żółtodzioba. Na odprawie potwierdza, że Eskadra Skull została przydzielona do [[connect-force|Connect Force]].
 
 W [[srw-oe-ep4-szpony-invaderow|scenie „Szpony Invaderów”]] Alto przypomina, że jego eskadra przeżyła walki z Vajrą i Zentradi, i nie zamierza przegrać z [[invaderzy|Invaderami]] na Marsie.
+
+W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] wraca do [[uklad-frontier|Frontier]] i wskazuje [[planeta-vajr|planetę Vajr]] jako nowy dom floty. [[ozma-lee|Ozma]] jest jego dawnym dowódcą. Alto wyrusza na czele Eskadry Skull, chce bronić [[ranka-lee|Ranki]] i [[sheryl-nome|Sheryl]] oraz sprzeciwia się groźbom kolonizacji [[gavlet-gablae|Gablae'a]].
+
+Po [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] jest zaskoczony dołączeniem [[sheryl-nome|Sheryl]] i [[ranka-lee|Ranki]] do floty. Sprawdza tę decyzję u [[seishiro|Seishira]], a potem protestuje przeciw kolejnemu narażaniu się piosenkarek. Ostatecznie ustępuje wobec ich determinacji.
 }}
 
 {{menu gra=srw-oe

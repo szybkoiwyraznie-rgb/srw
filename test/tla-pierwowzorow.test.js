@@ -340,7 +340,9 @@ test('pozostała obsada wsparcia Eldrana, Generał Takeda i nazwane encje SRW Y 
     const page = bySlug.get(slug);
     assert.ok(page, `${slug}: strona istnieje`);
     assert.ok(Array.isArray(page.zrodla) && page.zrodla.length >= 1, `${slug}: zrodla`);
-    const blok = page.body.match(/^\{\{zrodlo gra=wspolne\n([\s\S]*?)^\}\}$/m);
+    // Tło późniejszej linii filmowej Suzaku należy do Y, nie do jego wersji OE.
+    const zakres = slug === 'suzaku-kururugi' ? 'srw-y' : 'wspolne';
+    const blok = page.body.match(new RegExp(`^\\{\\{zrodlo gra=${zakres}\\n([\\s\\S]*?)^\\}\\}$`, 'm'));
     assert.ok(blok, `${slug}: blok zrodlo`);
     // Data sprawdzenia ma istnieć, a nie być równa dacie pisania testu (L20).
     assert.match(blok[1], /sprawdzono 2026-\d{2}-\d{2}/, `${slug}: data sprawdzenia`);

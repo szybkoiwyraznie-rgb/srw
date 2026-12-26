@@ -26,6 +26,8 @@ W [[srw-oe-ep2-czarny-labor|zasadzce na poligonie]] SI sterująca kieruje bezza�
 W [[srw-oe-ep3-zielony-najezdzca|incydencie na kolonii]] bezzałogowe Brockeny w dwóch wariantach walczą wśród Laborów wprawionych w szał przez rezonans Keroro.
 
 W [[srw-oe-ep2-klasa-obrony-leci-w-kosmos|scenie „Klasa Obrony leci w kosmos”]] SI sterująca kieruje Brockenami w trzech wariantach: [[brocken|Melee]], [[brocken-dzialko-automatyczne|z działkiem automatycznym]] i [[brocken-cannon|Cannon]].
+
+W [[srw-oe-ep5-zrodla-ambicji|buncie na Odonie]] automatyczna obrona [[turret|wieżyczek]] zostaje uruchomiona przez [[inge-riemann|Riemanna]]. Nie rozróżnia stron i ostrzeliwuje wszystkich żołnierzy; wieżyczki działają bez ludzi w kabinach.
 }}
 
 {{menu gra=srw-oe

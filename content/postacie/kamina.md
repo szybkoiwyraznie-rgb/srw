@@ -19,6 +19,8 @@ Założyciel i przywódca [[gurren-team|drużyny Gurren]], współpilotujący [[
 Na powierzchni, skonfrontowany z wielkim miastem wokół [[akademia-hinobori|Akademii Hinobori]], z zapałem ogląda nieznany sobie świat i prosi, by ktoś pokazał mu okolicę; gdy [[yoko|Yoko]] wyjaśnia z [[seishiro|Seishirem]] warunki pobytu, [[seishiro|Seishiro]] proponuje, by przybysze pozostali na razie z drużynami Eldrana pod opieką [[connect-force|Connect]].
 
 W [[srw-oe-ep2-klasa-obrony-leci-w-kosmos|„Klasie Obrony leci w kosmos”]] Kamina zgłasza [[gurren-lagann|Gurren Laganna]] do wyprawy [[connect-force|Connect Force]]. Dołącza do niej także [[klasa-obrony-ziemi|Klasa Obrony Ziemi]], a [[saurersi|Saurersi]] pozostają bronić Ziemi.
+
+Przed skokiem w [[srw-oe-ep5-brama-warp|„Bramie warp”]] Kamina cieszy się na podróż jeszcze dalej w kosmos i zalicza całe [[connect-force|Connect Force]] do własnego Dai-Gurren Teamu, mimo sprostowania [[seishiro|Seishira]]. Gdy wraca [[viral|Viral]] na czele [[mucus|Mucus]], natychmiast wdaje się z nim w dawny spór. Viral żąda odzyskania swojego hełmu, a Kamina odpowiada przechwałkami i dodaje odwagi lekceważonemu [[simon|Simonowi]]. Kiedy przeciwnik kieruje się ku [[ark-ship|Ark Shipowi]], Kamina chce ruszyć za nim; po zgodzie [[bright-noa|Brighta]] zabiera załogę [[gurren-lagann|Gurren Laganna]] w pościg u boku [[exart|Exarta]].
 }}
 
 {{zrodlo gra=wspolne

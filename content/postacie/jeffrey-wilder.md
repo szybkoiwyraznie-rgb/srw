@@ -19,6 +19,8 @@ Kapitan [[macross-quarter|Macross Quartera]] i dowódca floty Frontier. W [[srw-
 Na odprawie na [[stacja-mars|Stacji Mars]] zapowiada, że Macross Quarter i Eskadra Skull będą odtąd działać w ramach Connect Force i razem z [[white-base|White Base]] utworzą jedną flotę. [[suol|Szef Suol]] przypomina, że kapitan pomagał Connect już przy budowie bramy warp w układzie Frontier.
 
 W [[srw-oe-ep4-szpony-invaderow|scenie „Szpony Invaderów”]] proponuje podział sił — desant [[white-base|White Base]] na Marsa i osłonę [[stacja-mars|Stacji Connect w sektorze Marsa]] przez [[macross-quarter|Macross Quarter]] — a po operacji przyznaje na mostku, że [[connect-force|Connect Force]] okazał się bardziej zaprawiony w boju, niż sądził, i że flota może działać bez wspólnych ćwiczeń.
+
+Po [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] uznaje podróż do Układu Słonecznego za owocną. Przyjmuje prośbę [[ozma-lee|Ozmy]] o rozpoznanie, dzieli flotę z [[bright-noa|Brightem]] i przechwytuje wroga na orbicie. Zakłada, że walki nad stolicą mogą być dywersją. Po zwycięstwie utrzymuje dozór, wysyła zwiad i kieruje siły do ratowania rozbitków.
 }}
 
 {{zrodlo gra=wspolne

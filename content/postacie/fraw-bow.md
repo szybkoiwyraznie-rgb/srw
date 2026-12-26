@@ -19,6 +19,8 @@ Członkini załogi [[white-base|White Base]]. Łączy się z [[amuro-ray|Amurem]
 Po walce z [[black-tri-stars|Black Tri-Stars]] przynosi [[amuro-ray|Amurowi]] i [[hayato-kobayashi|Hayato]] jedzenie do hangaru i wysyła ich pod prysznic, zanim wrócą do przeglądu maszyn. Po przechwyceniu [[h-bomb-missile|pocisku termojądrowego]] z ulgą mówi Amurowi, że mu się udało.
 
 W [[srw-oe-ep2-w-poscigu-za-zanzibarem|ostatniej misji epizodu]] odczytuje na mostku depeszę z [[zanzibar|Zanzibara]]: przeprosiny [[char-aznable|Chara]] za nietakt podwładnego i zapowiedź opuszczenia pola walki.
+
+W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] przekazuje na mostek [[white-base|White Base]] meldunki o odparciu SPT nad stolicą i zwycięstwie Quartera na orbicie. Włącza transmisję koncertu [[ranka-lee|Ranki]] podczas walki naziemnej.
 }}
 
 {{zrodlo gra=wspolne

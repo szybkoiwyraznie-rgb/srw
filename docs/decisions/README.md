@@ -60,3 +60,4 @@ Zasady:
 | [0045](0045-jeden-model-dwaj-piloci.md) | Ten sam model, dwaj piloci: jedna strona z dwoma zestawami parametrów |
 | [0046](0046-seria-w-grze.md) | Różna seria tej samej encji w różnych grach (`seria_w_grze`) |
 | [0047](0047-pseudonim-w-grze.md) | Pseudonim zależny od gry (`pseudonim_w_grze`) i Zero bez własnej strony |
+| [0048](0048-daty-dziennika-z-historii-git.md) | Daty „Co nowego” z pierwszego zapisu w Git, czas Warszawy, bez utożsamiania z publikacją |

@@ -22,6 +22,8 @@ Uczeń pierwszej klasy publicznego liceum Fujiyokidai. Łagodny, ma wielu przyja
 W [[srw-y-ep1-misja-2a-przebudzenie-niebianskiego-demona|misji „Przebudzenie niebiańskiego demona”]] słucha na placu [[miasto-yagami|miasta Yagami]] wystąpienia [[echika-y-franburnett|Echiki]] u boku [[matka-yomogiego|matki]], zdziwiony spokojem mieszkańców, a później pod sklepem Yuri Mart, w którym dorabia, wskazuje [[takuma-nagare|Takumie Nagare]] przecenione onigiri tuż przed wybuchem wywołanym przez [[insector|Insectorów]] poza kopułą.
 
 W [[srw-y-ep1-misja-3a-smok-z-polaczenia|„Smoku z połączenia”]] czeka na [[yume-minami|Yume]] przy śluzie Shidenotaosa. Po walce to on próbuje odwieść Gaumę od żądania przeprosin: sprawa kaiju wydaje mu się pilniejsza.
+
+W [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym zaufano”]] próbuje zrozumieć warunki uznania A. Adventu przez Nową Ligę Narodów, podsuwa wykorzystanie nadmiaru energii i rozpoznaje Nambara Connection. W walce przypomina, że przypłynęli sprzedawać energię, a w hangarze z Yume zauważa, że Akira, choć ich rówieśnik, jest zupełnie inny.
 }}
 
 {{zrodlo gra=wspolne

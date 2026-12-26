@@ -27,6 +27,20 @@ W [[srw-oe-ep2-ryk-dziczy|„Ryku dziczy”]] piloci ćwiczą na stacji razem z 
 W [[srw-oe-ep2-szturm-apsalusa|„Szturmie Apsalusa”]] wychodzi na jaw, że [[earth-federation|Federacja]] zamierza przekazać Connect Force więcej sił: [[general-revil|generał Revil]] wyznacza [[white-base|White Base]] zadanie przynęty, po którym okręt ma po zgubieniu pościgu połączyć się z formacją.
 
 W [[srw-oe-ep2-w-poscigu-za-zanzibarem|„W pościgu za Zanzibarem”]] zapowiedź staje się faktem. [[seishiro|Seishiro]] przerywa walkę wezwaniem do zawieszenia ognia i bierze [[white-base|White Base]] pod jurysdykcję formacji, a [[char-aznable|Char]] uznaje to i wycofuje swoje jednostki. Zaraz potem okazuje się, jak kruche jest to umocowanie: [[tokwan|Tokwan]] startuje [[bigro|Bigro]] mimo rozejmu, odpowiadając, że prywatna firma nie będzie rządzić na polu bitwy. Od tej pory do Connect Force należy też [[13-samodzielny-oddzial|13. Samodzielny Oddział]], a zadaniem formacji są zagrożenia dla całej ludzkości, zaczynając od okolic Ziemi.
+
+Przed [[srw-oe-ep5-brama-warp|skokiem do układu Frontier]] Connect współpracuje z flotą Macross Frontier przy budowie i obronie [[brama-warp|bramy między Marsem a układem Frontier]]. [[suol|Suol]] ujawnia sojusznikom największą tajemnicę organizacji: żywy [[vasage|Vasage]] pomaga przygotowywać warp, ograniczając czas obliczeń i zużycie energii. [[seishiro|Seishiro]] znał już tego sprzymierzeńca, ale dla [[himari-yaegaki|Himari]] jego istnienie jest nowością.
+
+Nazywanie całej formacji Dai-Gurren Teamem jest pomysłem [[kamina|Kaminy]], nie zmianą jej nazwy — Seishiro przypomina mu, że należy do Connect Force. Atak [[mucus|Mucus]] pod wodzą [[viral|Virala]] wymusza rozdzielenie zadań: [[macross-quarter|Macross Quarter]] chroni bramę i [[ark-ship|Ark Ship]], a oddział [[white-base|White Base]] broni [[stacja-mars|stacji marsjańskiej]]. Kiedy Viral rusza ku statkowi, [[exart|Exart]] i [[gurren-lagann|Gurren Lagann]] podejmują pościg za zgodą [[bright-noa|Brighta]].
+
+W [[srw-oe-ep5-viral-zwierzoczlowiek|kolejnej walce o bramę]] pakt z [[sily-kolonii|siłami kolonii]] sprowadza na pomoc [[gundam-exia|Exię]] [[setsuna-f-seiei|Setsuny]]. Ocalenie infrastruktury wymaga jednak wyładowania [[vasage|Vasage]], po którym sprzymierzeniec zasypia, a termin podróży przesuwa się o kilka dni. Federacja i siły kolonii przysyłają w tym czasie obrońców bramy; Exia obejmuje obronę ziemskiego oddziału Connect, nie dołączając bezpośrednio do sił wyprawy. Przed wymarszem [[suol|Suol]] zachęca członków formacji do poznawania nowych ludzi i światów, a [[yoko|Yoko]] oficjalnie obejmuje opiekę nad [[klasa-obrony-ziemi|Klasą Obrony Ziemi]].
+
+W czasie [[srw-oe-ep5-bialy-rycerz|przybycia Suzaku na Zi]] Connect próbuje nawiązać kontakt z [[republika-helic|Republiką Helic]]. Równocześnie inni, nieujawnieni obcy potajemnie kontaktują się z [[imperium-guylos|Imperium Guylos]]. Nie oznacza to jeszcze spotkania Suzaku z organizacją ani zawarcia sojuszu z którymkolwiek państwem.
+
+W [[srw-oe-ep5-groza-komorek-dg|wyprawie przeciw Komórkom DG]] Connect jest wspólnym zleceniodawcą [[domon-kasshu|Domona]] i przewoźnika [[bouleuse-gotho|Gotho]]. Obaj zachowują niezależność w doborze pracy. Organizacja zapewnia Gotho dodatek za niebezpieczeństwo, a Domon osobno zamawia u niego informacje spoza zasięgu jej siatki kontaktów.
+
+W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] główne siły docierają do [[uklad-frontier|Frontier]]. Jeffrey opisuje formację jako mobilny zespół wysyłany prosto w strefy walk, podczas gdy stała osłona bram pozostaje zadaniem miejscowych sojuszników. Pierwszą operacją po przybyciu jest obrona planety kolonistów i ratowanie rozbitków po walce orbitalnej.
+
+Po [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] do mobilnej floty dołączają [[ranka-lee|Ranka]] i [[sheryl-nome|Sheryl]]. Connect sponsoruje ich trasę koncertową po zewnętrznych wszechświatach, łącząc koncerty dobrej woli ze wsparciem walczących. Jednocześnie dowództwo White Base uzgadnia z rządem Frontier przejęcie nadzoru nad rejonem bitwy.
 }}
 
 {{zrodlo gra=srw-oe

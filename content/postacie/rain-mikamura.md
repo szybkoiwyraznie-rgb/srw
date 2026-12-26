@@ -20,6 +20,8 @@ Przyjaciółka [[domon-kasshu|Domona Kasshu]] z dzieciństwa, członkini ekipy G
 Towarzyszka [[domon-kasshu|Domona Kasshu]], lekarka, mechaniczka i pilotka [[rising-gundam|Rising Gundama]]. W [[srw-y-ep1-misja-4-drzwi-staja-otworem|misji „Drzwi stają otworem”]] włącza się razem z Domonem w obronę [[a-advent|A. Adventu]] i Tokio przed siłami [[val-x|VAL-X]]. W trakcie starcia uprzedza sojuszników, że jej Rising Gundam ma na pokładzie układ naprawczy pozwalający na doraźne łatanie uszkodzonych maszyn, a po cichu martwi się o rozterki Domona po utracie mistrza i zawieszeniu [[gundam-fight|Gundam Fight]].
 
 W sali odpraw po bitwie wyjaśnia [[echika-y-franburnett|Echice]], że oboje z Domonem przybyli na zlecenie rządu pragnącego przejąć okręt, ale mają poważne wątpliwości co do metod władz — dlatego wolą zostać na A. Advent i zyskać dla niego czas. Po nadzwyczajnym oświadczeniu [[ade-stradio|Ade Stradio]] o rozwiązaniu [[nowa-federacja-ziemska|Nowej Federacji Ziemskiej]] przewiduje, że kraje wcielone dawniej do [[swiete-imperium-britannii|Świętego Imperium Britannii]] będą chciały odzyskać autonomię, a także tłumaczy załodze, że wybrana przez Echikę nazwa [[yz-next|Yz-Next]] nawiązuje do angielskiego słowa „wise” (mądrość).
+
+W [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym zaufano”]] rozmawia o uspokojeniu sytuacji w mieście i pozostaniu Domona przy A. Advencie. W walce porównuje zamiar wyniszczenia ludzkości przez Yoma do Dark Gundama, a po niej spodziewa się napływu zleceń ochronnych i energetycznych.
 }}
 
 {{zrodlo gra=wspolne

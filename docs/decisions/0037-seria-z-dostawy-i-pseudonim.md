@@ -131,3 +131,32 @@ być pytaniami otwartymi:
   mimo banera o brakujących przypisach. Skład potwierdza sama dostawa, pary — artykuł.
 - **Wyjątek tagu dla Eldrana zostaje** (pkt 6): strona `eldran` jest jedyną zwolnioną z tagu
   świata własnej serii, bo ten tag jest jej slugiem.
+
+## Zastosowanie 2026-12-01 — żołnierze Mrocznego Smoka w OE 5-8
+
+`Żołnierz Mrocznego Smoka` jest rozpoznaną w dialogu zbiorczą postacią: ta sama
+etykieta `Żołnierz Smoka` obejmuje podkomendnych Galdena i piratów, nie jedną osobę
+zmieniającą stronę. Sekcja pilotów nie podaje serii tej postaci; profile jednostek
+mają serię **Ryu Knight**. Zachowujemy te odrębne przypisania, bez dopisywania serii
+postaci z wiedzy ogólnej. Tytuł jednostki pieszej to `Żołnierz Smoka`, zgodnie z
+pierwszą częścią nagłówka jej profilu; pełny nagłówek pozostaje w `w_gre`.
+
+Żołnierz służy jako załoga okrętu eskorty. Natomiast jednostki `Żołnierz Mrocznego
+Smoka` i `Żołnierz Mrocznego Smoka/Lot` są samymi wielkimi wojownikami, nie ich
+pilotowanymi pojazdami (źródło rozróżniające Helldragon Soldiers i Dooms otwarto
+przy tej dostawie). Obie mają `piloci: []` oraz pełny rekord bojowy żołnierza w
+parametrach. Strona mówcy ma tę samą tabelę i powiązanie z okrętem, bez fikcyjnej
+relacji „pilot we własnym ciele”. To zastosowanie pkt 7 do bojowej postaci istoty,
+nie zwolnienie rzeczywistych załóg z audytu. Audyt rozpoznaje dokładnie parę
+`Żołnierz Mrocznego Smoka/Lot` → `Żołnierz Mrocznego Smoka`; nie usuwa ogólnie
+sufiksów form ani nie wnioskuje o braku pilota innych jednostek. Regresje chronią
+zarówno tę parę, jak i rzeczywistą załogę okrętu oraz obie formy Steru z Galdenem.
+
+### Korekta tożsamości przy ilustracjach OE 5-8 (2026-12-01)
+
+Właściciel rozstrzygnął, że dawniej nazywany tutaj `/Lot` odpowiada osobnej
+jednostce **Żołnierz Smoka Gun** (`zolnierz-smoka-gun`), nie trzeciemu wariantowi
+obok wersji z mieczem i Gun. Pełny profil z sufiksem `/Lot` zostaje zachowany
+jako nazwa źródłowa; szczegóły korekty pięciu jednostek w ADR 0045. Zasady serii
+postaci i bojowych jednostek, osobnej załogi okrętu i pustego `piloci` dla
+samych istot nie zmieniają się. Audyt nadal czyta oryginalne nazwy z dostawy.

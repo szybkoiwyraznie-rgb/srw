@@ -263,8 +263,8 @@ test('epizod i wpis Co nowego opisują misję 7 oraz nowe dane', () => {
   assert.match(epizod.body, /przyczyna serii szalejących Laborów pozostaje nieznana/);
   assert.match(epizod.body, /Wspólna obrona placu budowy/);
   const changelog = fs.readFileSync('content/co-nowego.md', 'utf8');
-  const wpis = changelog.split(/^## /m).slice(1).find((entry) => entry.startsWith('2026-10-24 21:26'));
-  assert.ok(wpis, 'wpis z 2026-10-24 21:26 o misji 7');
+  const wpis = changelog.split(/^## /m).slice(1).find((entry) => entry.includes('[[srw-oe-ep1-szalejacy-labor-powraca|„Szalejący Labor powraca”]]'));
+  assert.ok(wpis, 'wpis o misji 7 pozostaje po korekcie daty');
   assert.ok(wpis.includes('srw-oe-ep1-szalejacy-labor-powraca'));
   assert.ok(wpis.includes('god-raijin-oh'));
   assert.ok(wpis.includes('badrinath-harchand'));

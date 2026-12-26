@@ -34,6 +34,12 @@ import {
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const strony = wczytajStrony({ root: ROOT });
 const postacie = strony.filter((s) => s.typ === 'postac');
+// Jednostka bez osobnego pilota może sama zabrać głos (Vasage w 5-2).
+// Musi mieć istniejącą stronę mecha we właściwej grze i puste pole piloci.
+const jednostkiMowiace = (etykieta, gra) => strony.filter((p) =>
+  p.typ === 'mech' && (p.gry ?? []).includes(gra)
+  && (p.piloci ?? []).length === 0 && normalizujNazwe(p.tytul) === normalizujNazwe(etykieta));
+
 const epizody = strony.filter((s) => s.typ === 'epizod');
 
 /** Głosy bez imienia: nie są postaciami i nie mają stron (ADR 0013). */
@@ -149,7 +155,7 @@ test('załoga z listy jednostek misji jest załogą strony — pilot główny i 
   assert.equal(raport.zgodnych, raport.par);
 });
 
-test('rekord pilota o nazwie jednostki (także z przydomkiem) nie daje strony pilota', () => {
+test('sama nazwa jednostki nie daje strony pilota bez rozpoznania postaci', () => {
   // W SRW Y wrogie maszyny mają w silniku techniczny rekord pilota, którego nazwa
   // powtarza jednostkę: „Insector — pilot główny: Insector”, a dla kaiju podtytuł
   // dokłada się do nazwy — „Shalbandes — pilot główny: Hard Fall Kaiju Shalbandes”.
@@ -162,8 +168,14 @@ test('rekord pilota o nazwie jednostki (także z przydomkiem) nie daje strony pi
   for (const rekord of rekordy) {
     const trafione = strony.filter((s) => s.typ === 'postac'
       && normalizujNazwe(s.tytul) === normalizujNazwe(rekord.pilot));
-    assert.deepEqual(trafione.map((s) => s.slug), [],
-      `„${rekord.pilot}” (${rekord.plik}:${rekord.wiersz}) to techniczny rekord pilota, nie osoba — strony postaci nie zakładamy`);
+    // Wyjątek wynika z jawnej identyfikacji właściciela przy portrecie,
+    // nie z odgadnięcia osoby na podstawie powtórzonej nazwy w silniku.
+    const rozpoznane = rekord.gra === 'srw-oe' && rekord.pilot === 'Vasage'
+      ? ['vasage-postac']
+      : rekord.gra === 'srw-oe' && rekord.pilot === 'Żołnierz Mrocznego Smoka'
+        ? ['zolnierz-mrocznego-smoka'] : [];
+    assert.deepEqual(trafione.map((s) => s.slug), rozpoznane,
+      `„${rekord.pilot}” (${rekord.plik}:${rekord.wiersz}): wyłącznie postać rozpoznana niezależnie od nazwy rekordu`);
   }
   assert.deepEqual(strony.find((s) => s.slug === 'shalbandes').piloci, [],
     'Shalbandes: kaiju bez osobowego pilota');
@@ -196,9 +208,10 @@ test('forma połączona ma załogę maszyny, z której powstaje', () => {
     assert.ok(poSlugu.get(baza).piloci.length > 0, `${baza}: załoga`);
     assert.deepEqual(poSlugu.get(forma).piloci, [...poSlugu.get(baza).piloci, ...dochodzi], forma);
   }
-  // Każda maszyna ze zdolnością „Połączenie” (nazwa z gry, wielką literą) jest na liście powyżej.
+  // Czytamy nazwę zdolności, nie zdanie „Połączenie bestii…” z encyklopedii Gandona.
+  // Wszystkie cztery maszyny ze zdolnością nadal muszą trafić na listę.
   const zPolaczeniem = strony
-    .filter((s) => s.typ === 'mech' && /Połączeni[ae]/.test(`${s.body} ${JSON.stringify(s.w_gre ?? {})}`))
+    .filter((s) => s.typ === 'mech' && /\*\*Połączenie\b/.test(`${s.body} ${JSON.stringify(s.w_gre ?? {})}`))
     .map((s) => s.slug);
   const znane = new Set([...Object.keys(formy), ...Object.values(formy).map((f) => f.baza)]);
   assert.ok(zPolaczeniem.length >= 4, 'test rozpoznaje maszyny ze zdolnością Połączenia');
@@ -213,13 +226,13 @@ test('Szef Suol to pseudonim Suola Douglasa, nie osobna etykieta w teście', () 
   assert.deepEqual(stronyMowcy('Szef Suol', 'srw-oe').map((p) => p.slug), ['suol']);
 });
 
-test('każdy mówca skryptu prowadzi do strony postaci swojej gry', () => {
+test('każdy mówca skryptu prowadzi do postaci albo samej jednostki swojej gry', () => {
   assert.ok(skrypty.length > 0);
   for (const { plik, gra, mowcy } of skrypty) {
     assert.ok(gra, `${plik}: skrypt bez epizodu`);
     for (const etykieta of mowcy) {
       if (GLOSY_BEZIMIENNE.has(etykieta)) continue;
-      assert.ok(stronyMowcy(etykieta, gra).length > 0,
+      assert.ok(stronyMowcy(etykieta, gra).length > 0 || jednostkiMowiace(etykieta, gra).length > 0,
         `${plik}: mówca „${etykieta}” nie prowadzi do żadnej strony postaci — strona ma nosić imię i nazwisko z listy uczestników, a przezwisko pole \`pseudonim\` (ADR 0037)`);
     }
   }
@@ -287,7 +300,21 @@ test('każdy mówca w scenie należy do jej obsady i obsady epizodu', () => {
     const mowcy = new Set([...tekst.matchAll(/^(?:>\s*)?\*\*([^*\n:]+):\*\*/gm)].map((m) => m[1].trim()));
     for (const etykieta of mowcy) {
       if (GLOSY_BEZIMIENNE.has(etykieta)) continue;
-      const kandydaci = dopasuj(etykieta, epizod.gra);
+      // Listy uczestników 6-1 i 6-2 wskazują Michaela Blanca z Macross Frontier;
+      // etykieta Michel nie oznacza tutaj Michela Ninoricha z 08th MS Team.
+      const osoby = ['srw-oe-ep6-macross-frontier', 'srw-oe-ep6-rodzima-planeta-vajra'].includes(scena.slug) && etykieta === 'Michel'
+        ? [poSlugu.get('michael-blanc')] : dopasuj(etykieta, epizod.gra);
+      if (osoby.length === 0) {
+        const jednostki = jednostkiMowiace(etykieta, epizod.gra);
+        if (jednostki.length > 0) {
+          for (const jednostka of jednostki) {
+            if (!(scena.mechy ?? []).includes(jednostka.slug)) problemy.push(`${scena.slug}: mówiąca jednostka ${jednostka.slug} poza mechy sceny`);
+            if (!(epizod.mechy ?? []).includes(jednostka.slug)) problemy.push(`${epizod.slug}: mówiąca jednostka ${jednostka.slug} poza mechy epizodu`);
+          }
+          continue;
+        }
+      }
+      const kandydaci = osoby;
       if (!kandydaci.some((k) => obsadaSceny.has(k.slug))) {
         problemy.push(`${scena.slug}: mówca „${etykieta}” poza postacie sceny (${kandydaci.map((k) => k.slug).join(', ')})`);
       }

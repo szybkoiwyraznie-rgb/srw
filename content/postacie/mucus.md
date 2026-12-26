@@ -4,7 +4,7 @@ slug: mucus
 tytul: Mucus
 rola: pilot
 gry: [srw-oe]
-mechy: [nekton-assault, nekton-creek]
+mechy: [nekton-assault, nekton-creek, nekton-hauser]
 pochodzenie: skrypt
 tagi: [pilot, super-robot-wars]
 utworzono: 2026-10-27

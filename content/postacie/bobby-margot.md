@@ -17,6 +17,8 @@ utworzono: 2026-11-19
 Załoga [[macross-quarter|Macross Quartera]], pełni służbę przy boku kapitana [[jeffrey-wilder|Jeffreya Wildera]] podczas [[srw-oe-ep3-napasc-na-baze-marsjanska|obrony bazy na Marsie]].
 
 W [[srw-oe-ep4-szpony-invaderow|scenie „Szpony Invaderów”]] Bobby nazywa załogi [[connect-force|Connect Force]] (w tym [[shin-getter-1|Shin Gettera-1]] i [[white-base|White Base]]) asami, gdy na mostek dociera wiadomość o sukcesie operacji na Marsie.
+
+W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] prowadzi zdalnie [[ark-ship|Ark Ship]] z [[macross-quarter|Quartera]]. Potrafi manewrować co do milimetra, ale wyjaśnia, jak trudne i niebezpieczne jest utrzymanie kąta wejścia w warp. Tym razem pomoc Vasage ułatwiła manewr.
 }}
 
 {{zrodlo gra=wspolne

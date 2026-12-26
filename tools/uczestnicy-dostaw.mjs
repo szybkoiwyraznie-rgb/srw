@@ -120,8 +120,9 @@ export function przypisaniaDostaw({ root = '.' } = {}) {
         const klucz = wariant ? `${gra}|${u.nazwa}|${wariant}` : `${gra}|${u.nazwa}`;
         if (!zebrane.has(klucz)) zebrane.set(klucz, { gra, nazwa: u.nazwa, wariant, serie: new Map(), skroty: new Set() });
         const wpis = zebrane.get(klucz);
-        if (!wpis.serie.has(u.seria)) wpis.serie.set(u.seria, []);
-        wpis.serie.get(u.seria).push(`dostawy/${gra}/${plik}:${u.wiersz}`);
+        const seria = nazwaSeriiBezAdnotacji(u.seria);
+        if (!wpis.serie.has(seria)) wpis.serie.set(seria, []);
+        wpis.serie.get(seria).push(`dostawy/${gra}/${plik}:${u.wiersz}`);
         if (u.skrot) wpis.skroty.add(u.skrot);
       }
     }
@@ -129,11 +130,18 @@ export function przypisaniaDostaw({ root = '.' } = {}) {
   return [...zebrane.values()];
 }
 
+/** Adnotacje ekstraktora nie są częścią nazwy serii (OE 5-5/5-6). */
+const nazwaSeriiBezAdnotacji = (nazwa) => String(nazwa).replace(/&amp;/g, '&')
+  .replace(/\s*\*\(odziedziczona z profilu bazowego\)\*\s*$/, '')
+  .replace(/\s+— \*ustalona na podstawie oznaczonej formy; zobacz źródło\*\.\s*$/, '').trim();
+
 /**
  * Seria z dostawy → slug strony serii.
  * `null` — dostawa serii nie podaje; `undefined` — nazwy nie ma wśród stron serii.
  */
 export function slugSerii(nazwa, strony) {
+  // OE 5-5: encja HTML i komentarz ekstraktora nie są częścią tytułu serii.
+  nazwa = nazwaSeriiBezAdnotacji(nazwa);
   if (BRAK_SERII.some((re) => re.test(nazwa))) return null;
   if (INNE_NAZWY_SERII[nazwa]) return INNE_NAZWY_SERII[nazwa];
   const szukana = normalizujNazwe(nazwa);
@@ -192,7 +200,11 @@ const zawieraNazwe = (pilot, jednostka) => {
  * W obu razach to techniczny rekord silnika, nie osoba — para „jednostka —
  * pilot” nie powstaje, a strona mecha ma puste `piloci`.
  */
-const samJestPilotem = (jednostka, pilot) => zawieraNazwe(pilot, jednostka);
+const samJestPilotem = (jednostka, pilot) => zawieraNazwe(pilot, jednostka)
+  // OE 5-8: źródłowy profil /Lot odpowiada Żołnierzowi Smoka Gun (korekta właściciela).
+  // To bojowa istota, nie pojazd pilotowany przez dodatkową osobę.
+  // Wyłącznie potwierdzona para; nie obcinamy sufiksów wszystkich maszyn.
+  || (jednostka === 'Żołnierz Mrocznego Smoka/Lot' && pilot === 'Żołnierz Mrocznego Smoka');
 
 /** Czy wiersz listy misji podaje w miejscu pilota samą jednostkę, nie osobę. */
 export const rekordBezOsoby = samJestPilotem;
@@ -250,6 +262,12 @@ export function stronyUczestnika(nazwa, gra, strony, { typ = null, plik = null }
   const taJednostka = encje.filter((s) => s.typ === 'mech' && zawieraNazwe(nazwa, s.tytul));
   if (taJednostka.length === 1) return taJednostka;
 
+
+  // Skrócony nagłówek pilota („Schubaltz”) jest nazwiskiem, nie pseudonimem.
+  // Tylko jednoznaczne dopasowanie całego słowa w tytule postaci tej gry.
+  const poCzesciImienia = encje.filter((s) => s.typ === 'postac' && (s.gry ?? []).includes(gra)
+    && normalizujNazwe(s.tytul).split(' ').includes(szukana));
+  if (poCzesciImienia.length === 1) return poCzesciImienia;
 
   return encje.filter((s) => (s.gry ?? []).includes(gra)
     && [s.tytul, ...profileWGrze(s, gra)].some((n) => n && n !== bezWariantuDanych(n) && normalizujNazwe(bezWariantuDanych(n)) === szukana));

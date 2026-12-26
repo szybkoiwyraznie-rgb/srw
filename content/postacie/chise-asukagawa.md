@@ -21,6 +21,8 @@ W [[srw-y-ep1-misja-2a-przebudzenie-niebianskiego-demona|misji „Przebudzenie n
 W [[srw-y-ep1-misja-3a-smok-z-polaczenia|„Smoku z połączenia”]] idzie z [[koyomi-yamanaka|Koyomim]] obejrzeć latające samochody i budynki, a po walce odkopuje go żywego i wypytuje, gdzie podział się robot. Wcześniej, w tej samej misji, zauważa, że kopuła nad miastem jest od środka przezroczysta i że wielu ludzi się wyprowadziło.
 
 Po obronie kopuły zgłasza się do drużyny jako rezerwowa. Podczas walki pozostaje w kontakcie z Koyomim, ale nie zasiada za sterami [[dynazenon|Dynazenona]].
+
+W [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym zaufano”]] pyta o powrót Gundam Fight i żartuje z możliwości reprezentowania A. Adventu przez Domona. Wita Akirę i Mari wśród nowych towarzyszy, a po rozmowie o zmarłej matce Echiki nazywa A. Advent prezentem od jej ojca i matki.
 }}
 
 {{zrodlo gra=wspolne

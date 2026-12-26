@@ -19,6 +19,8 @@ Mobilny pancerz ninja przywódcy Tajnych Sił Specjalnych Haze. Elastyczna rama 
 W [[srw-y-ep1-misja-2a-przebudzenie-niebianskiego-demona|misji „Przebudzenie niebiańskiego demona”]] [[cross-tsukinowa|Cross]] powierza obsługę maszyny [[wren|Wren]], zastrzegając jednak, że napęd i układy sterowania stanowią czarną skrzynkę, w której porządnie grzebać może chyba tylko konstruktor. Gdy w pobliżu góry Asama pojawiają się [[insector|Insectorzy]], startuje z [[a-advent|A. Adventu]] na prośbę [[echika-y-franburnett|Echiki]] i broni okrętu u boku przejętego [[getter-d2|Gettera D2]], a następnie [[getter-arc|Getter Arca]].
 
 W [[srw-y-ep1-misja-3a-smok-z-polaczenia|„Smoku z połączenia”]] [[cross-tsukinowa|Cross]] bierze nią całą walkę z kaiju („Kaiju zostawcie nam!”), prosi [[echika-y-franburnett|Echikę]] o otwarcie części kopuły i wyznacza kierunek, którym trzeba wypchnąć potwory na zewnątrz.
+
+W [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym zaufano”]] Cross przyjmuje rozkaz wsparcia Mutropolis i traktuje Yoma jako zagrożenie dla nowej niepodległości A. Adventu. Sen o szkoleniu NINJA wiąże jego determinację z ochroną Echiki, ale nie odsłania tożsamości instruktora.
 }}
 
 {{menu gra=srw-y
