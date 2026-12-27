@@ -44,6 +44,8 @@ W [[srw-oe-ep5-brama-warp|scenie „Brama warp”]] słyszy zbliżający się g�
 W [[srw-oe-ep5-viral-zwierzoczlowiek|dalszym starciu z Viralem]] Himari odbiera ostrzeżenie [[vasage|Vasage]] i radzi nie wysuwać się naprzód przed jego wielkim wyładowaniem. Nie potrafi jednak dokładnie wyjaśnić, co słyszy. Po walce martwi się tym, że odbiera głosy jego i [[mucus|Mucus]]. [[seishiro|Seishiro]] wyznaje, że nikt w Connect dotąd z Vasage nie rozmawiał, i zachęca ją do próby po jego przebudzeniu. Himari odzyskuje pogodę ducha i prosi partnera o pomoc w raporcie. Kilka dni później znów cieszy się na warp, gdy [[ark-ship|Ark Ship]] rozpoczyna podejście do bramy.
 
 Po [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] wyjaśnia cel podróży [[ranka-lee|Ranki]] i [[sheryl-nome|Sheryl]] z [[connect-force|Connect Force]]: oprócz wspierania walczących śpiewem obie mają występować na koncertach dobrej woli wszędzie, dokąd dotrą.
+
+W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] cieszy się z jednego skoku z Frontier do [[strefa-zoidow|Strefy Zoidów]] i chciałaby zobaczyć dzikie Zoidy. Przyjmuje ostrzeżenie Seishira, że nie są na wycieczce. W walce z flotą ISTO odpowiada mu, że się postara.
 }}
 
 {{zrodlo gra=srw-oe

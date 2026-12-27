@@ -17,6 +17,8 @@ utworzono: 2026-12-01
 Opowieść o metalicznych formach życia z [[planeta-zi|planety Zi]], wykorzystywanych jako broń w wojnie Imperium z Republiką. [[srw-oe-ep5-chlopiec-z-planety-zi|Początek podróży]] przedstawia [[van-flyheight|Vana Flyheighta]], [[fiona-elisi-linette|Fionę Elisi Linette]], [[zeke|Zeke’a]], [[irvine|Irvine’a]] i [[moonbay|Moonbay]], którym zagraża [[viola|Viola]]. [[pilot-zoida|Piloci bandytów]] prowadzą [[molga|Molgi]] i [[redler|Redlery]] oraz [[redler-viola|osobno malowany Redler Violi]]; podróżni dysponują [[shield-liger|Shield Ligerem]], [[command-wolf-black-upgraded|Command Wolfem]] i [[gustav-moonbay-special|Gustavem]]. Tajemnicza zdolność [[organoid|Organoida]] ożywia zniszczonego Zoida.
 
 W [[srw-oe-ep5-bialy-rycerz|obronie wioski]] [[karl-lichten-schubaltz|Karl Lichten Schubaltz]] i jego [[iron-kong-ss|Iron Kong SS]] spotykają [[suzaku-kururugi|Suzaku]] w [[lancelot|Lancelocie]]. Major obejmuje opieką przybyszy, a [[zolnierz-guylos|żołnierze Guylos]] aresztują napastników. Wojna zostaje nazwana konfliktem [[imperium-guylos|Guylos]] z [[republika-helic|Helic]], do którego włączają się obcy spoza Zi.
+
+W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] [[connect-force|Connect Force]] przybywa na pomoc [[republika-helic|Helic]], dawnemu pokojowemu partnerowi Connect. [[prozen|Prozen]] zdobywa poparcie parlamentu dla silniejszego Guylos i ofensywy mającej zjednoczyć Zi przed rozmowami z [[isto|ISTO]]. Załoga poznaje rolę [[rdzen-zoida|rdzenia]] w samoregeneracji Zoidów.
 }}
 
 {{zrodlo gra=wspolne

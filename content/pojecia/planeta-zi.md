@@ -16,4 +16,6 @@ Na jej pustkowiach [[srw-oe-ep5-chlopiec-z-planety-zi|zaczyna się podróż]] [[
 W [[srw-oe-ep5-bialy-rycerz|„Białym rycerzu”]] dwa miejscowe państwa zostają nazwane: [[imperium-guylos|Imperium Guylos]] i [[republika-helic|Republika Helic]]. Z Guylos kontaktują się potajemnie nieujawnieni obcy, a do kontaktu z Republiką dąży [[connect-force|Connect]].
 
 [[suzaku-kururugi|Suzaku]], [[cecile-croomy|Cecile]] i [[lloyd-asplund|Lloyd]] trafiają tu z Lancelotem bez wiedzy o drodze powrotnej. Obrona imperialnej wioski przed bandytami przynosi im opiekę [[karl-lichten-schubaltz|Schubaltza]].
+
+W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] [[isto|ISTO]] próbuje rozszerzyć wpływy na ten świat przez związki z [[imperium-guylos|Guylos]]. [[prozen|Prozen]] chce zjednoczyć planetę siłą, a zaatakowana [[republika-helic|Republika Helic]] wzywa [[connect-force|Connect]] na pomoc. Connect Force przybywa do [[strefa-zoidow|Strefy Zoidów]], przebija blokadę orbitalną i otrzymuje rozkaz lądowania. Seishiro opisuje przyrodę i krajobrazy Zi jako podobne do ziemskich, przy nauce na ziemskim poziomie.
 }}

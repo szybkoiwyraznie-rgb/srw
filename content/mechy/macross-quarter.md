@@ -22,6 +22,8 @@ W [[srw-oe-ep4-szpony-invaderow|„Szponach Invaderów”]] okręt zostaje przy 
 W [[srw-oe-ep4-przybysz-z-innego-czasu|misji „Przybysz z innego czasu”]] Macross Quarter wyrusza na Mars, gdy White Base przechodzi przebudowę. Okręt nawiązuje łączność z drużyną Good Thunder i po walce zbiera jej pilotów na odprawę; z mostka [[mina-roshan|Mina Roshan]] i [[ram-hoa|Ram Hoa]] meldują o nieznanej jednostce oraz licznych źródłach ciepła.
 
 W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] jego załoga steruje zdalnie [[ark-ship|Ark Shipem]], a po wyjściu z warpu melduje sprawność łączności i kierowania ogniem. Quarter przechwytuje okręt [[grados|Gradosu]] próbujący opuścić atmosferę. W trakcie bitwy nadaje koncert [[sheryl-nome|Sheryl]], a po zwycięstwie koordynuje ratowanie ocalałych i dozór orbitalny.
+
+W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] hangar okrętu staje się wspólnym warsztatem mechaników myśliwców i Laborów. [[shigeo-shiba|Shige]] montuje Super Pack dla Alta, a [[seitaro-sakaki|Sakaki]] chce dobrać więcej ludzi do stałej obsługi technicznej. [[catherine-glass|Cathy]] wyjaśnia, że personel uszczupliło wzmacnianie obrony Frontier.
 }}
 
 {{menu gra=srw-oe

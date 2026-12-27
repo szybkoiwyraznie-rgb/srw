@@ -5,13 +5,15 @@ tytul: "Epizod 6"
 gra: srw-oe
 numer: 6
 skrypt: episodes/srw-oe/ep006.md
-postacie: [adeu-waltham, alan-igor, albatro-null-eiji-asuka, asuma-shinohara, bright-noa, himari-yaegaki, isao-ota, kanuka-clancy, kiichi-goto, koji-kabuto, luca-angeloni, maria-shiratori, masaki-andoh, michael-blanc, mikiyasu-shinshi, mina-roshan, monica-lang, noa-izumi, ozma-lee, ram-hoa, ranka-lee, rei, sara-yuki, seishiro, sheryl-nome, shigeo-shiba, shinobu-fujiwara, alto-saotome, jeffrey-wilder, catherine-glass, bobby-margot, zolnierz-gradosu, oficer-gradosu, zolnierz-balarantu, gavlet-gablae, eledore-massis, kai-shiden, mirai-yashima, oficer-balarantu, fraw-bow, marker, oscar-dublin, shiro-amada, sergeant-keroro]
-mechy: [macross-quarter, vf-25f-messiah, bat-shu, braver, fatty, fatty-na-okrety, lotniskowiec-gradosu, white-base, b-fh-14-mysliwiec-dwuzadaniowy, fatty-ground, pancernik-kosmiczny-klasy-lesrion]
-pojecia: [uklad-frontier, planeta-vajr, vajra, stacja-connect-frontier, connect-force, ark-ship, brama-warp, eskadra-skull, grados, balarant, armored-trooper]
-serie: [ryu-knight, super-beast-machine-god-dancouga, blue-comet-spt-layzner, mobile-police-patlabor, mobile-suit-gundam-1979, super-robot-wars-original, mazinger-edition-z-the-impact, macross-frontier, matchless-raijin-oh, heavy-metal-l-gaim, mobile-suit-gundam-08th-ms-team, votoms, sgt-frog]
+postacie: [adeu-waltham, alan-igor, albatro-null-eiji-asuka, asuma-shinohara, bright-noa, himari-yaegaki, isao-ota, kanuka-clancy, kiichi-goto, koji-kabuto, luca-angeloni, maria-shiratori, masaki-andoh, michael-blanc, mikiyasu-shinshi, mina-roshan, monica-lang, noa-izumi, ozma-lee, ram-hoa, ranka-lee, rei, sara-yuki, seishiro, sheryl-nome, shigeo-shiba, shinobu-fujiwara, alto-saotome, jeffrey-wilder, catherine-glass, bobby-margot, zolnierz-gradosu, oficer-gradosu, zolnierz-balarantu, gavlet-gablae, eledore-massis, kai-shiden, mirai-yashima, oficer-balarantu, fraw-bow, marker, oscar-dublin, shiro-amada, sergeant-keroro, hiromi-yamazaki, kei, gai, seitaro-sakaki, amuro-ray]
+mechy: [macross-quarter, vf-25f-messiah, bat-shu, braver, fatty, fatty-na-okrety, lotniskowiec-gradosu, white-base, b-fh-14-mysliwiec-dwuzadaniowy, fatty-ground, pancernik-kosmiczny-klasy-lesrion, enh-layzner, vf-25f-messiah-battroid-super-pack]
+pojecia: [uklad-frontier, planeta-vajr, vajra, stacja-connect-frontier, connect-force, ark-ship, brama-warp, eskadra-skull, grados, balarant, armored-trooper, isto, pentagona, planeta-zi, strefa-zoidow, zoidy, rdzen-zoida, imperium-guylos, republika-helic, prozen, super-pack, minovsky-particles, labor]
+serie: [ryu-knight, super-beast-machine-god-dancouga, blue-comet-spt-layzner, mobile-police-patlabor, mobile-suit-gundam-1979, super-robot-wars-original, mazinger-edition-z-the-impact, macross-frontier, matchless-raijin-oh, heavy-metal-l-gaim, mobile-suit-gundam-08th-ms-team, votoms, sgt-frog, getter-robo-armageddon, zoids-chaotic-century]
 pochodzenie: skrypt
 zrodla:
   - https://en.wikipedia.org/wiki/List_of_Macross_Frontier_episodes
+  - https://en.wikipedia.org/wiki/Zoids:_Chaotic_Century
+  - https://www.mahq.net/vf-25f-super/
 tagi: [srw-oe, frontier, kosmos]
 utworzono: 2026-12-01
 ---
@@ -26,6 +28,8 @@ Główne siły [[connect-force|Connect Force]] docierają przez [[brama-warp|bra
 [[gavlet-gablae|Gavlet Gablae]] pojawia się z zadaniem zwiadowczym, grozi kolonizacją planety i wycofuje się po zakończeniu rozpoznania. Connect Force rozbija pozostałych przeciwników, po czym ratuje katapultowanych pilotów i pasażerów kapsuł. Na końcu walk orbitalnych White Base nadal prowadzi działania na powierzchni; nie wzywa wsparcia.
 
 W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] [[white-base|White Base]] wykrywa ukryty [[pancernik-kosmiczny-klasy-lesrion|pancernik Balarantu]] i odpiera zasadzkę małych [[armored-trooper|AT]]. Po zniszczeniu okrętu pozostałe cele zostają zniszczone lub się poddają. Bright przyjmuje propozycję [[mirai-yashima|Mirai]], by przekazać nadzór miejscowym, i czeka na wsparcie. Na stacji [[ranka-lee|Ranka]] i [[sheryl-nome|Sheryl]] dołączają do mobilnej floty: Connect sponsoruje ich trasę koncertów dobrej woli po innych wszechświatach.
+
+W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] wojna na [[planeta-zi|Zi]] zostaje powiązana z jawną ekspansją [[isto|ISTO]]. [[prozen|Prozen]] chce wzmocnić Guylos przez podbój Republiki, a Helic wzywa dawnego partnera Connect na pomoc. Po jednym skoku do [[strefa-zoidow|Strefy Zoidów]] załoga poznaje rolę rdzeni w regeneracji Zoidów, a w hangarze Shige montuje [[super-pack|Super Pack]] dla Alta. White Base prowadzi odsiecz na orbitę Zi. Connect Force rozbija blokadę Balarantu i Gradosu, po czym Bright zbiera jednostki i nakazuje lądowanie. Nie dochodzi jeszcze do spotkania z Republiką na powierzchni.
 }}
 
 {{skrypt gra=srw-oe
@@ -45,6 +49,12 @@ W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] [[white-bas
 | Śpiew towarzyszący walce | [[macross-frontier\|Macross Frontier]] | odc. 7 „First Attack” | Transmisja koncertu Ranki wspiera działania naziemne; nie jest to koncert pożegnalny Sheryl podczas ratowania Galaxy. |
 | Kapitulacja i przekazanie nadzoru miejscowym | [[srw-oe\|Super Robot Wars OE]] | n/d | Część przeciwników się poddaje; White Base czeka na miejscowe wsparcie, nie ogłasza odnalezienia wszystkich niedobitków. |
 | Ranka i Sheryl ruszają z Connect | [[srw-oe\|Super Robot Wars OE]] | n/d | Sponsoring i koncerty dobrej woli uzasadniają wspólną podróż do innych światów. |
+| Wojna Guylos z Helic i metaliczne formy życia na Zi | [[zoids-chaotic-century\|Zoids: Chaotic Century]] | cała seria | Lokalny konflikt zostaje włączony w ekspansję ISTO i pomoc Connect. |
+| Trójstronny sojusz mocarstw i polityka Prozena | [[srw-oe\|Super Robot Wars OE]] | n/d | Przewaga militarna ISTO zderza się z przewagą Connect w podróżach między światami. |
+| Zwiększenie ruchliwości VF-25 przez Super Pack | [[macross-frontier\|Macross Frontier]] | cała seria | Wyposażenie myśliwca montują mechanicy Laborów, a próbą jest walka z SPT. |
+| White Base w szpicy odsieczy dla Helic | [[srw-oe\|Super Robot Wars OE]] | n/d | Załoga Gundama otwiera drogę do świata Zoidów. |
+| Eiji odrzuca hierarchię ras i podbój kultur | [[srw-oe\|Super Robot Wars OE]] | n/d | Spór z żołnierzem Gradosu rozgrywa się podczas blokady planety Zi. |
+| Otwarcie drogi do lądowania | [[srw-oe\|Super Robot Wars OE]] | n/d | Brak sygnałów wroga nie oznacza zniszczenia całego ISTO; odsiecz pozostaje celem. |
 }}
 
 {{skrypt gra=srw-oe
@@ -56,6 +66,8 @@ Frontier jest tu już domem, nie celem odległej wyprawy. Alto, Luca i Michael b
 Rozmowa o piosenkach odróżnia oddziaływanie na konkretnego przeciwnika od podtrzymywania odwagi. Ozma zakłada, że przeciw ludziom śpiew jest zbędny; Luca wskazuje, że może wspierać obrońców niezależnie od tego, kto atakuje. Końcowa akcja ratunkowa dopełnia wcześniejsze wezwania do kapitulacji: pokonany pilot staje się człowiekiem do ocalenia, nie kolejnym celem.
 
 Podział zadań jest równie ważny jak zwycięstwo: lokalna obrona chroni stolicę, mobilna flota przechwytuje przeciwnika, a White Base schodzi na powierzchnię. Rozbicie sił orbitalnych nie zamyka całej operacji. Dopiero działania White Base rozbijają wykryte siły na powierzchni, a rząd Frontier ma przejąć nadzór nad terenem. Przejście od bitwy do trasy koncertowej rozszerza współpracę z kolonistami: Connect staje się także sponsorem i organizatorem kontaktu z nową publicznością.
+
+Przejście do Strefy Zoidów ujawnia asymetrię tej wojny: Connect zapewnia przejścia między światami, lecz to ISTO ma większą armię. Prozen nie jest pokazany jako bezwolny wykonawca rozkazów sojuszu — próbuje budować siłę własnego państwa, przenosząc jej koszt na Helic. Współpraca mechaników Laborów z załogą VF-25 pokazuje przeciwny model łączenia światów: wspólne kompetencje zamiast narzucania cudzych wartości, przeciw któremu protestuje Eiji. Rozkaz lądowania zamyka drogę orbitalną, ale nie samą odsiecz.
 }}
 
 {{zrodlo gra=wspolne
@@ -65,4 +77,8 @@ Podział zadań jest równie ważny jak zwycięstwo: lokalna obrona chroni stoli
 Wydarzenia z tej sceny — zamieszkanie kolonistów na ojczystej planecie Vajr — nawiązują do finału, **odcinka 25 „The Sound Of You” („Anata no Oto”)** serialu *Macross Frontier*. Finał kończy się lądowaniem floty na planecie Vajr. OE zaczyna już od osiedlonej społeczności, a nie od powtórzenia walk prowadzących do tego lądowania. Nowa inwazja Gradosu i sieć bram Connect należą do historii łączącej światy gry ([Wikipedia, lista odcinków *Macross Frontier*, odc. 25](https://en.wikipedia.org/wiki/List_of_Macross_Frontier_episodes); sprawdzono 2026-12-01).
 
 Połączenie koncertu Sheryl z walką Macrossa Quartera i Eskadry Skull przypomina **odcinek 7 „First Attack”**. W serialu koncert pożegnalny trwa podczas akcji ratowania jednostek Macross Galaxy przed Vajrami; tutaj po osiedleniu na planecie transmitowany występ wspiera obrońców walczących z Gradosem i Balarantem. To powrót motywu walki przy śpiewie, nie ta sama operacja ani koncert pożegnalny ([Wikipedia, lista odcinków *Macross Frontier*, odc. 7](https://en.wikipedia.org/wiki/List_of_Macross_Frontier_episodes); sprawdzono 2026-12-01).
+
+Wojna [[imperium-guylos|Imperium Guylos]] z [[republika-helic|Republiką Helic]] oraz [[zoidy|metaliczne formy życia]] z Zi należą do podstaw świata *Zoids: Chaotic Century*. Opis tła serialu przedstawia napięty rozejm i późniejsze odnowienie wojny. OE wiąże lokalny konflikt z sojuszem Balarantu, Gradosu i Pentagony oraz odsieczą Connect; nie jest to odtworzenie jednego wskazanego odcinka anime ([Wikipedia, *Zoids: Chaotic Century*, tło serii](https://en.wikipedia.org/wiki/Zoids:_Chaotic_Century); sprawdzono 2026-12-27).
+
+Super Pack wywodzi się z *Macross Frontier*: techniczny opis VF-25F Super Messiah wymienia dodatkowe boostery, silniki manewrowe oraz zasobniki mikrorakiet. To bezpośredni kontekst nowego wyposażenia Alta. Wspólny warsztat Sakakiego i Shigego oraz walka z gradosiańskimi SPT należą do spotkania światów w OE, nie do historii konstrukcji w anime ([MAHQ, „VF-25F Super Messiah”](https://www.mahq.net/vf-25f-super/); sprawdzono 2026-12-27).
 }}

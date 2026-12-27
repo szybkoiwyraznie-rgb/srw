@@ -14,4 +14,6 @@ Metaliczne formy życia z [[planeta-zi|planety Zi]], obdarzone własną wolą wa
 W [[srw-oe-ep5-chlopiec-z-planety-zi|starciu na pustkowiu]] występują [[shield-liger|Shield Liger]], [[command-wolf-black-upgraded|Command Wolf Irvine’a]], transportowy [[gustav-moonbay-special|Gustav Moonbay]] oraz [[molga|Molgi]] i [[redler|Redlery]] oraz [[redler-viola|osobno malowany Redler Violi]] bandytów. Zeke należy do szczególnego rodzaju Zoidów — [[organoid|Organoidów]].
 
 W [[srw-oe-ep5-bialy-rycerz|„Białym rycerzu”]] [[pilot-zoida|bandyci]] nazywają białym Zoidem [[lancelot|Lancelota]], którego konstrukcji nie rozpoznają. [[karl-lichten-schubaltz|Schubaltz]] trafniej odróżnia przybysza od rodzimej techniki, a w obronie wioski wspiera go w [[iron-kong-ss|Iron Kongu SS]].
+
+W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] [[seishiro|Seishiro]] rozróżnia dzikie Zoidy od bojowych: te drugie zostały uzbrojone i przystosowane do sterowania przez człowieka. Zachowany [[rdzen-zoida|rdzeń — serce Zoida]] pozwala im się odradzać i samodzielnie leczyć uszkodzenia. Regeneracja nie jest bezwarunkowa: zależy od przetrwania rdzenia.
 }}

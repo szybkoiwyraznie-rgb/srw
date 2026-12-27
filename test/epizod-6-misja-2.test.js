@@ -256,7 +256,8 @@ test('OE 6-2: oryginał Drive bajtowo i tylko dopisanie do archiwum po skorygowa
   assert.equal(createHash('md5').update(bytes).digest('hex'), 'd49b932b1f863f680242ab2ff50741b2');
   assert.equal(sha(bytes), expected.rawSHA);
   assert.equal(sha(archive.subarray(0, expected.archivePrefixBytes)), expected.archivePrefixSHA);
-  assert.equal(archive.subarray(expected.archivePrefixBytes).toString('utf8'), `\n${script}\n\n---\n`);
+  const addition = Buffer.from(`\n${script}\n\n---\n`);
+  assert.deepEqual(archive.subarray(expected.archivePrefixBytes, expected.archivePrefixBytes + addition.length), addition);
   assert.equal(sha(fs.readFileSync('dostawy/srw-oe/OE_6_1.md')), '9aa04e065b2920a7e51fea9ea6930026b4ca50d6b192624340eec00807a0e692');
   assert.equal(sha(fs.readFileSync('content/sceny/srw-oe-ep6-macross-frontier.md')), historic.scene61);
   assert.equal(fs.existsSync('google_drive'), false);
@@ -281,9 +282,9 @@ test('OE 6-2: pełny dialog, sześć etapów i dokładnie sześć odsyłaczy z a
 test('OE 6-2: 21 postaci, sześć jednostek i pełna agregacja epizodu, bez zgadywania maszyn mówców', () => {
   assert.deepEqual(scene.postacie, expected.chars);
   assert.deepEqual(scene.mechy, expected.machines);
-  assert.deepEqual(episode.postacie, historic.episodeCharacters);
-  assert.deepEqual(episode.mechy, historic.episodeMachines);
-  assert.deepEqual(episode.serie, historic.episodeSeries);
+  assert.deepEqual(episode.postacie.slice(0, historic.episodeCharacters.length), historic.episodeCharacters);
+  assert.deepEqual(episode.mechy.slice(0, historic.episodeMachines.length), historic.episodeMachines);
+  assert.deepEqual(episode.serie.slice(0, historic.episodeSeries.length), historic.episodeSeries);
   assert.deepEqual(scene.pojecia, expected.concepts);
   assert.equal(expected.series.length, 9);
   for (const [, name, seriesTitle] of raw.matchAll(/^- (.+) — seria: (.+)$/gm)) {

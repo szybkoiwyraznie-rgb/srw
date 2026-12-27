@@ -241,7 +241,11 @@ test('Y 2-1: oryginał Drive zachowany bajtowo, pełny dialog w scenie i nowym e
 });
 
 test('Y 2-1: stare skrypty i epizod OE 6 pozostają nienaruszone', () => {
-  for (const [file, hash] of Object.entries(historic.scripts)) assert.equal(sha(fs.readFileSync(file)), hash, file);
+  for (const [file, hash] of Object.entries(historic.scripts)) {
+    // OE 6 ma dalsze misje: wcześniejsze 17 679 bajtów pozostaje nietykalne.
+    const bytes = fs.readFileSync(file);
+    assert.equal(sha(file === 'episodes/srw-oe/ep006.md' ? bytes.subarray(0, 17679) : bytes), hash, file);
+  }
   assert.equal(sha(fs.readFileSync('dostawy/srw-oe/OE_6_1.md')), '9aa04e065b2920a7e51fea9ea6930026b4ca50d6b192624340eec00807a0e692');
   assert.equal(sha(fs.readFileSync('dostawy/srw-oe/OE_6_2.md')), 'c3f07f494403c8296bbc7d506b4f8e8c80e313ece56cdcca52b4f8a2bef4b4bb');
   assert.equal(episode.gra, 'srw-y');

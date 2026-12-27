@@ -21,6 +21,8 @@ Na odprawie na [[stacja-mars|Stacji Mars]] zapowiada, że Macross Quarter i Eska
 W [[srw-oe-ep4-szpony-invaderow|scenie „Szpony Invaderów”]] proponuje podział sił — desant [[white-base|White Base]] na Marsa i osłonę [[stacja-mars|Stacji Connect w sektorze Marsa]] przez [[macross-quarter|Macross Quarter]] — a po operacji przyznaje na mostku, że [[connect-force|Connect Force]] okazał się bardziej zaprawiony w boju, niż sądził, i że flota może działać bez wspólnych ćwiczeń.
 
 Po [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] uznaje podróż do Układu Słonecznego za owocną. Przyjmuje prośbę [[ozma-lee|Ozmy]] o rozpoznanie, dzieli flotę z [[bright-noa|Brightem]] i przechwytuje wroga na orbicie. Zakłada, że walki nad stolicą mogą być dywersją. Po zwycięstwie utrzymuje dozór, wysyła zwiad i kieruje siły do ratowania rozbitków.
+
+W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] wyznacza szybkie dotarcie do [[republika-helic|Republiki Helic]] jako cel operacji. Uprzedza, że ISTO mogło wykryć wyprawę i czekać na orbicie Zi; jeśli tak, każe przebić się siłą i wylądować na terytorium Republiki.
 }}
 
 {{zrodlo gra=wspolne

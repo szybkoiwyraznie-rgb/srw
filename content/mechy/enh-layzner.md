@@ -18,6 +18,8 @@ SPT zbudowany przez armię [[grados|Gradosu]] i prowadzony przez [[albatro-null-
 W walce korzysta z trybu V-MAX — przyspieszenia, które pozwala atakować z dużej odległości i przebijać szyk wroga — a jego macierzyste zdolności, Powidok i Rei, zwiększają szansę uniku i celność. Gdy [[macross-quarter|Macross Quarter]] nadciąga z odsieczą, Eiji ląduje na jego pokładzie, a po walce wstępuje do [[connect-force|Connect Force]].
 
 W [[srw-oe-ep4-atak-na-okret-gradosu|„Ataku na okręt Gradosu”]] maszyna prowadzi natarcie na okręt awangardy [[grados|Gradosu]]: czujniki Layznera potwierdzają, że po walce w okolicy nie ma już wrogich SPT, i to otwiera [[connect-force|Connect Force]] drogę do ruin. W starciu z [[daljan|Daljanem]] [[gosterro|Gosterra]] Eiji odpowiada [[rei|Rei]] „Naprzód!”, a sztuczna inteligencja potwierdza gotowość.
+
+W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] maszyna [[albatro-null-eiji-asuka|Eijiego]] walczy po stronie Connect podczas przebijania się przez blokadę [[isto|ISTO]] na orbicie [[planeta-zi|Zi]]. Eiji rozpoznaje połączone siły Balarantu i Gradosu oraz próbuje powstrzymać gradosiańskiego żołnierza argumentami przeciw wojnie zaborczej.
 }}
 
 {{menu gra=srw-oe

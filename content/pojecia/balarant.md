@@ -22,6 +22,8 @@ W [[srw-oe-ep5-zrodla-ambicji|opowieści o przeszłości Chirico na Odonie]] Bal
 W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] [[fatty|Fatty]] i [[fatty-na-okrety|Fatty/Na okręty]] walczą razem z siłami [[grados|Gradosu]]. Jeffrey wskazuje Balarant jako jedyną poza Connect potęgę potrafiącą korzystać z [[brama-warp|bram warp]], a Cathy podejrzewa jego udział w przedostaniu się przeciwnika do Frontier.
 
 Na [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] Balarant wystawia [[b-fh-14-mysliwiec-dwuzadaniowy|B-FH-14]], [[fatty|Fatty]], [[fatty-ground|Fatty (Ground)]] i [[pancernik-kosmiczny-klasy-lesrion|pancernik Lesrion]]. [[oficer-balarantu|Oficer]] traci okręt, a po walce część sił się poddaje. Zagrożenie ze strony małych oddziałów AT wymaga dalszego przeszukania terenu.
+
+W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] Balarant, [[grados|Grados]] i [[pentagona|Pentagona]] ogłaszają powstanie [[isto|Organizacji Traktatu Międzygwiezdnego — ISTO]]. Balarancki [[pancernik-kosmiczny-klasy-lesrion|Lesrion]] z własnymi maszynami i gradosiańskimi SPT blokuje odsiecz Connect dla [[republika-helic|Helic]] na orbicie [[planeta-zi|Zi]].
 }}
 
 {{zrodlo gra=wspolne

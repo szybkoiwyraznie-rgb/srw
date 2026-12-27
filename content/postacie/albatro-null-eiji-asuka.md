@@ -23,6 +23,8 @@ Przed [[srw-oe-ep5-viral-zwierzoczlowiek|wymarszem do układu Frontier]] [[alan-
 W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] odrzuca przypuszczenie, że w [[uklad-frontier|Frontier]] mogłyby istnieć ruiny Gradosu takie jak na Marsie. Próbuje nakłonić [[zolnierz-gradosu|gradosiańskiego żołnierza]] do kapitulacji i mówi, że większość Gradosjan nie chce wojny. Rozmówca uznaje go za dezertera i odrzuca poddanie bez walki. Eiji postanawia bronić zarówno Ziemi, jak i nowego domu kolonistów.
 
 Po [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] zwraca uwagę, że [[ranka-lee|Ranka]] i [[sheryl-nome|Sheryl]] wyglądały na przyzwyczajone do śpiewania podczas walk. Bierze udział w rozmowie poprzedzającej ogłoszenie ich wspólnej podróży z Connect.
+
+W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] rozpoznaje mieszane siły Balarantu i Gradosu. Zarzuca własnemu państwu wojnę zaborczą, negowanie cudzych kultur i narzucanie podbitym własnych wartości. Gdy [[zolnierz-gradosu|żołnierz]] usprawiedliwia to „kształceniem niższych ras”, Eiji odrzuca już sam sposób myślenia. Nie przekonuje rozmówcy do zaprzestania walki.
 }}
 
 {{menu gra=srw-oe

@@ -24,6 +24,8 @@ W [[srw-oe-ep5-chlopiec-z-planety-zi|piątym epizodzie]] pojawia się także odl
 [[srw-oe-ep6|Epizod 6]] otwiera przybycie do [[uklad-frontier|układu Frontier]], gdzie koloniści Macross Frontier bronią nowego domu. Główne siły Connect Force natychmiast wchodzą do walki orbitalnej, podczas gdy White Base schodzi w atmosferę.
 
 W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] White Base kończy starcie na powierzchni, a Ranka i Sheryl dołączają do wyprawy Connect jako piosenkarki trasy koncertów dobrej woli.
+
+W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] podróż prowadzi dalej do [[strefa-zoidow|Strefy Zoidów]]. Połączone siły [[isto|ISTO]] blokują odsiecz dla [[republika-helic|Helic]], a [[alto-saotome|Alto]] sprawdza [[vf-25f-messiah-battroid-super-pack|Super Pack]] w walce orbitalnej.
 }}
 
 {{zrodlo gra=srw-oe

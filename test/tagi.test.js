@@ -148,7 +148,7 @@ test('maszyny bez podanej klasy świadomie nie dostają tagu rodzaju jednostki',
     // Scopedogi mają własną klasę AT; nie są Mobile Suitami ani Super Robotami.
     'scopedog-rsc-byman', 'scopedog-rsc-chirico', 'scopedog-rsc-gregore', 'scopedog-rsc-murza', 'scopedog-standard',
     'shalbandes', 'shield-liger',
-    'vasage', 'vf-25f-messiah-battroid', 'vf-25g-messiah-battroid', 'zolnierz-mrocznego-smoka-jednostka', 'zolnierz-smoka-gun', 'zordo-xx',
+    'vasage', 'vf-25f-messiah-battroid', 'vf-25f-messiah-battroid-super-pack', 'vf-25g-messiah-battroid', 'zolnierz-mrocznego-smoka-jednostka', 'zolnierz-smoka-gun', 'zordo-xx',
   ]);
 });
 

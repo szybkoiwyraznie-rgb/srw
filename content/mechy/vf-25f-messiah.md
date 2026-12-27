@@ -16,6 +16,8 @@ utworzono: 2026-11-19
 Myśliwiec zmienny w konfiguracji lotniczej (Fighter), pilotowany przez [[alto-saotome|Alta Saotome]], dowódcę [[eskadra-skull|Eskadry Skull]]. W [[srw-oe-ep3-napasc-na-baze-marsjanska|„Napaści na bazę marsjańską”]] eskadra zjawia się nad bazą na Marsie w najgorszej chwili i pierwszy strzał Alta ratuje [[albatro-null-eiji-asuka|Eijiego]] przed [[daljan|Daljanem]] [[gosterro|Gosterra]]. W trybie myśliwca dysponuje działkiem automatycznym 25 mm, działkiem gondolowym, salwą rakiet i manewrem ISC Maneuver, a w grupie walczy jako Eskadra Skull / F. Może dokonać transformacji w humanoidalnego robota bojowego [[vf-25f-messiah-battroid|VF-25F Messiah/Battroid]].
 
 W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] [[alto-saotome|Alto]] rusza w VF-25F na czele [[eskadra-skull|Eskadry Skull]], aby osłonić [[macross-quarter|Quartera]] i obronić planetę kolonistów. [[gavlet-gablae|Gablae]] docenia jego pilotaż mimo pogardliwego stosunku do miejscowych sił.
+
+W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] myśliwiec Alta zostaje wyposażony w [[super-pack|Super Pack]]. [[vf-25f-messiah-battroid-super-pack|Konfiguracja Battroida z pakietem]] zachowuje możliwość przekształcania w VF-25F SP/Fighter; nie jest to niezmieniona konfiguracja podstawowa.
 }}
 
 {{menu gra=srw-oe

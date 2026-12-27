@@ -41,6 +41,8 @@ W [[srw-oe-ep5-groza-komorek-dg|wyprawie przeciw Komórkom DG]] Connect jest wsp
 W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] główne siły docierają do [[uklad-frontier|Frontier]]. Jeffrey opisuje formację jako mobilny zespół wysyłany prosto w strefy walk, podczas gdy stała osłona bram pozostaje zadaniem miejscowych sojuszników. Pierwszą operacją po przybyciu jest obrona planety kolonistów i ratowanie rozbitków po walce orbitalnej.
 
 Po [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] do mobilnej floty dołączają [[ranka-lee|Ranka]] i [[sheryl-nome|Sheryl]]. Connect sponsoruje ich trasę koncertową po zewnętrznych wszechświatach, łącząc koncerty dobrej woli ze wsparciem walczących. Jednocześnie dowództwo White Base uzgadnia z rządem Frontier przejęcie nadzoru nad rejonem bitwy.
+
+W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] Connect przyjmuje wezwanie dawnego pokojowego partnera, [[republika-helic|Republiki Helic]], zaatakowanego przez [[imperium-guylos|Guylos]]. Organizacja dysponuje przewagą w podróżach przez czasoprzestrzeń, ale militarnie ustępuje [[isto|ISTO]]. Po skoku z Frontier do [[strefa-zoidow|Strefy Zoidów]] siły z [[white-base|White Base]] na czele przebijają orbitalną blokadę i przygotowują lądowanie na Zi.
 }}
 
 {{zrodlo gra=srw-oe

@@ -1,5 +1,10 @@
 # Co nowego
 
+## 2026-12-27 20:38
+
+- W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] [[connect-force|Connect Force]] przybywa do [[strefa-zoidow|Strefy Zoidów]] na wezwanie [[republika-helic|Helic]]. [[isto|Sojusz Balarantu, Gradosu i Pentagony]] rozszerza wpływy, a [[prozen|Prozen]] rozpoczyna ofensywę Guylos, chcąc zjednoczyć Zi przed rozmowami z mocarstwami.
+- [[alto-saotome|Alto]] otrzymuje [[vf-25f-messiah-battroid-super-pack|VF-25F z Super Packiem]], montowanym przez mechaników Laborów. Po przełamaniu blokady orbitalnej [[white-base|White Base]] otwiera drogę do lądowania; załoga poznaje też [[rdzen-zoida|rdzenie Zoidów]] i warunek ich samoregeneracji.
+
 ## 2026-12-26 12:58
 
 - W [[srw-y-ep2-rozmowy-pokladowe-o-rozwoju-a-adventu|rozmowach pokładowych]] [[echika-y-franburnett|Echika]] zgadza się spotykać osobiście z nowymi [[pilot-as|pilotami-asami]] i najbardziej doświadczoną [[zaloga-asysty|załogą asysty]]. [[annina-servania|Annina]] podejmuje się zbierania informacji o [[relikty-pradawnych-supercywilizacji|reliktach]].

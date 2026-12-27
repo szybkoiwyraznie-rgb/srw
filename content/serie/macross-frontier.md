@@ -21,6 +21,8 @@ W *Super Robot Wars OE* serię reprezentują zmienne myśliwce Eskadry Skull —
 W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] poznajemy [[uklad-frontier|nowy dom kolonistów]] na [[planeta-vajr|planecie Vajr]], [[ozma-lee|Ozmę Lee]], [[ranka-lee|Rankę Lee]] i [[sheryl-nome|Sheryl Nome]]. Ozma koordynuje obronę stolicy, piosenkarki chcą wesprzeć walczących i cywilów, a Quarter ze Skull odpiera siły Gradosu i Balarantu. Historia zaczyna się po osiedleniu floty.
 
 Po [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] [[ranka-lee|Ranka]] i [[sheryl-nome|Sheryl]] decydują się na podróż z Connect Force. Trasa koncertów dobrej woli rozszerza więź między nowym domem kolonistów a innymi wszechświatami.
+
+W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] [[alto-saotome|Alto]] otrzymuje [[vf-25f-messiah-battroid-super-pack|VF-25F Messiah/Battroid Super Pack]]. [[seitaro-sakaki|Sakaki]] i [[shigeo-shiba|Shige]] pomagają przy jego montażu, a pierwszą próbą wyposażenia jest blokada ISTO na orbicie Zi.
 }}
 
 {{zrodlo gra=wspolne

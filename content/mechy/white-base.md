@@ -33,6 +33,8 @@ W [[srw-oe-ep4-szpony-invaderow|„Szponach Invaderów”]] okręt schodzi nad p
 W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] [[bright-noa|Bright]] potwierdza gotowość okrętu i mobile suitów. White Base wchodzi w atmosferę, by odnaleźć i unieszkodliwić siły naziemne, podczas gdy Quarter pozostaje na orbicie. Po zakończeniu bitwy kosmicznej okręt nawiązał kontakt z przeciwnikiem na powierzchni i na razie nie prosi o wsparcie.
 
 W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] okręt wykrywa [[pancernik-kosmiczny-klasy-lesrion|pancernik Balarantu]], odpiera atak [[armored-trooper|AT]] od tyłu i z flanki oraz niszczy wrogą jednostkę. Pozostałe cele zostają rozbite albo się poddają. Po propozycji Mirai White Base czeka na miejscowe wsparcie, które ma przejąć nadzór nad terenem.
+
+W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] White Base idzie w szpicy odsieczy dla [[republika-helic|Helic]]. Po wykryciu pancernika [[isto|ISTO]] [[bright-noa|Bright]] przerywa podejście do atmosfery i zarządza gotowość bojową. Po walce zbiera jednostki na okręt i nakazuje lądowanie na [[planeta-zi|Zi]].
 }}
 
 {{zrodlo gra=wspolne
