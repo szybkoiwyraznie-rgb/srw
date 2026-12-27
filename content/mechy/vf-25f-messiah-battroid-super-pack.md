@@ -27,6 +27,20 @@ W *Macross Frontier* VF-25F Super Messiah to VF-25F z Super Packiem: dodatkowymi
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+### Ilustracja 1
+
+![VF-25F Messiah/Battroid Super Pack — ilustracja 1 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/VF-25%20SuperPack%20Battleroid%20Mode.png)
+
+### Ilustracja 2
+
+![VF-25F Messiah/Battroid Super Pack — ilustracja 2 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/VF-25%20SuperPack%20Battleroid%20Mode%202.png)
+
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 **Seria:** [[macross-frontier|Macross Frontier]]
@@ -34,7 +48,7 @@ W *Macross Frontier* VF-25F Super Messiah to VF-25F z Super Packiem: dodatkowymi
 ### Macierzyste zdolności maszyny
 
 - **Transf./Odrz. (bez poziomu):** Może się transf.
-  (VF-25 F Messiah SP/Fighter)
+  ([[vf-25f-messiah-fighter-super-pack|VF-25 F Messiah SP/Fighter]])
   "Odrzucenie"; odnowa HP/EN
 - **Bariera punktowa (poziom bazowy 1):** Trafiony: Po aktyw.: Obraż.-800 i Obraż.-16%
   Szansa 30%

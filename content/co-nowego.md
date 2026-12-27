@@ -3,7 +3,7 @@
 ## 2026-12-27 20:38
 
 - W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] [[connect-force|Connect Force]] przybywa do [[strefa-zoidow|Strefy Zoidów]] na wezwanie [[republika-helic|Helic]]. [[isto|Sojusz Balarantu, Gradosu i Pentagony]] rozszerza wpływy, a [[prozen|Prozen]] rozpoczyna ofensywę Guylos, chcąc zjednoczyć Zi przed rozmowami z mocarstwami.
-- [[alto-saotome|Alto]] otrzymuje [[vf-25f-messiah-battroid-super-pack|VF-25F z Super Packiem]], montowanym przez mechaników Laborów. Po przełamaniu blokady orbitalnej [[white-base|White Base]] otwiera drogę do lądowania; załoga poznaje też [[rdzen-zoida|rdzenie Zoidów]] i warunek ich samoregeneracji.
+- [[alto-saotome|Alto]] otrzymuje [[vf-25f-messiah-battroid-super-pack|VF-25F z Super Packiem]], montowanym przez mechaników Laborów. Maszyna nadal może przyjąć [[vf-25f-messiah-fighter-super-pack|formę myśliwca]]. Po przełamaniu blokady orbitalnej [[white-base|White Base]] otwiera drogę do lądowania; załoga poznaje też [[rdzen-zoida|rdzenie Zoidów]] i warunek ich samoregeneracji.
 
 ## 2026-12-26 12:58
 

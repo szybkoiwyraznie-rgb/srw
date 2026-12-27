@@ -23,6 +23,8 @@ W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] poznajemy [[uklad-front
 Po [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] [[ranka-lee|Ranka]] i [[sheryl-nome|Sheryl]] decydują się na podróż z Connect Force. Trasa koncertów dobrej woli rozszerza więź między nowym domem kolonistów a innymi wszechświatami.
 
 W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] [[alto-saotome|Alto]] otrzymuje [[vf-25f-messiah-battroid-super-pack|VF-25F Messiah/Battroid Super Pack]]. [[seitaro-sakaki|Sakaki]] i [[shigeo-shiba|Shige]] pomagają przy jego montażu, a pierwszą próbą wyposażenia jest blokada ISTO na orbicie Zi.
+
+[[vf-25f-messiah-battroid-super-pack|Battroid z Super Packiem]] zachowuje transformację w [[vf-25f-messiah-fighter-super-pack|VF-25F Messiah/Fighter Super Pack]].
 }}
 
 {{zrodlo gra=wspolne

@@ -18,6 +18,8 @@ Myśliwiec zmienny w konfiguracji lotniczej (Fighter), pilotowany przez [[alto-s
 W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] [[alto-saotome|Alto]] rusza w VF-25F na czele [[eskadra-skull|Eskadry Skull]], aby osłonić [[macross-quarter|Quartera]] i obronić planetę kolonistów. [[gavlet-gablae|Gablae]] docenia jego pilotaż mimo pogardliwego stosunku do miejscowych sił.
 
 W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] myśliwiec Alta zostaje wyposażony w [[super-pack|Super Pack]]. [[vf-25f-messiah-battroid-super-pack|Konfiguracja Battroida z pakietem]] zachowuje możliwość przekształcania w VF-25F SP/Fighter; nie jest to niezmieniona konfiguracja podstawowa.
+
+[[vf-25f-messiah-fighter-super-pack|VF-25F Messiah/Fighter Super Pack]] jest osobną konfiguracją myśliwca z dodatkowym wyposażeniem, połączoną transformacją z [[vf-25f-messiah-battroid-super-pack|Battroidem Super Pack]].
 }}
 
 {{menu gra=srw-oe

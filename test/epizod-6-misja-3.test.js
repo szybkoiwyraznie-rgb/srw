@@ -270,7 +270,9 @@ test('OE 6-3: Super Pack ma własną kartę i pełny profil, zwykły Battroid ni
   assert.equal(weapons.length, 5);
   const html = renderMarkdown(page.body).html;
   for (const weapon of weapons) assert.ok(html.includes(`<td>${weapon}</td>`), weapon);
-  assert.equal((page.body.match(/^!\[/gm) ?? []).length, 0, 'bez ilustracji wymyślonej z galerii innej konfiguracji');
+  for (const image of [...bySlug.get('vf-25f-messiah-battroid').body.matchAll(/!\[[^\n]+/g)].map(m => m[0])) {
+    assert.ok(!page.body.includes(image.slice(image.indexOf('](') + 2, -1)), 'galeria zwykłego Battroida nie staje się galerią Super Packa');
+  }
   assert.ok(bySlug.get('vf-25f-messiah-battroid').body.includes(`[[${superSlug}|`));
   assert.ok(bySlug.get('macross-frontier').body.includes(`[[${superSlug}|`));
   assert.ok(!scene.mechy.includes('vf-25f-messiah-battroid'));
@@ -304,7 +306,7 @@ test('OE 6-3: pełne wzajemne załogi, techniczne rekordy nie mnożą maszyn', (
   }
   for (const slug of ['zolnierz-gradosu', 'zolnierz-balarantu', 'oficer-balarantu']) assert.equal(bySlug.get(slug).seria, undefined);
   assert.deepEqual(pages.filter(p => p.typ === 'mech' && p.slug.startsWith('fatty')).map(p => p.slug).sort(), ['fatty', 'fatty-ground', 'fatty-na-okrety']);
-  assert.deepEqual(pages.filter(p => p.typ === 'mech' && p.slug.startsWith('vf-25f')).map(p => p.slug).sort(), ['vf-25f-messiah', 'vf-25f-messiah-battroid', superSlug]);
+  assert.deepEqual(pages.filter(p => p.typ === 'mech' && p.slug.startsWith('vf-25f')).map(p => p.slug).sort(), ['vf-25f-messiah', 'vf-25f-messiah-battroid', superSlug, 'vf-25f-messiah-fighter-super-pack']);
   assert.match(raw, /×6 rekordów źródłowych Entry ID/);
   assert.doesNotMatch(scene.body.split('## Analiza')[1], /\b11 Braver|\b8 B-FH/);
 });
