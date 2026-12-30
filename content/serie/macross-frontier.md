@@ -26,7 +26,7 @@ W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] [[alto-saotome|Alto]] otrzymuje [[
 
 [[vf-25f-messiah-battroid-super-pack|Battroid z Super Packiem]] zachowuje transformację w [[vf-25f-messiah-fighter-super-pack|VF-25F Messiah/Fighter Super Pack]].
 
-W [[srw-oe-ep6-operacja-przeciac-szlak-warp|„Operacji: przeciąć szlak warp”]] [[macross-quarter|Quarter]] prowadzi oddział do [[baza-wysunieta-isto|bazy ISTO]]. Po odparciu przeciwników Ram przekazuje jej kapitulację, a Jeffrey wysyła zespół badawczy. W możliwościach fortecy występuje warunkowy Śpiew wspierający sojuszników, odrębny od pokazanego przebiegu bitwy.
+W [[srw-oe-ep6-operacja-przeciac-szlak-warp|„Operacji: przeciąć szlak warp”]] [[macross-quarter|Quarter]] prowadzi oddział do [[baza-wysunieta-isto|bazy ISTO]]. Po odparciu przeciwników Ram przekazuje jej kapitulację, a Jeffrey wysyła zespół badawczy. Od tej operacji Quarter dysponuje Śpiewem wspierającym SP i morale sojuszników.
 }}
 
 {{zrodlo gra=wspolne

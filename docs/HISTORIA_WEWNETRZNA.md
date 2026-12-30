@@ -288,3 +288,17 @@ Poniżej notatki o interfejsie i formacie, usunięte z `content/co-nowego.md`:
 - Granica materiału: wrak nad Zi ujawnia współrzędne bazy. Zdobyta niegdyś brama Connect ma pierścień tylko na jednym końcu, ograniczając ładunek; ukończenie drugiej ma umożliwić przerzut wielkiej floty. Seishiro przewiduje okolicę kolejnego przejścia na podstawie dawnych danych, lecz nie podaje przyczyny ani pewności. Finał to **kapitulacja bazy, rozkaz wysłania zespołu badawczego i lądowania w miarę możliwości**. Bez potwierdzenia wysadzenia bramy, zakończenia badań czy dalszych losów oficera. Nie ustalono nawiązania do konkretnego odcinka anime; wątki pochodzą z OE, bez dopisanego numeru ani nowej fikcyjnej kwerendy. Nie powtarzano w tej dostawie pełnego audytu PR #54 ani całego historycznego korpusu dokumentacji; ich wcześniejszy raport pozostaje w PR, bez deklaracji świeżego pełnego przeglądu.
 - **8 nowych regresji**: surowe bajty/prefiks, komplet dialogu i kotwic, obsada/agregacja, pełny nowy profil i zachowanie dawnych broni, powtórzone tabele/proweniencje, wzajemne załogi, granica fabuły, globalne odciski galerii i pozostałych zakresów. Pełne **728/728 testów** po naprawie sześciu historycznych założeń (w tym layout nowego hasła i jeden boks OE). Build **654 strony / 10631 powiązań / 9 skryptów**, audyt **380/380 nazw-serii i 617/617 par jednostka–pilot**, `git diff --check` czysty. Podgląd nadal `0.0.0.0:3000`, nowa scena HTTP200; nie wykonywano kontroli wizualnej przeglądarką ani pobierania ilustracji.
 - Nowy nagłówek dziennika odczytany z rzeczywistego zegara Warszawy przed commitem. Po pierwszym zapisie Git wymaga sprawdzenia względem committera (ADR 0048); nie jest datą wdrożenia. Wszystkie wcześniejsze treści i daty dziennika zachowane. Praca na bieżącej gałęzi sesji; bez zmian silnika i zależności, bez scalania PR.
+
+### Korekta właściciela po OE 6-4 — Śpiew Quartera bez technicznego warunku
+
+Właściciel wyjaśnił, że 1129 to wyłącznie identyfikator techniczny, nie warunek
+zdolności. Powyższe wcześniejsze określenia „warunkowy Śpiew” i potraktowanie flagi
+jako części publikowanego profilu są nieaktualne. Od tej operacji Quarter dysponuje
+Śpiewem — tak brzmią teraz opis maszyny i serii. Usunięto flagę zarówno z widocznej
+tabeli, jak i `w_gre.srw-oe`; w komórce warunku jest „—”. Pozostałe parametry,
+zdolności, galerie, dialogi i oryginalna dostawa pozostały nietknięte; ponownie
+potwierdzono MD5 źródła. Korekta redakcyjna nie tworzy nowego wydarzenia ani nowej
+daty wpisu dziennika. Regresja pilnuje braku numeru w treści i profilach stron,
+pozytywnej informacji o dostępności Śpiewu oraz jedynej jawnie zatwierdzonej różnicy
+względem źródłowej tabeli. Reguła utrwalona w L40 i przewodniku epizodu.
+Wynik: **728/728 testów**, build poprawny, czysty diff; bez zmian silnika i zależności.

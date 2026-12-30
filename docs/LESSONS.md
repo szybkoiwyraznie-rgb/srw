@@ -590,3 +590,14 @@ nagłówkami a minutą pierwszego zapisu. Podstawa korekt:
   żeby utrzymać unikatowe nagłówki. Zmiana strefy może zmienić także dzień.
 - Data zapisu w Git nie jest datą rozegrania ani wdrożenia Pages. Jeśli
   potrzebujesz jednej z tych dat, sprawdź właściwy dowód albo zaznacz niepewność.
+
+## L40 — Techniczna flaga nie jest warunkiem fabularnym
+
+Po OE 6-4 właściciel skorygował opis Śpiewu Quartera: numer 1129 jest
+identyfikatorem technicznym, nie ograniczeniem zdolności w kronice.
+
+- Nie przenoś identyfikatorów flag do opisów świata ani publikowanych tabel
+  i profili. Sam numer nie wyjaśnia warunku użycia i nie uzasadnia słowa „warunkowy”.
+- Fabularnie od tej operacji Quarter dysponuje Śpiewem wspierającym sojuszników.
+- Surowa dostawa pozostaje nietknięta. Regresja porównuje pozostałe dane 1:1,
+  jawnie dopuszczając usunięcie technicznej komórki na polecenie właściciela.

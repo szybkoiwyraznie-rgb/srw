@@ -262,19 +262,30 @@ test('OE 6-4: dwanaście głosów i cztery rekordy tylko z deploymentu, bez mech
   assert.equal(bySlug.get('baza-wysunieta-isto').typ, 'pojecie');
 });
 
-test('OE 6-4: Quarter ma nowy pełny profil z warunkowym Śpiewem, a stare trzy bronie nie zmieniają żadnej wartości', () => {
+test('OE 6-4: Quarter ma Śpiew od tej operacji, bez technicznej flagi w kronice, a stare trzy bronie nie zmieniają żadnej wartości', () => {
   const quarter = bySlug.get('macross-quarter'), data = JSON.parse(quarter.w_gre['srw-oe']);
   const name = 'M.Quarter/Fort (Macross Quarter (forteca))';
   assert.equal(data.dostawa, source);
   assert.equal(data.profil, 'M.Quarter/Fort');
-  assert.equal(data.dane, sourceProfile(name));
-  assert.equal(tableValues(menu(quarter.slug)), tableValues(sourceProfile(name)));
+  // Korekta właściciela: flaga katalogowa nie jest warunkiem fabularnym.
+  // Jedyna różnica względem nietykalnego oryginału to usunięcie tej technicznej komórki.
+  const publicProfile = sourceProfile(name).replace('Flaga warunkowa 1129', '—');
+  assert.equal(data.dane, publicProfile);
+  assert.equal(tableValues(menu(quarter.slug)), tableValues(publicProfile));
   const beforeSong = data.dane.replace(/^\|\s*3\s*\|[^\n]+\n?/m, '');
   assert.equal(sha(tableValues(beforeSong)), expected.quarterPriorTableSHA);
-  assert.match(menu(quarter.slug), /\|\s*3\s*\| Śpiew\s*\|\s*0\s*\|\s*1–4\s*\|\s*\+0\s*\|\s*0\s*\|\s*—\s*\| Flaga warunkowa 1129/);
+  assert.match(menu(quarter.slug), /\|\s*3\s*\| Śpiew\s*\|\s*0\s*\|\s*1–4\s*\|\s*\+0\s*\|\s*0\s*\|\s*—\s*\|\s*—\s*\|/);
   assert.match(menu(quarter.slug), /SP\+2 Morale\+1/);
   const html = renderMarkdown(quarter.body).html;
-  for (const word of ['Śpiew', 'Macross Cannon', 'Flaga warunkowa 1129', 'SP+2 Morale+1']) assert.ok(html.includes(word));
+  for (const word of ['Śpiew', 'Macross Cannon', 'SP+2 Morale+1']) assert.ok(html.includes(word));
+  assert.match(raw, /Flaga warunkowa 1129/); // historia źródłowa bez zmian
+  for (const page of pages) {
+    assert.doesNotMatch(page.body, /1129|warunkow[\p{L}]* Śpiew/u, page.slug);
+    assert.doesNotMatch(JSON.stringify(page.w_gre ?? {}), /1129/, page.slug);
+  }
+  for (const slug of ['macross-quarter', 'macross-frontier']) {
+    assert.match(bySlug.get(slug).body, /Od tej operacji Quarter dysponuje Śpiewem/);
+  }
   assert.equal(sha(fs.readFileSync('content/mechy/macross-quarter-attack-mode.md')), expected.attackModeSHA);
 });
 
@@ -300,8 +311,8 @@ test('OE 6-4: wzajemne załogi i wszystkie przypisania uczestników pozostają z
 
 test('OE 6-4: kapitulacja i rozkaz badania, nie potwierdzone wysadzenie pierścienia lub występ śpiewaczek', () => {
   const analysis = scene.body.split('## Analiza')[1];
-  for (const word of ['wraku', 'ładunku', 'jednym końcu', '1129']) {
-    assert.ok((word === '1129' ? menu('macross-quarter') : analysis).includes(word), word);
+  for (const word of ['wraku', 'ładunku', 'jednym końcu']) {
+    assert.ok(analysis.includes(word), word);
   }
   assert.match(analysis, /zespół badawczy/);
   assert.match(analysis, /Kapitulacja nie potwierdza wysadzenia pierścienia/);
