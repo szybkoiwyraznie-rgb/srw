@@ -22,6 +22,8 @@ W [[srw-oe-ep4-atak-na-okret-gradosu|„Ataku na okręt Gradosu”]] Bravery bro
 W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] Bravery wspierają działania [[lotniskowiec-gradosu|lotniskowca Gradosu]] na orbicie [[planeta-vajr|planety Vajr]], obok [[fatty|Fatty]] [[balarant|Balarantu]]. Dla [[albatro-null-eiji-asuka|Eijiego]] spotkanie z ich pilotem staje się próbą przekonania żołnierzy Gradosu do porzucenia najazdów.
 
 W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] Bravery wspierają jednostki [[balarant|Balarantu]] na powierzchni planety, gdzie [[white-base|White Base]] atakuje ukryty pancernik. To druga część operacji prowadzonej wspólnie z siłami balaranckimi.
+
+W [[srw-oe-ep6-operacja-przeciac-szlak-warp|„Operacji: przeciąć szlak warp”]] Bravery z pilotami [[zolnierz-gradosu|Gradosu]] osłaniają [[baza-wysunieta-isto|bazę wysuniętą ISTO]]. Po odparciu obrońców jej dowództwo ogłasza kapitulację.
 }}
 
 {{zrodlo gra=wspolne

@@ -15,6 +15,8 @@ utworzono: 2026-11-19
 {{skrypt gra=srw-oe
 
 W [[srw-oe-ep4-szpony-invaderow|scenie „Szpony Invaderów”]] czuwa przy stanowisku na mostku, gdy [[macross-quarter|Macross Quarter]] osłania [[stacja-mars|Stację Connect w sektorze Marsa]], i przekazuje wiadomość z [[white-base|White Base]] o sukcesie operacji na Marsie.
+
+W [[srw-oe-ep6-operacja-przeciac-szlak-warp|„Operacji: przeciąć szlak warp”]] melduje, że [[baza-wysunieta-isto|baza docelowa]] wchodzi w zasięg, a wrogie okręty nadlatują. Po bitwie potwierdza odparcie ich sił, poprzedzając wiadomość Ram o poddaniu bazy.
 }}
 
 {{zrodlo gra=wspolne

@@ -20,6 +20,8 @@ Przeciwokrętowa jednostka z rodziny [[fatty|Fatty]], pilotowana przez [[zolnier
 Zamiast Catapult Launchera korzysta z Hard Bread Gun. Zwykły ostrzał odpycha trafionego przeciwnika, a tryb przeciwokrętowy zyskuje skuteczność wobec okrętów i innych większych jednostek, osłabiając obronę celu.
 
 W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] walczy także [[fatty-ground|Fatty (Ground)]], inny członek tej samej rodziny, uzbrojony w działko Gatling i naramienny zasobnik rakiet.
+
+W [[srw-oe-ep6-operacja-przeciac-szlak-warp|„Operacji: przeciąć szlak warp”]] wariant przeciwokrętowy broni [[baza-wysunieta-isto|bazy ISTO]] razem ze zwykłymi Fatty. Jego Hard Bread Gun/Na okręty jest szczególnie przydatny przeciw okrętom; atakujący oddział prowadzi [[macross-quarter|Macross Quarter]].
 }}
 
 {{zrodlo gra=wspolne

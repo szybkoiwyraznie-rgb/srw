@@ -5,10 +5,10 @@ tytul: "Epizod 6"
 gra: srw-oe
 numer: 6
 skrypt: episodes/srw-oe/ep006.md
-postacie: [adeu-waltham, alan-igor, albatro-null-eiji-asuka, asuma-shinohara, bright-noa, himari-yaegaki, isao-ota, kanuka-clancy, kiichi-goto, koji-kabuto, luca-angeloni, maria-shiratori, masaki-andoh, michael-blanc, mikiyasu-shinshi, mina-roshan, monica-lang, noa-izumi, ozma-lee, ram-hoa, ranka-lee, rei, sara-yuki, seishiro, sheryl-nome, shigeo-shiba, shinobu-fujiwara, alto-saotome, jeffrey-wilder, catherine-glass, bobby-margot, zolnierz-gradosu, oficer-gradosu, zolnierz-balarantu, gavlet-gablae, eledore-massis, kai-shiden, mirai-yashima, oficer-balarantu, fraw-bow, marker, oscar-dublin, shiro-amada, sergeant-keroro, hiromi-yamazaki, kei, gai, seitaro-sakaki, amuro-ray]
+postacie: [adeu-waltham, alan-igor, albatro-null-eiji-asuka, asuma-shinohara, bright-noa, himari-yaegaki, isao-ota, kanuka-clancy, kiichi-goto, koji-kabuto, luca-angeloni, maria-shiratori, masaki-andoh, michael-blanc, mikiyasu-shinshi, mina-roshan, monica-lang, noa-izumi, ozma-lee, ram-hoa, ranka-lee, rei, sara-yuki, seishiro, sheryl-nome, shigeo-shiba, shinobu-fujiwara, alto-saotome, jeffrey-wilder, catherine-glass, bobby-margot, zolnierz-gradosu, oficer-gradosu, zolnierz-balarantu, gavlet-gablae, eledore-massis, kai-shiden, mirai-yashima, oficer-balarantu, fraw-bow, marker, oscar-dublin, shiro-amada, sergeant-keroro, hiromi-yamazaki, kei, gai, seitaro-sakaki, amuro-ray, jin-hyuga, shingo-hojo, killy-gagley, remy-shimada, kamina]
 mechy: [macross-quarter, vf-25f-messiah, bat-shu, braver, fatty, fatty-na-okrety, lotniskowiec-gradosu, white-base, b-fh-14-mysliwiec-dwuzadaniowy, fatty-ground, pancernik-kosmiczny-klasy-lesrion, enh-layzner, vf-25f-messiah-battroid-super-pack]
-pojecia: [uklad-frontier, planeta-vajr, vajra, stacja-connect-frontier, connect-force, ark-ship, brama-warp, eskadra-skull, grados, balarant, armored-trooper, isto, pentagona, planeta-zi, strefa-zoidow, zoidy, rdzen-zoida, imperium-guylos, republika-helic, prozen, super-pack, minovsky-particles, labor]
-serie: [ryu-knight, super-beast-machine-god-dancouga, blue-comet-spt-layzner, mobile-police-patlabor, mobile-suit-gundam-1979, super-robot-wars-original, mazinger-edition-z-the-impact, macross-frontier, matchless-raijin-oh, heavy-metal-l-gaim, mobile-suit-gundam-08th-ms-team, votoms, sgt-frog, getter-robo-armageddon, zoids-chaotic-century]
+pojecia: [uklad-frontier, planeta-vajr, vajra, stacja-connect-frontier, connect-force, ark-ship, brama-warp, eskadra-skull, grados, balarant, armored-trooper, isto, pentagona, planeta-zi, strefa-zoidow, zoidy, rdzen-zoida, imperium-guylos, republika-helic, prozen, super-pack, minovsky-particles, labor, baza-wysunieta-isto]
+serie: [ryu-knight, super-beast-machine-god-dancouga, blue-comet-spt-layzner, mobile-police-patlabor, mobile-suit-gundam-1979, super-robot-wars-original, mazinger-edition-z-the-impact, macross-frontier, matchless-raijin-oh, heavy-metal-l-gaim, mobile-suit-gundam-08th-ms-team, votoms, sgt-frog, getter-robo-armageddon, zoids-chaotic-century, goshogun, tengen-toppa-gurren-lagann]
 pochodzenie: skrypt
 zrodla:
   - https://en.wikipedia.org/wiki/List_of_Macross_Frontier_episodes
@@ -30,6 +30,8 @@ Główne siły [[connect-force|Connect Force]] docierają przez [[brama-warp|bra
 W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] [[white-base|White Base]] wykrywa ukryty [[pancernik-kosmiczny-klasy-lesrion|pancernik Balarantu]] i odpiera zasadzkę małych [[armored-trooper|AT]]. Po zniszczeniu okrętu pozostałe cele zostają zniszczone lub się poddają. Bright przyjmuje propozycję [[mirai-yashima|Mirai]], by przekazać nadzór miejscowym, i czeka na wsparcie. Na stacji [[ranka-lee|Ranka]] i [[sheryl-nome|Sheryl]] dołączają do mobilnej floty: Connect sponsoruje ich trasę koncertów dobrej woli po innych wszechświatach.
 
 W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] wojna na [[planeta-zi|Zi]] zostaje powiązana z jawną ekspansją [[isto|ISTO]]. [[prozen|Prozen]] chce wzmocnić Guylos przez podbój Republiki, a Helic wzywa dawnego partnera Connect na pomoc. Po jednym skoku do [[strefa-zoidow|Strefy Zoidów]] załoga poznaje rolę rdzeni w regeneracji Zoidów, a w hangarze Shige montuje [[super-pack|Super Pack]] dla Alta. White Base prowadzi odsiecz na orbitę Zi. Connect Force rozbija blokadę Balarantu i Gradosu, po czym Bright zbiera jednostki i nakazuje lądowanie. Nie dochodzi jeszcze do spotkania z Republiką na powierzchni.
+
+W [[srw-oe-ep6-operacja-przeciac-szlak-warp|„Operacji: przeciąć szlak warp”]] dane nawigacyjne z wraku nad Zi wskazują [[baza-wysunieta-isto|bazę wysuniętą ISTO]]. Sojusz korzysta ze zdobytej bramy Connect, ale nieukończony drugi koniec ogranicza przewóz ładunku. Oddział z Quarterem jako okrętem flagowym atakuje przed ukończeniem połączenia, aby powstrzymać wielką flotę. Po odparciu wroga baza kapituluje; Jeffrey wysyła zespół badawczy i nakazuje jednostkom lądować w miarę możliwości. Nie zostaje potwierdzone zniszczenie pierścienia.
 }}
 
 {{skrypt gra=srw-oe
@@ -55,6 +57,11 @@ W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] wojna na [[planeta-zi|Zi]] zostaje
 | White Base w szpicy odsieczy dla Helic | [[srw-oe\|Super Robot Wars OE]] | n/d | Załoga Gundama otwiera drogę do świata Zoidów. |
 | Eiji odrzuca hierarchię ras i podbój kultur | [[srw-oe\|Super Robot Wars OE]] | n/d | Spór z żołnierzem Gradosu rozgrywa się podczas blokady planety Zi. |
 | Otwarcie drogi do lądowania | [[srw-oe\|Super Robot Wars OE]] | n/d | Brak sygnałów wroga nie oznacza zniszczenia całego ISTO; odsiecz pozostaje celem. |
+| Zapisy z wraku ujawniają bazę wysuniętą | [[srw-oe\|Super Robot Wars OE]] | n/d | Zwycięstwo nad Zi dostarcza współrzędnych kolejnego celu. |
+| Nieukończona brama ogranicza przewóz floty | [[srw-oe\|Super Robot Wars OE]] | n/d | Uderzenie w logistykę równoważy liczebną przewagę ISTO. |
+| Dawne dane o miejscach łączenia wszechświatów | [[srw-oe\|Super Robot Wars OE]] | n/d | Seishiro przewiduje rejon kolejnego przejścia, ale nie wyjaśnia przyczyny zjawiska. |
+| Piloci różnych światów ostrzegają przed brawurą | [[srw-oe\|Super Robot Wars OE]] | n/d | Jin, drużyna GoShoguna, Kamina i Eiji reagują na tę samą operację Connect. |
+| Poddanie bazy i wysłanie zespołu badawczego | [[srw-oe\|Super Robot Wars OE]] | n/d | Koniec walki nie jest potwierdzeniem zniszczenia bramy. |
 }}
 
 {{skrypt gra=srw-oe
@@ -68,6 +75,8 @@ Rozmowa o piosenkach odróżnia oddziaływanie na konkretnego przeciwnika od pod
 Podział zadań jest równie ważny jak zwycięstwo: lokalna obrona chroni stolicę, mobilna flota przechwytuje przeciwnika, a White Base schodzi na powierzchnię. Rozbicie sił orbitalnych nie zamyka całej operacji. Dopiero działania White Base rozbijają wykryte siły na powierzchni, a rząd Frontier ma przejąć nadzór nad terenem. Przejście od bitwy do trasy koncertowej rozszerza współpracę z kolonistami: Connect staje się także sponsorem i organizatorem kontaktu z nową publicznością.
 
 Przejście do Strefy Zoidów ujawnia asymetrię tej wojny: Connect zapewnia przejścia między światami, lecz to ISTO ma większą armię. Prozen nie jest pokazany jako bezwolny wykonawca rozkazów sojuszu — próbuje budować siłę własnego państwa, przenosząc jej koszt na Helic. Współpraca mechaników Laborów z załogą VF-25 pokazuje przeciwny model łączenia światów: wspólne kompetencje zamiast narzucania cudzych wartości, przeciw któremu protestuje Eiji. Rozkaz lądowania zamyka drogę orbitalną, ale nie samą odsiecz.
+
+Przewaga w podróżowaniu przechodzi w przewagę planowania: zamiast ścigać każdą kolejną flotę, Connect uderza w przepustowość jej szlaku. Nawigacyjne zapisy z wraku są ważniejsze niż samo zniszczenie kadłuba. Jednocześnie pytanie Himari ujawnia ograniczenie rozwiązania: atak nie usuwa możliwości ponownej próby otwarcia przejścia. Kapitulacja prowadzi do wysłania badaczy, więc finał rozdziela zwycięstwo wojskowe od technicznego zabezpieczenia bramy.
 }}
 
 {{zrodlo gra=wspolne

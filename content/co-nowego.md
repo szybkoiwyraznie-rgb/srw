@@ -1,5 +1,10 @@
 # Co nowego
 
+## 2026-12-30 21:59
+
+- W [[srw-oe-ep6-operacja-przeciac-szlak-warp|„Operacji: przeciąć szlak warp”]] zapisy z wraku nad Zi prowadzą [[connect-force|Connect Force]] do [[baza-wysunieta-isto|bazy ISTO]] budującej bramę. Uderzenie przed ukończeniem połączenia ma zamknąć drogę wielkiej flocie.
+- [[macross-quarter|Quarter]] prowadzi oddział szturmowy. Po odparciu obrońców baza kapituluje, a [[jeffrey-wilder|Jeffrey]] wysyła zespół badawczy. [[brama-warp|Przepustowość szlaku]] i możliwość przechwycenia następnej próby połączenia stają się kluczem do obrony układu.
+
 ## 2026-12-27 20:38
 
 - W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] [[connect-force|Connect Force]] przybywa do [[strefa-zoidow|Strefy Zoidów]] na wezwanie [[republika-helic|Helic]]. [[isto|Sojusz Balarantu, Gradosu i Pentagony]] rozszerza wpływy, a [[prozen|Prozen]] rozpoczyna ofensywę Guylos, chcąc zjednoczyć Zi przed rozmowami z mocarstwami.

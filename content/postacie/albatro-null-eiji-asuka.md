@@ -25,6 +25,8 @@ W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] odrzuca przypuszczenie,
 Po [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] zwraca uwagę, że [[ranka-lee|Ranka]] i [[sheryl-nome|Sheryl]] wyglądały na przyzwyczajone do śpiewania podczas walk. Bierze udział w rozmowie poprzedzającej ogłoszenie ich wspólnej podróży z Connect.
 
 W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] rozpoznaje mieszane siły Balarantu i Gradosu. Zarzuca własnemu państwu wojnę zaborczą, negowanie cudzych kultur i narzucanie podbitym własnych wartości. Gdy [[zolnierz-gradosu|żołnierz]] usprawiedliwia to „kształceniem niższych ras”, Eiji odrzuca już sam sposób myślenia. Nie przekonuje rozmówcy do zaprzestania walki.
+
+W [[srw-oe-ep6-operacja-przeciac-szlak-warp|„Operacji: przeciąć szlak warp”]] podkreśla, że zagrożona ekspansją Gradosu jest nie tylko Ziemia, lecz także inne wszechświaty. Deklaruje powstrzymanie tych planów podczas uderzenia na [[baza-wysunieta-isto|bazę sojuszu]].
 }}
 
 {{menu gra=srw-oe

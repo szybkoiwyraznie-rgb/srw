@@ -21,6 +21,8 @@ W [[srw-oe|Super Robot Wars OE]] serię reprezentuje [[gurren-team|drużyna Gurr
 
 W [[srw-oe-ep5-viral-zwierzoczlowiek|dalszej obronie bramy]] Viral przypisuje [[lordgenome|Lordgenome’owi]] dar nieśmiertelności. Po odparciu ataku Yoko obejmuje opiekę nad [[klasa-obrony-ziemi|Klasą Obrony Ziemi]] na czas wyprawy kosmicznej.
 
+
+W [[srw-oe-ep6-operacja-przeciac-szlak-warp|„Operacji: przeciąć szlak warp”]] [[kamina|Kamina]] rzuca wyzwanie przeciwnikom kryjącym się przy [[baza-wysunieta-isto|bazie ISTO]]. Zapowiada rozbicie ich sztuczek podczas wspólnego uderzenia Connect.
 }}
 
 {{zrodlo gra=wspolne

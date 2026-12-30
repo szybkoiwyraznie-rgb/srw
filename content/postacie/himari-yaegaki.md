@@ -46,6 +46,8 @@ W [[srw-oe-ep5-viral-zwierzoczlowiek|dalszym starciu z Viralem]] Himari odbiera 
 Po [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] wyjaśnia cel podróży [[ranka-lee|Ranki]] i [[sheryl-nome|Sheryl]] z [[connect-force|Connect Force]]: oprócz wspierania walczących śpiewem obie mają występować na koncertach dobrej woli wszędzie, dokąd dotrą.
 
 W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] cieszy się z jednego skoku z Frontier do [[strefa-zoidow|Strefy Zoidów]] i chciałaby zobaczyć dzikie Zoidy. Przyjmuje ostrzeżenie Seishira, że nie są na wycieczce. W walce z flotą ISTO odpowiada mu, że się postara.
+
+W [[srw-oe-ep6-operacja-przeciac-szlak-warp|„Operacji: przeciąć szlak warp”]] pyta, czy po rozbiciu bazy ISTO przeciwnik nie zbuduje następnej gdzie indziej. Odpowiedź Seishira kieruje ją ku pytaniu o stałe miejsca łatwiejszego łączenia wszechświatów; przyjmuje wyjaśnienie o dawnych danych i wraca do przygotowania do walki.
 }}
 
 {{zrodlo gra=srw-oe

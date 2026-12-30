@@ -61,7 +61,7 @@ test('OE 6-2: Balarant Fighter i Lesrion mają nazwy stron z tekstu, dwa Ground 
 });
 test('OE 6-2: ilustracje nie zmieniają żadnego wcześniejszego bajtu opisów, źródeł, relacji i parametrów', () => {
   for (const [file, hash] of Object.entries(originals)) {
-    const withoutGallery = fs.readFileSync(file, 'utf8').replace(galleryPattern, '');
+    const withoutGallery = fs.readFileSync(file, 'utf8').replace(galleryPattern, '').replace(/\n\nW \[\[srw-oe-ep6-operacja-przeciac-szlak-warp[^\n]+/g, '');
     assert.equal(createHash('sha256').update(withoutGallery).digest('hex'), hash, file);
   }
 });

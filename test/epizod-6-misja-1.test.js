@@ -98,9 +98,11 @@ test('OE 6-1: siedem pełnych profili jednostek w metadanych i renderowanych tab
     ['macross-quarter', 'M.Quarter/Fort (Macross Quarter (forteca))'], ['vf-25f-messiah', 'VF-25F (F) (VF-25F Messiah/Fighter)'],
   ]) {
     const expected = sourceProfile(name);
-    const data = profileRecords(slug).find(p => rows(p.dane).join('\n') === rows(expected).join('\n'));
+    // OE 6-4 dopisuje wyłącznie czwarty wiersz Śpiewu; starsze trzy bronie nadal identyczne.
+    const historicalRows = actual => slug === 'macross-quarter' ? rows(actual).slice(0, rows(expected).length) : rows(actual);
+    const data = profileRecords(slug).find(p => historicalRows(p.dane).join('\n') === rows(expected).join('\n'));
     assert.ok(data, `${slug}: żadna komórka nie może zniknąć ani zmienić wartości`);
-    assert.ok(menu(slug).some(section => rows(section).join('\n') === rows(expected).join('\n')), `${slug}: pełna tabela na stronie`);
+    assert.ok(menu(slug).some(section => historicalRows(section).join('\n') === rows(expected).join('\n')), `${slug}: pełna tabela na stronie`);
     const { html } = renderMarkdown(bySlug.get(slug).body);
     const weapons = [...expected.matchAll(/^\|\s*\d+\s*\|\s*([^|]+?)\s*\|/gm)].map(m => m[1].trim());
     for (const weapon of weapons) assert.ok(html.includes(`<td>${weapon}</td>`), `${slug}: ${weapon}`);

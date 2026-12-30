@@ -43,6 +43,8 @@ W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] główne siły docieraj
 Po [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] do mobilnej floty dołączają [[ranka-lee|Ranka]] i [[sheryl-nome|Sheryl]]. Connect sponsoruje ich trasę koncertową po zewnętrznych wszechświatach, łącząc koncerty dobrej woli ze wsparciem walczących. Jednocześnie dowództwo White Base uzgadnia z rządem Frontier przejęcie nadzoru nad rejonem bitwy.
 
 W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] Connect przyjmuje wezwanie dawnego pokojowego partnera, [[republika-helic|Republiki Helic]], zaatakowanego przez [[imperium-guylos|Guylos]]. Organizacja dysponuje przewagą w podróżach przez czasoprzestrzeń, ale militarnie ustępuje [[isto|ISTO]]. Po skoku z Frontier do [[strefa-zoidow|Strefy Zoidów]] siły z [[white-base|White Base]] na czele przebijają orbitalną blokadę i przygotowują lądowanie na Zi.
+
+W [[srw-oe-ep6-operacja-przeciac-szlak-warp|„Operacji: przeciąć szlak warp”]] siły wykorzystują zapisy nawigacyjne z wraku nad Zi, by odnaleźć [[baza-wysunieta-isto|bazę ISTO]] budującą bramę warp. Zespół uderzeniowy prowadzi [[macross-quarter|Quarter]]. Przerwanie rozbudowy szlaku ma powstrzymać sprowadzenie wielkiej floty, której Connect nie mogłoby łatwo odeprzeć. Po kapitulacji bazy Jeffrey wysyła zespół badawczy.
 }}
 
 {{zrodlo gra=srw-oe

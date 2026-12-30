@@ -23,6 +23,8 @@ W [[srw-oe-ep4-szpony-invaderow|scenie „Szpony Invaderów”]] proponuje podzi
 Po [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] uznaje podróż do Układu Słonecznego za owocną. Przyjmuje prośbę [[ozma-lee|Ozmy]] o rozpoznanie, dzieli flotę z [[bright-noa|Brightem]] i przechwytuje wroga na orbicie. Zakłada, że walki nad stolicą mogą być dywersją. Po zwycięstwie utrzymuje dozór, wysyła zwiad i kieruje siły do ratowania rozbitków.
 
 W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] wyznacza szybkie dotarcie do [[republika-helic|Republiki Helic]] jako cel operacji. Uprzedza, że ISTO mogło wykryć wyprawę i czekać na orbicie Zi; jeśli tak, każe przebić się siłą i wylądować na terytorium Republiki.
+
+W [[srw-oe-ep6-operacja-przeciac-szlak-warp|„Operacji: przeciąć szlak warp”]] dowodzi zespołem uderzeniowym z Quarterem jako okrętem flagowym. Po odparciu obrońców przyjmuje wiadomość o kapitulacji [[baza-wysunieta-isto|bazy]], rozkazuje wysłać zespół badawczy i poleca jednostkom w polu lądować w miarę możliwości, zamiast nakazywać zburzenie obiektu.
 }}
 
 {{zrodlo gra=wspolne

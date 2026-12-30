@@ -18,6 +18,8 @@ Okręt sił [[balarant|Balarantu]], dowodzony przez [[oficer-balarantu|Oficera B
 Uzbrojenie obejmuje rakiety oraz działo wiązkowe ze zwykłym i obszarowym trybem ognia. Rakiety i zwykły ostrzał wiązkowy są szczególnie skuteczne przeciw okrętom. Jako okręt jest odporny na Przebicie, Pchnięcie i Rzut.
 
 Bright nakazuje jego zniszczenie. Kapitan rozważa kapitulację, a żołnierz wzywa go do kapsuły ratunkowej. Oscar potwierdza zniszczenie okrętu; indywidualny los dowódcy pozostaje nierozstrzygnięty.
+
+W [[srw-oe-ep6-operacja-przeciac-szlak-warp|„Operacji: przeciąć szlak warp”]] Lesrion z [[oficer-balarantu|oficerem Balarantu]] wchodzi w skład obrony [[baza-wysunieta-isto|bazy budującej bramę warp]]. Po odparciu sił dowództwo bazy kapituluje. Nie jest to osobny meldunek o losie oficera ani o zniszczeniu każdego okrętu.
 }}
 
 {{menu gra=srw-oe

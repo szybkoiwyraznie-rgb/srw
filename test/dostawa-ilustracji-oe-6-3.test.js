@@ -84,20 +84,30 @@ test('OE 6-3 ilustracje: Fighter ma własną stronę i linki, ale nie przejmuje 
 });
 
 test('OE 6-3 ilustracje: poprzednie opisy, pełny profil, dziennik i nietykalne archiwa zostają bez innych zmian', () => {
-  for (const file of ['content/sceny/srw-oe-ep6-flota-isto.md', 'content/epizody/srw-oe-ep6.md', 'episodes/srw-oe/ep006.md', 'dostawy/srw-oe/OE_6_3.md', 'content/mechy/vf-25f-messiah-battroid.md']) {
+  for (const file of ['content/sceny/srw-oe-ep6-flota-isto.md', 'dostawy/srw-oe/OE_6_3.md', 'content/mechy/vf-25f-messiah-battroid.md']) {
     assert.equal(sha(fs.readFileSync(file)), before[file], file);
   }
+  // OE 6-4 to legalny nowy dopisek do epizodu: chronimy wcześniejsze bajty archiwum.
+  assert.equal(sha(fs.readFileSync('episodes/srw-oe/ep006.md').subarray(0, 25255)), before['episodes/srw-oe/ep006.md']);
+  const episode = fs.readFileSync('content/epizody/srw-oe-ep6.md', 'utf8')
+    .replace(', jin-hyuga, shingo-hojo, killy-gagley, remy-shimada, kamina]', ']')
+    .replace(', baza-wysunieta-isto]', ']')
+    .replace(', goshogun, tengen-toppa-gurren-lagann]', ']')
+    .replace(/\n\nW \[\[srw-oe-ep6-operacja-przeciac-szlak-warp[^\n]+/g, '')
+    .replace(/^\| (?:Zapisy z wraku ujawniają bazę wysuniętą|Nieukończona brama ogranicza przewóz floty|Dawne dane o miejscach łączenia wszechświatów|Piloci różnych światów ostrzegają przed brawurą|Poddanie bazy i wysłanie zespołu badawczego) \|[^\n]*\n/gm, '')
+    .replace(/\n\nPrzewaga w podróżowaniu przechodzi w przewagę planowania:[^\n]+/, '');
+  assert.equal(sha(episode), before['content/epizody/srw-oe-ep6.md']);
   const file = `content/mechy/${battroid}.md`;
   const restored = fs.readFileSync(file, 'utf8').replace(galleryPattern, '')
     .replace(`([[${fighter}|VF-25 F Messiah SP/Fighter]])`, '(VF-25 F Messiah SP/Fighter)');
   assert.equal(sha(restored), before[file], 'Battroid: wyłącznie galeria i link transformacji');
   for (const [file, addition] of Object.entries(additions)) {
-    assert.equal(sha(fs.readFileSync(file, 'utf8').replace(`\n\n${addition}`, '')), before[file], file);
+    assert.equal(sha(fs.readFileSync(file, 'utf8').replace(/\n\nW \[\[srw-oe-ep6-operacja-przeciac-szlak-warp[^\n]+/g, '').replace(`\n\n${addition}`, '')), before[file], file);
   }
   const pilot = 'content/postacie/alto-saotome.md';
   assert.equal(sha(fs.readFileSync(pilot, 'utf8').replace(`, ${fighter}]`, ']')), before[pilot]);
   const journal = 'content/co-nowego.md';
-  assert.equal(sha(fs.readFileSync(journal, 'utf8').replace(` Maszyna nadal może przyjąć [[${fighter}|formę myśliwca]].`, '')), before[journal], 'data i 219 historycznych wpisów bez zmian');
+  assert.equal(sha(fs.readFileSync(journal, 'utf8').replace(/^# Co nowego\n\n## [^\n]+\n[\s\S]*?(?=\n## 2026-12-27 20:38)/, '# Co nowego\n').replace(` Maszyna nadal może przyjąć [[${fighter}|formę myśliwca]].`, '')), before[journal], 'data i 219 historycznych wpisów bez zmian');
 });
 
 test('OE 6-3 ilustracje: wszystkie wcześniejsze przypisania manifestu pozostają identyczne', () => {

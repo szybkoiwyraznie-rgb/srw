@@ -20,6 +20,8 @@ Maszyna bojowa sił [[balarant|Balarantu]], pilotowany przez [[zolnierz-balarant
 [[fatty-na-okrety|Fatty/Na okręty]] używa innego zestawu broni, przeznaczonego zwłaszcza do atakowania dużych celów.
 
 W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] [[zolnierz-balarantu|żołnierze Balarantu]] używają tej maszyny także na powierzchni. Obok niej występuje [[fatty-ground|Fatty (Ground)]], uzbrojony w działko Gatling i rakiety. Nie jest nim [[fatty-na-okrety|Fatty/Na okręty]].
+
+W [[srw-oe-ep6-operacja-przeciac-szlak-warp|„Operacji: przeciąć szlak warp”]] Fatty pilotowane przez [[zolnierz-balarantu|żołnierzy Balarantu]] należą do obrońców [[baza-wysunieta-isto|bazy ISTO]] obok wariantu [[fatty-na-okrety|przeciwokrętowego]], Braverów i pancernika Lesrion.
 }}
 
 {{zrodlo gra=wspolne

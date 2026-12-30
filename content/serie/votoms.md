@@ -21,6 +21,8 @@ Gotho współpracuje z [[domon-kasshu|Domonem]] w [[srw-oe-ep5-groza-komorek-dg|
 W [[srw-oe-ep6-macross-frontier|„Macross Frontier”]] pojawiają się [[fatty|Fatty]] i [[fatty-na-okrety|Fatty/Na okręty]] sił [[balarant|Balarantu]], pilotowane przez [[zolnierz-balarantu|Żołnierza Balarantu]]. Współdziałają z Gradosem przeciw obrońcom Frontier.
 
 W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] do balaranckich maszyn dołączają [[fatty-ground|Fatty (Ground)]], [[b-fh-14-mysliwiec-dwuzadaniowy|B-FH-14/Myśliwiec dwuzadaniowy]] i [[pancernik-kosmiczny-klasy-lesrion|pancernik kosmiczny klasy Lesrion]]. Małe AT zaskakują White Base, ukrywając podejście w terenie.
+
+W [[srw-oe-ep6-operacja-przeciac-szlak-warp|„Operacji: przeciąć szlak warp”]] [[fatty|Fatty]], [[fatty-na-okrety|Fatty/Na okręty]] i [[pancernik-kosmiczny-klasy-lesrion|Lesrion]] bronią [[baza-wysunieta-isto|bazy ISTO]] razem z gradosiańskimi Braverami. Dowództwo bazy kapituluje po odparciu jej sił.
 }}
 
 {{zrodlo gra=wspolne

@@ -13,6 +13,8 @@ utworzono: 2026-11-23
 {{skrypt gra=srw-oe
 
 Członkini załogi [[macross-quarter|Macross Quartera]]. W [[srw-oe-ep4-przybysz-z-innego-czasu|misji „Przybysz z innego czasu”]] raportuje liczne źródła ciepła i przypuszcza, że obserwowane błyski są trafieniami.
+
+W [[srw-oe-ep6-operacja-przeciac-szlak-warp|„Operacji: przeciąć szlak warp”]] odblokowuje kierowanie ogniem Quartera. Po walce odbiera od dowództwa [[baza-wysunieta-isto|bazy ISTO]] wiadomość o kapitulacji, na którą Jeffrey odpowiada wysłaniem zespołu badawczego.
 }}
 
 {{menu gra=srw-oe

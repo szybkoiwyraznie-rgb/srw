@@ -171,7 +171,7 @@ test('filtr listy scen zawęża po maszynie, postaci i serii obsady', () => {
   // Scena nie ma pola `seria` — świat bierze z obsady.
   assert.deepEqual(sceny(renderListe('scena', { seria: 'matchless-raijin-oh' })),
     ['srw-oe-ep1-trening-klasy-obrony', 'srw-oe-ep1-szalejacy-labor-powraca', 'srw-oe-ep2-grozba-pod-ziemia', 'srw-oe-ep2-klasa-obrony-leci-w-kosmos',
-      'srw-oe-ep3-skradajacy-sie-cien', 'srw-oe-ep3-kryjowka-piratow', 'srw-oe-ep4-szpony-invaderow', 'srw-oe-ep4-przybysz-z-innego-czasu', 'srw-oe-ep5-brama-warp', 'srw-oe-ep5-viral-zwierzoczlowiek', 'srw-oe-ep6-macross-frontier']);
+      'srw-oe-ep3-skradajacy-sie-cien', 'srw-oe-ep3-kryjowka-piratow', 'srw-oe-ep4-szpony-invaderow', 'srw-oe-ep4-przybysz-z-innego-czasu', 'srw-oe-ep5-brama-warp', 'srw-oe-ep5-viral-zwierzoczlowiek', 'srw-oe-ep6-macross-frontier', 'srw-oe-ep6-operacja-przeciac-szlak-warp']);
   const scenyOE = Object.values(globalThis.SRW_DATA.strony).filter(s => s.typ === 'scena' && globalThis.SRW_DATA.strony[s.epizod]?.gra === 'srw-oe');
   assert.equal(sceny(renderListe('scena', { gra: 'srw-oe' })).length, scenyOE.length);
   assert.ok(sceny(renderListe('scena', { gra: 'srw-oe' })).includes('srw-oe-ep6-flota-isto'));
@@ -252,7 +252,7 @@ test('selektory list fabularnych zawężają się nawzajem', () => {
     'lotniskowiec-gradosu', 'macross-quarter', 'mazinger-z',
     'metal-beast-muszla',
     'mucus-gate-s', 'mucus-gate-s-in', 'mucus-gate-s-mc', 'nekton-assault', 'nekton-creek', 'nekton-hauser',
-    'perfect-daiteioh', 'raijin-oh', 'rick-dom', 'shin-getter-1', 'vasage', 'vf-25f-messiah', 'white-base', 'wing-gundam-zero',
+    'pancernik-kosmiczny-klasy-lesrion', 'perfect-daiteioh', 'raijin-oh', 'rick-dom', 'shin-getter-1', 'vasage', 'vf-25f-messiah', 'white-base', 'wing-gundam-zero',
     'zaku-ii-bazooka', 'zaku-ii-karabin-maszynowy',
   ]);
   assert.ok(!opcje(poSerii, 'postac').includes('char-aznable'), 'postacie spoza tych scen znikają');

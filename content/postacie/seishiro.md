@@ -45,6 +45,8 @@ W [[srw-oe-ep5-viral-zwierzoczlowiek|kolejnym starciu z Viralem]] Seishiro dostr
 Po [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] potwierdza [[alto-saotome|Altowi]], że [[ranka-lee|Ranka]] i [[sheryl-nome|Sheryl]] dołączają do floty. Oficjalnie przedsięwzięcie jest trasą koncertową po zewnętrznych wszechświatach.
 
 W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] wyjaśnia towarzyszom, czym są [[strefa-zoidow|Strefa Zoidów]], dzikie i bojowe [[zoidy|Zoidy]] oraz ich [[rdzen-zoida|rdzenie]]. Przypomina Himari, że lecą z misją, nie na wycieczkę. Podczas bitwy ocenia, że wrogowie nie mają asów, ale są zawodowymi żołnierzami i nie wolno ich lekceważyć.
+
+W [[srw-oe-ep6-operacja-przeciac-szlak-warp|„Operacji: przeciąć szlak warp”]] wyjaśnia Himari, że ponowna próba połączenia wszechświatów bramą ISTO najpewniej otworzy się w pobliżu dotychczasowego szlaku. Starsze urządzenia są mało wydajne i wymagają ogromnej energii. Dawne dane wskazują miejsca łatwiejszego łączenia, ale nie dają pewnej odpowiedzi na pytanie o przyczynę.
 }}
 
 {{zrodlo gra=srw-oe

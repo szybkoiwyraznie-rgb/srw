@@ -17,6 +17,8 @@ utworzono: 2026-11-23
 Pilot wspierający GoShoguna z drużyny Good Thunder. Po przeskoku zachowuje czujność — przypomina Shingo, że stoją przed jakąś fortecą — i zauważa, że asteroidy są zupełnie gdzie indziej, niż powinny, zastanawiając się, czy nie przeskoczyli w przyszłość. Gdy odzywa się [[macross-quarter|Macross Quarter]], cieszy się, że wreszcie jest z kim pogadać, a [[dark-go-saurer|Dark Go-Saurer]] od razu wydaje mu się podejrzany.
 
 Po bitwie uznaje, że to przeznaczenie sprowadziło ich do miejsca, gdzie w [[connect-force|Connect Force]] jest więcej takich jak oni, ale zastrzega, że nie wykonają rozkazów wbrew swoim zasadom — to układ coś za coś. Na widok [[sergeant-keroro|Keroro]] dziwi się, że na tym froncie walczą wszyscy, od uczniów podstawówki po żaby.
+
+W [[srw-oe-ep6-operacja-przeciac-szlak-warp|„Operacji: przeciąć szlak warp”]] studzi zbyt łatwą ocenę Shinga: ostrzega go, aby nigdy nie lekceważył wroga, nawet gdy siły broniące bazy nie robią groźnego wrażenia.
 }}
 
 {{zrodlo gra=wspolne
