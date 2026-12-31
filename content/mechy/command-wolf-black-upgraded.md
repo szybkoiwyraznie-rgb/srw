@@ -14,6 +14,8 @@ utworzono: 2026-12-01
 {{skrypt gra=srw-oe
 
 [[zoidy|Zoid]] [[irvine|Irvine’a]], który osłania przewożony przez [[moonbay|Moonbay]] ładunek na pustkowiach [[planeta-zi|Zi]]. W [[srw-oe-ep5-chlopiec-z-planety-zi|starciu o Zeke’a]] najemnik decyduje się walczyć z bandytami, choć jednocześnie próbuje zdobyć [[organoid|Organoida]] dla siebie.
+
+W [[srw-oe-ep6-czarny-organoid|„Czarnym Organoidzie”]] Irvine wspiera Shield Ligera przeciw [[saber-tiger-raven|Ravenowi]], ostrzegając Vana przed samotnym starciem. Raven rozpoznaje w jego ruchach doświadczenie, ale nie uważa go za równego sobie rywala. Po odejściu asa Command Wolf uczestniczy w walce z pozostałymi siłami Imperium.
 }}
 
 {{menu gra=srw-oe

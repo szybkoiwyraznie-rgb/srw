@@ -19,6 +19,10 @@ Opowieść o metalicznych formach życia z [[planeta-zi|planety Zi]], wykorzysty
 W [[srw-oe-ep5-bialy-rycerz|obronie wioski]] [[karl-lichten-schubaltz|Karl Lichten Schubaltz]] i jego [[iron-kong-ss|Iron Kong SS]] spotykają [[suzaku-kururugi|Suzaku]] w [[lancelot|Lancelocie]]. Major obejmuje opieką przybyszy, a [[zolnierz-guylos|żołnierze Guylos]] aresztują napastników. Wojna zostaje nazwana konfliktem [[imperium-guylos|Guylos]] z [[republika-helic|Helic]], do którego włączają się obcy spoza Zi.
 
 W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] [[connect-force|Connect Force]] przybywa na pomoc [[republika-helic|Helic]], dawnemu pokojowemu partnerowi Connect. [[prozen|Prozen]] zdobywa poparcie parlamentu dla silniejszego Guylos i ofensywy mającej zjednoczyć Zi przed rozmowami z [[isto|ISTO]]. Załoga poznaje rolę [[rdzen-zoida|rdzenia]] w samoregeneracji Zoidów.
+
+W [[srw-oe-ep6-czarny-organoid|„Czarnym Organoidzie”]] grupa Vana spotyka [[rob-herman|Roba Hermana]] przy republikańskim posterunku. Nowy rywal [[raven|Raven]] i jego czarny [[organoid|Organoid]] [[shadow|Shadow]] ujawniają przewagę nad zwykłymi pilotami. Raven dobrowolnie przerywa pojedynek ze Shield Ligerem, po czym grupa pokonuje regularne wojska Imperium.
+
+[[command-wolf-white|Białe Command Wolfy]] należą do Hermana i [[zolnierz-republiki-helic|żołnierzy Republiki]], [[dark-horn|Dark Horn]] do [[oficer-imperium-guylos|oficera Guylos]], a [[saber-tiger-raven|Saber Tiger]] do Ravena. [[molga|Molgi]] prowadzą także [[zolnierz-guylos|regularni żołnierze Imperium]]. Wspomnienie [[dan-flyheight|Dana Flyheighta]] objaśnia ambicję Vana i imię Zeke’a; [[zoid-eve|Zoid Eve]] pozostaje tropem pamięci Fiony, a [[new-helic-city|New Helic City]] celem transportu Moonbay.
 }}
 
 {{zrodlo gra=wspolne

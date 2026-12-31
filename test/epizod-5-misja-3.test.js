@@ -58,7 +58,7 @@ test('obsada 5-3: pełne załogi i siedem postaci, Zeke bez zmyślonego profilu 
     molga: ['pilot-zoida'], redler: ['pilot-zoida'], 'redler-viola': ['viola'],
   };
   for (const [slug, crew] of Object.entries(crews)) {
-    assert.deepEqual(bySlug.get(slug).piloci, crew);
+    assert.deepEqual(bySlug.get(slug).piloci, slug === 'molga' ? [...crew, 'zolnierz-guylos'] : crew);
     assert.ok(episode.mechy.includes(slug));
     for (const pilot of crew) assert.ok(bySlug.get(pilot).mechy.includes(slug));
   }
@@ -114,7 +114,7 @@ test('nowy format nazwy OE_5_3.md uczestniczy w kontroli najnowszych tabel pilot
   assert.ok(files.indexOf('dostawa_5_1.txt') < files.indexOf('OE_5_2.txt'));
   assert.ok(files.indexOf('OE_5_2.txt') < files.indexOf('OE_5_3.md'));
   for (const name of ['Van Flyheight', 'Irvine', 'Moonbay', 'Fiona Elisi Linette']) {
-    assert.equal(ostatnieBlokiDuchow().get(name).plik, 'OE_5_3.md');
+    assert.ok(files.indexOf(ostatnieBlokiDuchow().get(name).plik) >= files.indexOf('OE_5_3.md')); // 6-5 powtarza te same tabele
   }
   for (const name of ['Van Flyheight', 'Irvine', 'Moonbay', 'Viola', 'Pilot Zoida']) {
     assert.ok(files.indexOf(ostatnieBlokiUmiejetnosci().get(name).plik) >= files.indexOf('OE_5_3.md'));
@@ -150,9 +150,10 @@ test('granica fabuły: wybór podróży, nie spotkanie z Connect, odzyskanie pam
     assert.ok(episode.pojecia.includes(slug));
     assert.match(bySlug.get(slug).body, /\[\[srw-oe-ep5-chlopiec-z-planety-zi\|/);
   }
+  assert.doesNotMatch(scene.body, /Zoid Eve/); // nazwa pojawia się dopiero w 6-5
   const newPages = [...characters, ...machines, 'planeta-zi', 'zoidy', 'organoid'];
   for (const slug of newPages) {
-    assert.doesNotMatch(bySlug.get(slug).body, /Viola \(Ally\)|Ancient Zoidian|Zoid Eve|Blade Liger|Death Saurer/);
+    assert.doesNotMatch(bySlug.get(slug).body, /Viola \(Ally\)|Ancient Zoidian|Blade Liger|Death Saurer/);
     assert.ok(!bySlug.get('srw-oe-ep5-brama-warp').postacie.includes(slug));
   }
   assert.match(bySlug.get('fiona-elisi-linette').body, /Pamięta jedynie swoje imię/);

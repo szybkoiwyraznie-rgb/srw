@@ -58,16 +58,17 @@ test('pełna obsada 5-6, właściwe załogi i rozdział dwóch Redlerów', () =>
   for (const slug of characters) assert.ok(episode.postacie.includes(slug));
   const crews = [['karl-lichten-schubaltz'], ['suzaku-kururugi'], ['pilot-zoida'], ['pilot-zoida']];
   for (const [i, slug] of machines.entries()) {
-    assert.deepEqual(bySlug.get(slug).piloci, crews[i]);
+    assert.deepEqual(bySlug.get(slug).piloci, slug === 'molga' ? [...crews[i], 'zolnierz-guylos'] : crews[i]);
     for (const pilot of crews[i]) assert.ok(bySlug.get(pilot).mechy.includes(slug));
     assert.ok(episode.mechy.includes(slug));
   }
-  for (const slug of ['cecile-croomy', 'lloyd-asplund', 'zolnierz-guylos']) {
+  for (const slug of ['cecile-croomy', 'lloyd-asplund']) {
     assert.deepEqual(bySlug.get(slug).mechy, []);
     assert.doesNotMatch(bySlug.get(slug).body, /## Parametry/);
   }
   assert.equal(bySlug.get('pilot-zoida').seria, undefined);
   assert.equal(bySlug.get('zolnierz-guylos').seria, undefined);
+  assert.deepEqual(bySlug.get('zolnierz-guylos').mechy, ['molga']); // nowy deployment w 6-5, bez zmiany sceny 5-6
   assert.deepEqual(bySlug.get('redler-viola').piloci, ['viola']);
   assert.ok(!scene.mechy.includes('redler-viola') && !scene.postacie.includes('viola'));
   assert.ok(!scene.postacie.includes('lelouch-vi-britannia') && !scene.postacie.includes('van-flyheight'));

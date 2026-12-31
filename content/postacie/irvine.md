@@ -17,6 +17,10 @@ Najemnik pilotujący [[command-wolf-black-upgraded|czarnego Command Wolfa]], wyn
 Gdy zjawia się [[viola|Viola]], decyduje się walczyć. Uzasadnia to zarówno wartością Organoida, jak i koniecznością obrony transportu. Próbuje uzyskać Zeke’a w zamian za pomoc, lecz [[van-flyheight|Van]] odmawia, a po zwycięstwie [[moonbay|Moonbay]] nazywa dalsze zaczepki najemnika droczeniem się.
 
 Irvine studzi pomysł powrotu do wioski: jeden [[shield-liger|Shield Liger]] nie ochroni wszystkich mieszkańców przed kolejnymi napadami. Radzi Vanowi wrócić bez Zoida i zająć się Fioną, ale gdy chłopiec wybiera podróż, ponagla go do wymarszu przed powrotem bandytów.
+
+W [[srw-oe-ep6-czarny-organoid|„Czarnym Organoidzie”]] rozpoznaje białe Command Wolfy Republiki i radzi ominąć wioskę szykującą się do bitwy. Bezskutecznie próbuje powstrzymać Vana przed starciem z Ravenem, po czym sam wkracza do walki, oceniając przewagę przeciwnika bardziej trzeźwo niż chłopiec.
+
+Przyznaje, że dobrowolne odejście Ravena uratowało im skórę. Po pokonaniu pozostałych wojsk odmawia propozycji służby: ceni własną wolność i nie chce rozkazów wojskowych, choć Moonbay próbuje zarobić na jego umiejętnościach.
 }}
 
 {{menu gra=srw-oe

@@ -5,12 +5,13 @@ tytul: "Epizod 6"
 gra: srw-oe
 numer: 6
 skrypt: episodes/srw-oe/ep006.md
-postacie: [adeu-waltham, alan-igor, albatro-null-eiji-asuka, asuma-shinohara, bright-noa, himari-yaegaki, isao-ota, kanuka-clancy, kiichi-goto, koji-kabuto, luca-angeloni, maria-shiratori, masaki-andoh, michael-blanc, mikiyasu-shinshi, mina-roshan, monica-lang, noa-izumi, ozma-lee, ram-hoa, ranka-lee, rei, sara-yuki, seishiro, sheryl-nome, shigeo-shiba, shinobu-fujiwara, alto-saotome, jeffrey-wilder, catherine-glass, bobby-margot, zolnierz-gradosu, oficer-gradosu, zolnierz-balarantu, gavlet-gablae, eledore-massis, kai-shiden, mirai-yashima, oficer-balarantu, fraw-bow, marker, oscar-dublin, shiro-amada, sergeant-keroro, hiromi-yamazaki, kei, gai, seitaro-sakaki, amuro-ray, jin-hyuga, shingo-hojo, killy-gagley, remy-shimada, kamina]
-mechy: [macross-quarter, vf-25f-messiah, bat-shu, braver, fatty, fatty-na-okrety, lotniskowiec-gradosu, white-base, b-fh-14-mysliwiec-dwuzadaniowy, fatty-ground, pancernik-kosmiczny-klasy-lesrion, enh-layzner, vf-25f-messiah-battroid-super-pack]
-pojecia: [uklad-frontier, planeta-vajr, vajra, stacja-connect-frontier, connect-force, ark-ship, brama-warp, eskadra-skull, grados, balarant, armored-trooper, isto, pentagona, planeta-zi, strefa-zoidow, zoidy, rdzen-zoida, imperium-guylos, republika-helic, prozen, super-pack, minovsky-particles, labor, baza-wysunieta-isto]
+postacie: [adeu-waltham, alan-igor, albatro-null-eiji-asuka, asuma-shinohara, bright-noa, himari-yaegaki, isao-ota, kanuka-clancy, kiichi-goto, koji-kabuto, luca-angeloni, maria-shiratori, masaki-andoh, michael-blanc, mikiyasu-shinshi, mina-roshan, monica-lang, noa-izumi, ozma-lee, ram-hoa, ranka-lee, rei, sara-yuki, seishiro, sheryl-nome, shigeo-shiba, shinobu-fujiwara, alto-saotome, jeffrey-wilder, catherine-glass, bobby-margot, zolnierz-gradosu, oficer-gradosu, zolnierz-balarantu, gavlet-gablae, eledore-massis, kai-shiden, mirai-yashima, oficer-balarantu, fraw-bow, marker, oscar-dublin, shiro-amada, sergeant-keroro, hiromi-yamazaki, kei, gai, seitaro-sakaki, amuro-ray, jin-hyuga, shingo-hojo, killy-gagley, remy-shimada, kamina, van-flyheight, fiona-elisi-linette, moonbay, irvine, zolnierz-republiki-helic, zeke, rob-herman, raven, shadow, oficer-imperium-guylos, zolnierz-guylos]
+mechy: [macross-quarter, vf-25f-messiah, bat-shu, braver, fatty, fatty-na-okrety, lotniskowiec-gradosu, white-base, b-fh-14-mysliwiec-dwuzadaniowy, fatty-ground, pancernik-kosmiczny-klasy-lesrion, enh-layzner, vf-25f-messiah-battroid-super-pack, command-wolf-black-upgraded, gustav-moonbay-special, shield-liger, command-wolf-white, dark-horn, molga, saber-tiger-raven]
+pojecia: [uklad-frontier, planeta-vajr, vajra, stacja-connect-frontier, connect-force, ark-ship, brama-warp, eskadra-skull, grados, balarant, armored-trooper, isto, pentagona, planeta-zi, strefa-zoidow, zoidy, rdzen-zoida, imperium-guylos, republika-helic, prozen, super-pack, minovsky-particles, labor, baza-wysunieta-isto, organoid, dan-flyheight, new-helic-city, zoid-eve]
 serie: [ryu-knight, super-beast-machine-god-dancouga, blue-comet-spt-layzner, mobile-police-patlabor, mobile-suit-gundam-1979, super-robot-wars-original, mazinger-edition-z-the-impact, macross-frontier, matchless-raijin-oh, heavy-metal-l-gaim, mobile-suit-gundam-08th-ms-team, votoms, sgt-frog, getter-robo-armageddon, zoids-chaotic-century, goshogun, tengen-toppa-gurren-lagann]
 pochodzenie: skrypt
 zrodla:
+  - https://zoids.fandom.com/wiki/Zoids:_Chaotic_Century_Episode_12
   - https://en.wikipedia.org/wiki/List_of_Macross_Frontier_episodes
   - https://en.wikipedia.org/wiki/Zoids:_Chaotic_Century
   - https://www.mahq.net/vf-25f-super/
@@ -32,6 +33,8 @@ W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] [[white-bas
 W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] wojna na [[planeta-zi|Zi]] zostaje powiązana z jawną ekspansją [[isto|ISTO]]. [[prozen|Prozen]] chce wzmocnić Guylos przez podbój Republiki, a Helic wzywa dawnego partnera Connect na pomoc. Po jednym skoku do [[strefa-zoidow|Strefy Zoidów]] załoga poznaje rolę rdzeni w regeneracji Zoidów, a w hangarze Shige montuje [[super-pack|Super Pack]] dla Alta. White Base prowadzi odsiecz na orbitę Zi. Connect Force rozbija blokadę Balarantu i Gradosu, po czym Bright zbiera jednostki i nakazuje lądowanie. Nie dochodzi jeszcze do spotkania z Republiką na powierzchni.
 
 W [[srw-oe-ep6-operacja-przeciac-szlak-warp|„Operacji: przeciąć szlak warp”]] dane nawigacyjne z wraku nad Zi wskazują [[baza-wysunieta-isto|bazę wysuniętą ISTO]]. Sojusz korzysta ze zdobytej bramy Connect, ale nieukończony drugi koniec ogranicza przewóz ładunku. Oddział z Quarterem jako okrętem flagowym atakuje przed ukończeniem połączenia, aby powstrzymać wielką flotę. Po odparciu wroga baza kapituluje; Jeffrey wysyła zespół badawczy i nakazuje jednostkom lądować w miarę możliwości. Nie zostaje potwierdzone zniszczenie pierścienia.
+
+W [[srw-oe-ep6-czarny-organoid|„Czarnym Organoidzie”]] grupa Vana zatrzymuje się przy wiosce szykującej obronę przed Guylos. [[rob-herman|Herman]] poznaje syna podziwianego Dana Flyheighta, ale rozmowę przerywa [[raven|Raven]], niszczący republikańskie Zoidy. Van rzuca mu wyzwanie i odkrywa osłonę Shield Ligera; rywal ujawnia [[shadow|Shadowa]], drugiego Organoida. Raven odchodzi dobrowolnie, zostawiając wojsku dalszą walkę. Po pokonaniu tego oddziału Van odmawia służby, wybierając poszukiwanie pamięci Fiony, a Irvine broni niezależności. Herman obiecuje zaopatrzenie i ułatwienie drogi do New Helic City.
 }}
 
 {{skrypt gra=srw-oe
@@ -62,6 +65,13 @@ W [[srw-oe-ep6-operacja-przeciac-szlak-warp|„Operacji: przeciąć szlak warp�
 | Dawne dane o miejscach łączenia wszechświatów | [[srw-oe\|Super Robot Wars OE]] | n/d | Seishiro przewiduje rejon kolejnego przejścia, ale nie wyjaśnia przyczyny zjawiska. |
 | Piloci różnych światów ostrzegają przed brawurą | [[srw-oe\|Super Robot Wars OE]] | n/d | Jin, drużyna GoShoguna, Kamina i Eiji reagują na tę samą operację Connect. |
 | Poddanie bazy i wysłanie zespołu badawczego | [[srw-oe\|Super Robot Wars OE]] | n/d | Koniec walki nie jest potwierdzeniem zniszczenia bramy. |
+| Wojna żywych maszyn i osobista podróż | [[srw-oe\|Super Robot Wars OE]] | n/d | Van szuka przeszłości Fiony, zamiast obejmować z góry rolę żołnierza. |
+| Zoid Eve jako ślad pamięci | [[srw-oe\|Super Robot Wars OE]] | n/d | Pytanie Vana nie prowadzi jeszcze do nowego wyjaśnienia. |
+| Kontrola transportu i zainteresowanie Organoidem | [[zoids-chaotic-century\|Zoids: Chaotic Century]] | odc. 12 „The Black Organoid” | Zamiast aresztowania Moonbay i Irvine’a oraz ucieczki dzieci dochodzi do rozmowy całej grupy z Hermanem. |
+| Dan Flyheight i propozycja służby | [[srw-oe\|Super Robot Wars OE]] | n/d | Pamięć o ojcu łączy rozmowę z Hermanem z wyborem dalszej podróży. |
+| Okrucieństwo Ravena i wyzwanie Vana | [[zoids-chaotic-century\|Zoids: Chaotic Century]] | odc. 12 „The Black Organoid” | Białe Command Wolfy zastępują Godosy w obronie; Van sprzeciwia się dobijaniu Zoidów. |
+| Shadow, osłona Ligera i dobrowolne odejście rywala | [[zoids-chaotic-century\|Zoids: Chaotic Century]] | odc. 12 „The Black Organoid” | Tutaj Raven wzywa Shadowa w trakcie starcia, a odchodzi po sporze z oficerem, nie na wezwanie Marcusa. |
+| Pokonanie regularnego wojska i zachowanie wolności | [[srw-oe\|Super Robot Wars OE]] | n/d | Zwycięstwo następuje po odejściu Ravena, a Van i Irvine odmawiają wojskowej służby. |
 }}
 
 {{skrypt gra=srw-oe
@@ -77,6 +87,8 @@ Podział zadań jest równie ważny jak zwycięstwo: lokalna obrona chroni stoli
 Przejście do Strefy Zoidów ujawnia asymetrię tej wojny: Connect zapewnia przejścia między światami, lecz to ISTO ma większą armię. Prozen nie jest pokazany jako bezwolny wykonawca rozkazów sojuszu — próbuje budować siłę własnego państwa, przenosząc jej koszt na Helic. Współpraca mechaników Laborów z załogą VF-25 pokazuje przeciwny model łączenia światów: wspólne kompetencje zamiast narzucania cudzych wartości, przeciw któremu protestuje Eiji. Rozkaz lądowania zamyka drogę orbitalną, ale nie samą odsiecz.
 
 Przewaga w podróżowaniu przechodzi w przewagę planowania: zamiast ścigać każdą kolejną flotę, Connect uderza w przepustowość jej szlaku. Nawigacyjne zapisy z wraku są ważniejsze niż samo zniszczenie kadłuba. Jednocześnie pytanie Himari ujawnia ograniczenie rozwiązania: atak nie usuwa możliwości ponownej próby otwarcia przejścia. Kapitulacja prowadzi do wysłania badaczy, więc finał rozdziela zwycięstwo wojskowe od technicznego zabezpieczenia bramy.
+
+Raven i Van walczą o znaczenie słabości, nie tylko o wynik starcia. Dla pierwszego przegrany sam jest winny swojego losu; dla drugiego bezbronny Zoid nadal zasługuje na ochronę. Herman oferuje trzecią perspektywę: talent można rozwijać w służbie Republiki. Van nie przyjmuje jednak wojskowej definicji swojej drogi. Obietnica pomocy Fionie okazuje się ważniejsza niż prestiż ojca, szkolenie i szansa zostania asem. Negocjacje Moonbay przywracają temu wyborowi materialny wymiar: wolna podróż nadal potrzebuje paliwa, amunicji i jedzenia.
 }}
 
 {{zrodlo gra=wspolne
@@ -90,4 +102,6 @@ Połączenie koncertu Sheryl z walką Macrossa Quartera i Eskadry Skull przypomi
 Wojna [[imperium-guylos|Imperium Guylos]] z [[republika-helic|Republiką Helic]] oraz [[zoidy|metaliczne formy życia]] z Zi należą do podstaw świata *Zoids: Chaotic Century*. Opis tła serialu przedstawia napięty rozejm i późniejsze odnowienie wojny. OE wiąże lokalny konflikt z sojuszem Balarantu, Gradosu i Pentagony oraz odsieczą Connect; nie jest to odtworzenie jednego wskazanego odcinka anime ([Wikipedia, *Zoids: Chaotic Century*, tło serii](https://en.wikipedia.org/wiki/Zoids:_Chaotic_Century); sprawdzono 2026-12-27).
 
 Super Pack wywodzi się z *Macross Frontier*: techniczny opis VF-25F Super Messiah wymienia dodatkowe boostery, silniki manewrowe oraz zasobniki mikrorakiet. To bezpośredni kontekst nowego wyposażenia Alta. Wspólny warsztat Sakakiego i Shigego oraz walka z gradosiańskimi SPT należą do spotkania światów w OE, nie do historii konstrukcji w anime ([MAHQ, „VF-25F Super Messiah”](https://www.mahq.net/vf-25f-super/); sprawdzono 2026-12-27).
+
+Wydarzenia „Czarnego Organoida” — okrucieństwo Ravena, sprzeciw Vana i odkrycie Shadowa — nawiązują do **odcinka 12 „The Black Organoid”** serialu [[zoids-chaotic-century|Zoids: Chaotic Century]]. Tutaj grupa spotyka bezpośrednio Hermana, zamiast przejść przez serialowe aresztowanie Moonbay i Irvine’a oraz rozmowę z majorem Fordem. Obrona składa się z białych Command Wolfów zamiast Godosów, a Raven odchodzi po sporze z oficerem, nie na wezwanie Marcusa ([Zoids Wiki, *Episode 12*](https://zoids.fandom.com/wiki/Zoids:_Chaotic_Century_Episode_12); sprawdzono 2026-12-31).
 }}

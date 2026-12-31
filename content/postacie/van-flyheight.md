@@ -17,6 +17,12 @@ Chłopiec z [[planeta-zi|planety Zi]], który w pobliskich ruinach znalazł [[ze
 Gdy [[organoid|Organoid]] ożywia [[shield-liger|Shield Ligera]], Van po raz pierwszy zasiada za sterami [[zoidy|Zoida]]. Nie chce uzależniać obrony przyjaciela od pomocy najemnika i rusza do walki z Fioną. Po zwycięstwie przyznaje, że zawdzięcza powodzenie Zeke’owi. [[moonbay|Moonbay]] dostrzega w nim talent i proponuje mu pracę ochroniarza.
 
 Van początkowo zamierza wrócić z towarzyszami do wioski, lecz Irvine i Moonbay uświadamiają mu, że sprowadziłby na mieszkańców bandytów. Przed podróżą chce tylko pożegnać siostrę; Zoidy mają zostać poza osadą. Liczy, że siostra zaopiekuje się Fioną, ale dziewczyna postanawia z nim wyruszyć.
+
+W [[srw-oe-ep6-czarny-organoid|„Czarnym Organoidzie”]] przedstawia się [[rob-herman|Hermanowi]] jako syn [[dan-flyheight|Dana Flyheighta]]. Wyjaśnia, że nazwał Zeke’a imieniem Command Wolfa ojca i chce zostać takim pilotem jak on. Nadal pomaga Fionie odzyskać pamięć; jedynym nowym tropem jest słowo [[zoid-eve|Zoid Eve]].
+
+Nie potrafi patrzeć, jak [[raven|Raven]] dobija pokonane Zoidy. Rusza do walki mimo ostrzeżeń Irvine’a i Hermana. Rywal pokazuje mu przewagę [[shadow|drugiego Organoida]], ale Van odkrywa możliwość użycia osłony Shield Ligera. Raven odchodzi dobrowolnie, żądając silniejszego przeciwnika przy następnym spotkaniu.
+
+Po pokonaniu pozostałych sił Imperium Van odrzuca ofertę służby i szkolenia Hermana: ważniejsza jest obietnica złożona Fionie. Grupa przyjmuje pomoc w uzupełnieniu zapasów i przejeździe do New Helic City.
 }}
 
 {{menu gra=srw-oe

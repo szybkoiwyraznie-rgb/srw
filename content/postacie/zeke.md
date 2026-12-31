@@ -15,6 +15,10 @@ utworzono: 2026-12-01
 Srebrny [[zoidy|Zoid]] towarzyszący [[van-flyheight|Vanowi]] i [[fiona-elisi-linette|Fionie]], znaleziony z dziewczyną w kapsule w ruinach na [[planeta-zi|Zi]]. [[moonbay|Moonbay]] bierze go początkowo za dzikiego Zoida bez uzbrojenia, ale [[irvine|Irvine]] rozpoznaje w nim cennego [[organoid|Organoida]]. Van uważa go za przyjaciela, a nie za przedmiot handlu.
 
 Podczas [[srw-oe-ep5-chlopiec-z-planety-zi|napadu bandytów]] Zeke zabiera Vana i Fionę na grzbiet, po czym ożywia zniszczonego [[shield-liger|Shield Ligera]]. Chłopiec po raz pierwszy może stanąć za sterami tego Zoida. Zeke porozumiewa się pomrukami; Fiona przekazuje Vanowi jego zamiar. Po walce zostaje z nimi, mimo prób przeciągnięcia go przez Irvine’a na swoją stronę.
+
+W [[srw-oe-ep6-czarny-organoid|„Czarnym Organoidzie”]] jego obecność na posterunku wywołuje zainteresowanie [[rob-herman|Hermana]]. Van wyjaśnia pochodzenie imienia: Zeke nazywał się Command Wolf [[dan-flyheight|jego ojca]], a Organoid otrzymał je jako najbliższy przyjaciel chłopca.
+
+Podczas walki z Ravenem okazuje się, że Zeke nie jest jedynym takim stworzeniem: rywal ma czarnego [[shadow|Shadowa]]. Odkrycie nie zmienia lojalności Vana, ale odbiera grupie przekonanie o wyjątkowości posiadania Organoida.
 }}
 
 {{menu gra=srw-oe

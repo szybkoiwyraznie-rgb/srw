@@ -16,6 +16,8 @@ utworzono: 2026-12-01
 [[zoidy|Zoid]] Republiki, którego zniszczony kadłub leży na pustkowiu [[planeta-zi|Zi]]. [[moonbay|Moonbay]] uznaje go za bezwartościowy złom, ale [[zeke|Zeke]] ożywia go podczas [[srw-oe-ep5-chlopiec-z-planety-zi|napadu bandytów]]. [[van-flyheight|Van]] po raz pierwszy zasiada za jego sterami, z [[fiona-elisi-linette|Fioną]] u boku. Po zwycięstwie Moonbay nazywa go najszybszym Zoidem Republiki.
 
 Walka jest możliwa dzięki zdolnościom [[organoid|Organoida]]; triumf początkującego pilota nie oznacza jednak bezpieczeństwa jego wioski. Irvine przestrzega, że pojedynczy Shield Liger nie obroni wszystkich mieszkańców przed kolejnym napadem.
+
+W [[srw-oe-ep6-czarny-organoid|„Czarnym Organoidzie”]] Van szarżuje nim przeciw [[saber-tiger-raven|Saber Tigerowi Ravena]], nie mogąc znieść dręczenia pokonanych Zoidów. Po wezwaniu Shadowa przez przeciwnika znajduje się w trudnym położeniu, lecz odkrywa możliwość użycia osłony. Jej wykorzystanie zaskakuje Ravena i sprawia, że zaczyna on traktować chłopca jako obiecującego rywala. Dobrowolny odwrót Ravena przerywa pojedynek, a Shield Liger pozostaje zdolny do walki z pozostałym oddziałem Imperium.
 }}
 
 {{menu gra=srw-oe

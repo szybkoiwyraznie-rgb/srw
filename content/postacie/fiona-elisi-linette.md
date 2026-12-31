@@ -17,6 +17,10 @@ Dziewczyna znaleziona przez [[van-flyheight|Vana]] w kapsule w ruinach na [[plan
 W [[srw-oe-ep5-chlopiec-z-planety-zi|starciu na pustkowiu]] dostrzega zbliżających się przybyszy i przekazuje Vanowi, że Zeke chce wziąć ich na grzbiet. Po przebudzeniu [[shield-liger|Shield Ligera]] uspokaja chłopca, zapewniając, że Zoid się poruszy, i pozostaje z nim podczas walki.
 
 Van rozważa pozostawienie jej pod opieką swojej siostry, dopóki nie odzyska pamięci. Fiona stanowczo odmawia rozstania: skoro Van i Zeke są jej przyjaciółmi, chce podróżować razem z nimi.
+
+W [[srw-oe-ep6-czarny-organoid|„Czarnym Organoidzie”]] pamięta słowo [[zoid-eve|Zoid Eve]], lecz nie potrafi dać Vanowi dalszej wskazówki. Przy wiosce bierze budowanie umocnień za zabawę w piasku. Przed atakiem wyczuwa niebezpiecznego Zoida i ostrzega towarzyszy.
+
+Rozpoznanie [[shadow|czarnego Organoida]] wzmacnia jej niepokój. Po odwrocie Ravena powstrzymuje Vana przed pościgiem, mówiąc, że przeciwnik nie walczył jeszcze na serio. Końcowa odmowa wstąpienia do wojska potwierdza obietnicę chłopca: będą dalej szukać jej pamięci.
 }}
 
 {{menu gra=srw-oe

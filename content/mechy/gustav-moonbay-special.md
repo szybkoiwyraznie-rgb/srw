@@ -14,6 +14,8 @@ utworzono: 2026-12-01
 {{skrypt gra=srw-oe
 
 Transportowy [[zoidy|Zoid]] [[moonbay|Moonbay]], przemierzający pustkowia [[planeta-zi|Zi]] pod ochroną [[irvine|Irvine’a]]. W [[srw-oe-ep5-chlopiec-z-planety-zi|spotkaniu z Vanem]] jego właścicielka pilnuje ładunku, ale wobec napadu bandytów sama włącza się do walki.
+
+W [[srw-oe-ep6-czarny-organoid|„Czarnym Organoidzie”]] Gustav przewozi zaopatrzenie do [[new-helic-city|New Helic City]]. Moonbay okazuje dokumenty na republikańskim posterunku, ale grupa zostaje zatrzymana po rozpoznaniu Zeke’a. W walce z Ravenem przewoźniczka broni pojazdu jako swojego źródła utrzymania. Po zwycięstwie nad regularnym wojskiem chce uzupełnić zapasy i ruszyć dalej.
 }}
 
 {{menu gra=srw-oe

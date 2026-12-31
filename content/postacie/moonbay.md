@@ -17,6 +17,10 @@ Przewoźniczka przemierzająca pustkowia [[planeta-zi|Zi]] na [[gustav-moonbay-s
 W [[srw-oe-ep5-chlopiec-z-planety-zi|pierwszej bitwie Vana]] najpierw żąda od Irvine’a ochrony ładunku, a potem sama godzi się walczyć, widząc, że napastnicy nie zamierzają negocjować. Po zwycięstwie chwali talent chłopca i przypomina, że Shield Liger jest najszybszym Zoidem Republiki.
 
 Proponuje wspólny obóz i ostrzega Vana przed sprowadzeniem bandytów do wioski. Choć deklaruje niechęć do interesów bez zysku, oferuje mu pracę ochroniarza. Zgadza się towarzyszyć mu przy pożegnaniu siostry, podczas gdy Zoidy pozostaną poza osadą; akceptuje też upór Fiony, która chce wyruszyć z przyjaciółmi.
+
+W [[srw-oe-ep6-czarny-organoid|„Czarnym Organoidzie”]] przewozi zaopatrzenie do [[new-helic-city|New Helic City]]. Ma przepustkę i list przewozowy, lecz ujawnienie Zeke’a na posterunku zatrzymuje grupę. Chce uniknąć bitwy i opóźnienia transportu, ale atak Ravena wciąga ją w obronę; [[gustav-moonbay-special|Gustav]] jest jej źródłem utrzymania.
+
+Po walce próbuje zaoferować Hermanowi swoje usługi i odpłatnie udostępnić Irvine’a, co najemnik odrzuca. Ostatecznie uzyskuje obietnicę ułatwienia przejazdu, amunicji, paliwa i jedzenia. Zamierza ruszyć po uzupełnieniu zapasów.
 }}
 
 {{menu gra=srw-oe
