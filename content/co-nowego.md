@@ -1,6 +1,6 @@
 # Co nowego
 
-## 2026-12-31 21:27
+## 2026-12-31 21:28
 
 - W [[srw-oe-ep6-czarny-organoid|„Czarnym Organoidzie”]] [[van-flyheight|Van]] poznaje [[rob-herman|Hermana]] i rzuca wyzwanie [[raven|Ravenowi]], który dręczy pokonane [[zoidy|Zoidy]]. Rywal ma własnego Organoida — [[shadow|Shadowa]]; osłona [[shield-liger|Shield Ligera]] pozwala chłopcu odpowiedzieć na jego przewagę.
 - Raven odchodzi dobrowolnie, a drużyna pokonuje pozostałe wojska Imperium. Van wybiera dalszą podróż z [[fiona-elisi-linette|Fioną]] zamiast służby. Herman obiecuje zaopatrzenie i przejazd do [[new-helic-city|New Helic City]], a [[zoid-eve|Zoid Eve]] pozostaje tropem do utraconej pamięci dziewczyny.
