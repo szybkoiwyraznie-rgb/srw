@@ -120,7 +120,7 @@ test('OE 6-3 ilustracje: poprzednie opisy, pełny profil, dziennik i nietykalne 
 });
 
 test('OE 6-3 ilustracje: wszystkie wcześniejsze przypisania manifestu pozostają identyczne', () => {
-  const old = Object.fromEntries(Object.entries(manifest.encje).filter(([slug]) => !Object.hasOwn(expected, slug)));
+  const old = Object.fromEntries(Object.entries(manifest.encje).filter(([slug]) => !Object.hasOwn(expected, slug) && !["dark-horn", "saber-tiger-raven", "raven", "rob-herman", "shadow"].includes(slug)));
   assert.equal(sha(JSON.stringify(old)), "677a288603a07c28957d76e0c91607a447b7d6adb9c401816e077e87c357ba4d");
   assert.deepEqual(manifest.encje['vf-25f-messiah'], ['VF-25F (F).png', 'VF-25F (F) 2.png']);
   assert.deepEqual(manifest.encje['vf-25f-messiah-battroid'], ['VF-25F (B).png', 'VF-25F (B) 2.png']);

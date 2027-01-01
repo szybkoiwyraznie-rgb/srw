@@ -20,6 +20,15 @@ Uzbrojenie obejmuje Crusher Horn oraz hybrydowe działko Vulcan w trybie zwykły
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+![Dark Horn — ilustracja 1 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Dark%20Horn.png)
+
+![Dark Horn — ilustracja 2 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Dark%20Horn%202.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 **Seria:** Zoids: Chaotic Century

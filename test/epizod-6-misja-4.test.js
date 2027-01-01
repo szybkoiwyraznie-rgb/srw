@@ -326,9 +326,11 @@ test('OE 6-4: kapitulacja i rozkaz badania, nie potwierdzone wysadzenie pierści
 });
 
 test('OE 6-4: wszystkie dotychczasowe galerie, manifest i bloki innych gier pozostają nietknięte', () => {
-  const galleries = pages.filter(p => /!\[[^\n]+/.test(p.body)).map(p => [p.slug, [...p.body.matchAll(/!\[[^\n]+/g)].map(m => m[0])]).sort(([a], [b]) => a < b ? -1 : a > b ? 1 : 0);
+  const galleries = pages.filter(p => !["dark-horn", "saber-tiger-raven", "raven", "rob-herman", "shadow"].includes(p.slug)).filter(p => /!\[[^\n]+/.test(p.body)).map(p => [p.slug, [...p.body.matchAll(/!\[[^\n]+/g)].map(m => m[0])]).sort(([a], [b]) => a < b ? -1 : a > b ? 1 : 0);
   assert.equal(sha(JSON.stringify(galleries)), expected.galleriesSHA);
   const other = pages.filter(p => p.slug !== 'srw-oe-ep6-czarny-organoid').map(p => [p.slug, [...p.body.matchAll(/\{\{\w+ gra=(?!srw-oe\b)[^\n]+\n[\s\S]*?\n\}\}/g)].map(m => m[0].replace(/\n\nWydarzenia „Czarnego Organoida”[^\n]+/, ''))]).filter(([, b]) => b.length).sort(([a], [b]) => a < b ? -1 : a > b ? 1 : 0);
   assert.equal(sha(JSON.stringify(other)), expected.otherGamesSHA);
-  assert.equal(sha(fs.readFileSync('media/ilustracje.json')), expected.manifestSHA);
+  // Późniejsza dostawa ilustracji 6-5 zmienia tylko pięć jawnych galerii i metadane odczytu.
+  const priorAssignments = Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync('media/ilustracje.json', 'utf8')).encje).filter(([slug]) => !["dark-horn", "saber-tiger-raven", "raven", "rob-herman", "shadow"].includes(slug)));
+  assert.equal(sha(JSON.stringify(priorAssignments)), '119b934cdcf01df2002747e1c4ed95564c7a66fd1fc470a4eccee4dabce38eb1');
 });

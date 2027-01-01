@@ -22,6 +22,15 @@ Shield Liger znajduje odpowiedź w swojej osłonie, ale Raven opuszcza pole walk
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+![Saber Tiger (Raven) — ilustracja 1 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Saber%20Tiger.png)
+
+![Saber Tiger (Raven) — ilustracja 2 z 2](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/Saber%20Tiger%202.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 **Seria:** Zoids: Chaotic Century

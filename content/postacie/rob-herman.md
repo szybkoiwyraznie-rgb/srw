@@ -21,6 +21,13 @@ Van wybiera jednak obietnicę odzyskania pamięci [[fiona-elisi-linette|Fiony]].
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+![Rob Herman — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Rob%20Herman.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 - **Seria:** Zoids: Chaotic Century

@@ -21,6 +21,13 @@ Nie uznaje rozkazów przybyłego [[oficer-imperium-guylos|oficera Guylos]] i pod
 
 {{menu gra=srw-oe
 
+## Ilustracje
+
+![Raven — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Raven.png)
+}}
+
+{{menu gra=srw-oe
+
 ## Parametry
 
 - **Seria:** Zoids: Chaotic Century

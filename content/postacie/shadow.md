@@ -16,3 +16,9 @@ Czarny [[organoid|Organoid]] towarzyszący [[raven|Ravenowi]]. W [[srw-oe-ep6-cz
 
 Po jego wezwaniu Raven pokazuje Vanowi przewagę swojej maszyny. Fuzja z Organoidem odnawia całe HP i EN Saber Tigera oraz podnosi atak, obronę i celność.
 }}
+{{menu gra=srw-oe
+
+## Ilustracje
+
+![Shadow — ilustracja 1 z 1](https://pub-f065608b5a964f3fb44480d8c9df01de.r2.dev/characters/Shadow.png)
+}}
