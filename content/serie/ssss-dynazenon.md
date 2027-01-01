@@ -19,6 +19,8 @@ Yomogi Asanaka, uczeń publicznego liceum Fujiyokidai, w drodze ze szkoły spoty
 W [[srw-y|Super Robot Wars Y]] pierwsi pojawiają się [[yomogi-asanaka|Yomogi Asanaka]] i głodny [[gauma|Gauma]], którzy w [[miasto-yagami|mieście Yagami]] są świadkami ataku [[val-x|VAL-X]] i uniesienia miasta w powietrze na pokładzie [[a-advent|A. Adventu]]. W [[srw-y-ep1-misja-2a-przebudzenie-niebianskiego-demona|misji „Przebudzenie niebiańskiego demona”]] na placu miejskim słuchają wystąpienia [[echika-y-franburnett|Echiki]] pozostali mieszkańcy związani z serią: Yomogi ze swoją [[matka-yomogiego|matką]], jego koleżanka z klasy [[yume-minami|Yume Minami]] z przyjaciółką [[mei|Mei]], a także bezrobotny [[koyomi-yamanaka|Koyomi Yamanaka]] i jego kuzynka, gimnazjalistka [[chise-asukagawa|Chise Asukagawa]]. Gauma wpada na placu na [[cross-tsukinowa|Crossa Tsukinowę]], a Yomogi przed wybuchem pod kopułą wskazuje [[takuma-nagare|Takumie]] sklep Yuri Mart, w którym dorabia.
 
 W [[srw-y-ep1-misja-3a-smok-z-polaczenia|„Smoku z połączenia”]] [[dynazenon|Dynazenon]] broni kopuły przed kaiju. Wśród kaiju atakujących kopułę jest [[shalbandes|Shalbandes]]. Po drugiej stronie [[onija|Onija]] złości się z powodu utraty potworów; [[sizumu|Sizumu]] zastanawia liczba kaiju w mieście. [[mujina|Mujina]] słucha, jak [[juuga|Juuga]] proponuje obrać miasto za bazę.
+
+W [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym zaufano”]] załoga Dynazenona wspiera Mutropolis, a Chise pomaga Echice zobaczyć w A. Advencie dar od obojga rodziców. Nie jest to powtórzenie kolejnego ataku kaiju z serialu.
 }}
 
 {{zrodlo gra=wspolne

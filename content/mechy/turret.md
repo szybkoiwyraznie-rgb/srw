@@ -5,7 +5,7 @@ tytul: Turret (Wieżyczka uniwersalna)
 gry: [srw-oe]
 piloci: []
 w_gre:
-  srw-oe: '{"dostawa": "dostawy/srw-oe/dostawa_1_2.txt", "profil": "Turret (Wieżyczka uniwersalna)", "dane": "### Macierzyste zdolności maszyny\n- **Obiekt stały (bez poziomu):** Odporn.: \"Przebicie\" \" Pchnięcie\", \" Rzut\"<br>Nie może unikać ataków\n### Uzbrojenie i wymienione działania\n#### Broń i działania z niezerowym selektorem\n| Miejsce | Nazwa | Moc bazowa | Zasięg | Trafienie | EN | Morale | Warunek | Zdolności — opisy bazowe |\n| ------: | ------- | ---------: | :----: | --------: | --: | -----: | --------------- | ------------------------------------------------------------------------ |\n| 0 | Ostrzał | 900 | 3–8 | +40 | 5 | — | Brak w tym polu | **Na okręty (poziom bazowy 1):** \"Okręt-matka\" \"Okręt\": Cel+70% Atk x1.8 |"}'
+  srw-oe: '{"dostawa": "dostawy/srw-oe/OE_5_4.md", "profil": "Turret (Wieżyczka uniwersalna)", "dane": "**Seria:** ---\n\n### Macierzyste zdolności maszyny\n\n- **Obiekt stały (bez poziomu):** Odporn.: \"Przebicie\" \" Pchnięcie\", \" Rzut\"  \n  Nie może unikać ataków\n\n### Uzbrojenie i wymienione działania\n\n#### Broń i działania z niezerowym selektorem\n\n| Miejsce | Nazwa   | Moc bazowa | Zasięg | Trafienie |  EN | Morale | Warunek         | Zdolności — opisy bazowe                                                 |\n| ------: | ------- | ---------: | :----: | --------: | --: | -----: | --------------- | ------------------------------------------------------------------------ |\n|       0 | Ostrzał |        900 |  3–8   |       +40 |   5 |      — | Brak w tym polu | **Na okręty (poziom bazowy 1):** \"Okręt-matka\" \"Okręt\": Cel+70% Atk x1.8 |"}'
 pochodzenie: menu
 tagi: [one-year-war, bezzalogowy]
 utworzono: 2026-10-22
@@ -13,6 +13,8 @@ utworzono: 2026-10-22
 {{skrypt gra=srw-oe
 
 W misji nad Azją Środkową baterie wieżyczek biorą udział w ostrzale [[white-base|White Base]]. [[bright-noa|Bright]] prosi wtedy [[hayato-kobayashi|Hayato]], by [[guntank|Guntank]] zniszczył umocnienia.
+
+W [[srw-oe-ep5-zrodla-ambicji|buncie na Odonie]] wieżyczki stanowią część automatycznej obrony uruchomionej przez [[inge-riemann|Riemanna]]. Strzelają bez rozróżnienia do żołnierzy bazy, zmuszając [[chirico-cuvie|Chirico]] i jego towarzyszy do ucieczki poza jej obszar.
 }}
 
 {{menu gra=srw-oe

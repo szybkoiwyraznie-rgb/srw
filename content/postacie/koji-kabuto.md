@@ -18,6 +18,8 @@ utworzono: 2026-10-27
 Pilot [[mazinger-z|Mazingera Z]] z [[instytut-energii-fotonowej|Instytutu Energii Fotonowej]]. W [[srw-oe-ep2-grozba-pod-ziemia|scenie „Groźba pod ziemią”]] w samą porę strąca potwora, który przyczepił się do [[go-saurer|Go-Saurera]], po czym od razu staje do obrony podziemnej pieczary u boku [[raijin-oh|Raijin-Oha]], [[go-saurer|Go-Saurera]], [[shin-getter-1|Shin Gettera-1]], [[connect-force|Connect]] oraz [[gurren-lagann|Gurren Laganna]] i w imieniu Instytutu dołącza do działań [[connect-force|Connect]], wstrzymując fale wrogów do chwili rozbicia bram [[mucus|Mucus]].
 
 W samolocie transportowym wracającym przez atmosferę na [[stacja-connect|stację]] potwierdza znajomość załogi Gettera — cieszy się, że [[go|Go]], [[kei|Kei]] i [[gai|Gai]] wchodzą do [[connect-force|Connect]] — i z uznaniem słucha, jak [[gai|Gai]] opisuje wspólny oddział obronny powołany na wypadek nowej ofensywy sił zagrażających ludzkości.
+
+Po [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] podziwia [[ranka-lee|Rankę]] i [[sheryl-nome|Sheryl]] za śpiew przez całą bitwę. Wyjaśnienia [[albatro-null-eiji-asuka|Eijiego]], [[alto-saotome|Alta]] i [[luca-angeloni|Luki]] pozwalają mu zrozumieć, jak bardzo obie przywykły do niebezpieczeństwa.
 }}
 
 {{skrypt gra=srw-y

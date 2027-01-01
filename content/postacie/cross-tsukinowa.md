@@ -19,6 +19,8 @@ W [[srw-y-ep1-misja-2a-przebudzenie-niebianskiego-demona|misji „Przebudzenie n
 W [[srw-y-ep1-misja-3a-smok-z-polaczenia|„Smoku z połączenia”]] bierze od [[echika-y-franburnett|Echiki]] całą walkę z kaiju („Kaiju zostawcie nam!”), prosi [[echika-y-franburnett|Echikę]] o otwarcie części kopuły, żeby wypchnąć potwory na zewnątrz, i kończy starcie własną maszyną. Po nim przyjmuje [[gauma|Gaumę]] i czwórkę pilotów [[dynazenon|Dynazenona]] na pokładzie [[a-advent|A. Adventu]], zapewniając, że za pomoc nic złego ich nie spotka.
 
 W [[srw-y-ep1-misja-4-drzwi-staja-otworem|misji „Drzwi stają otworem”]] likwiduje techniką „Ninja Art: Yumihari” ósmego androida-szpiega ([[agent|Agenta]]) z wbudowanym samozniszczeniem, który przeniknął na A. Advent wraz z nowymi mieszkańcami, a chwilę później wpada na [[domon-kasshu|Domona Kasshu]] — dawnego znajomego z [[devil-gundam-incident|incydentu z Dark Gundamem]]. W krytycznej chwili bitwy pod Tokio sprowadza na mostek [[novey-dickens|Noveya Dickensa]] i [[mina-narive|Minę Narive]] (ocalałych z [[31-samodzielny-korpus|31. Samodzielnego Korpusu]]), dostrzega w boju związek funkcji [[lunedrache|Lunedrache]] z urodzinowym prezentem Echiki, rozmawia z [[heero-yuy|Heero Yuyem]] o pojawieniu się [[chang-wufei|Wufeia]] ścigającego [[suzaku-kururugi|Zero]], a w finale popiera decyzję Echiki o niepodległości A. Adventu.
+
+W [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym zaufano”]] śni o brutalnym treningu NINJA i o konieczności ochrony Echiki, swojej siostry. Po przybyciu do Mutropolis popiera decyzję o pomocy obrońcom i komplementuje kapelusz przewodniczącej. W hangarze pyta o jej matkę, przeprasza za nietakt i ponawia obietnicę obrony A. Adventu.
 }}
 
 {{menu gra=srw-y

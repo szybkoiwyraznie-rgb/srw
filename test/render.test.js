@@ -112,7 +112,8 @@ test('wyszukiwanie znajduje po tytule i po treści', () => {
 });
 
 test('dziennik zmian i strona „o bazie\" się renderują', () => {
-  assert.match(renderCoNowego(), /2026-10-17/);
+  const daty = wczytajCoNowego({ root: ROOT }).map(w => w.data).sort();
+  assert.ok(renderCoNowego().includes(daty[0]), 'najstarszy potwierdzony zapis, bez zamrażania dawnej błędnej daty');
   assert.match(renderOBazie(), /Znaczniki pochodzenia/);
 });
 

@@ -19,6 +19,8 @@ Członek załogi [[white-base|White Base]] obsługujący stanowisko wykrywania. 
 Podczas startu z [[white-base|White Base]] wykrywa przechwytujące siły wroga, a po walce potwierdza na mostku, że dane o [[black-tri-stars|Black Tri-Stars]] pochodzą z [[jaburo|Jaburo]]. Gdy [[amuro-ray|Amuro]] przecina zapalnik [[h-bomb-missile|pocisku termojądrowego]], Oscar obserwuje spadek jego temperatury.
 
 W [[srw-oe-ep4-szpony-invaderow|scenie „Szpony Invaderów”]] Oscar rozpoznaje przed [[white-base|White Base]] anomalię, która okazuje się bramą [[mucus-gate-s-in|Mucus Gate]], a po walce jako pierwszy potwierdza jej zniszczenie.
+
+W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] namierza [[pancernik-kosmiczny-klasy-lesrion|balarancki pancernik]] i maszyny na ziemi oraz w powietrzu. Ostrzega o AT na tyłach i flance [[white-base|White Base]], a później potwierdza zniszczenie wrogiego okrętu.
 }}
 
 {{zrodlo gra=wspolne

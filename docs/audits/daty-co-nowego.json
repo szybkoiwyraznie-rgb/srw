@@ -1,0 +1,2200 @@
+{
+  "wersja": 1,
+  "baza": "348c91ca7f90473aadfe3f830017f085787f5fc7",
+  "strefa": "Europe/Warsaw",
+  "znaczenie": "Pierwszy udokumentowany zapis wpisu w Git; nie czas rozegrania ani wdrożenia witryny.",
+  "liczbaSprawdzonychCommitow": 398,
+  "liczbaSprawdzonychPR": 48,
+  "wpisy": [
+    {
+      "poprzedniNaglowek": "2026-12-01 22:52",
+      "naglowek": "2026-12-26 12:58",
+      "commit": "348c91ca7f90473aadfe3f830017f085787f5fc7",
+      "zapisano": "2026-12-26T11:58:09Z",
+      "pullRequest": 57,
+      "naglowekWZrodle": "2026-12-01 22:52",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "a146a668e18b19a6da2356f348bae66c6ee8b9f9e82cef22b643bd5e4343ff8c"
+    },
+    {
+      "poprzedniNaglowek": "2026-12-01 22:51",
+      "naglowek": "2026-12-25 13:59",
+      "commit": "25418ea7f473cbd0691d9d1c61f04d78bee86bb8",
+      "zapisano": "2026-12-25T12:59:50Z",
+      "pullRequest": 57,
+      "naglowekWZrodle": "2026-12-01 22:51",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "2a7cf2ec12530ae797741363825312d47be561e2c6324bca56ceae639b7a180e"
+    },
+    {
+      "poprzedniNaglowek": "2026-12-01 22:50",
+      "naglowek": "2026-12-22 23:33",
+      "commit": "fc79c62cb7beda4c8b46958b0cb59dcaf870767e",
+      "zapisano": "2026-12-22T22:33:18Z",
+      "pullRequest": 57,
+      "naglowekWZrodle": "2026-12-01 22:50",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "d4a3e3781c2a452de352431fcac45110caa7880b5d346bbef22962398152edb2"
+    },
+    {
+      "poprzedniNaglowek": "2026-12-01 22:49",
+      "naglowek": "2026-12-20 21:12",
+      "commit": "ab3ec8a0e980abee102c213f03d2ff7c9a7c237e",
+      "zapisano": "2026-12-20T20:12:29Z",
+      "pullRequest": 57,
+      "naglowekWZrodle": "2026-12-01 22:49",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "9ffa54d8c5f5d0516795b13cfb7856fa1e904c072784c3d6cd99d81244589c07"
+    },
+    {
+      "poprzedniNaglowek": "2026-12-01 22:48",
+      "naglowek": "2026-12-19 18:12",
+      "commit": "fabb215aba7af24bde359a6f37d0da00f4a99a96",
+      "zapisano": "2026-12-19T17:12:23Z",
+      "pullRequest": 57,
+      "naglowekWZrodle": "2026-12-01 22:48",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "7370561d5a7e987796db584a142b6f80978c7bf327fd65ef282bf65f6e6994a1"
+    },
+    {
+      "poprzedniNaglowek": "2026-12-01 22:47",
+      "naglowek": "2026-12-16 21:39",
+      "commit": "8ab507e60610dc66f8a1a1500c6279a22221bcd0",
+      "zapisano": "2026-12-16T20:39:59Z",
+      "pullRequest": 57,
+      "naglowekWZrodle": "2026-12-01 22:47",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "932b52e9ca7aaf7e81e10232168c3bb0b959b26393e98d13763adae6152efe57"
+    },
+    {
+      "poprzedniNaglowek": "2026-12-01 22:46",
+      "naglowek": "2026-12-16 15:08",
+      "commit": "408c07488d703addf4b0cd166c86e9ef40f162c0",
+      "zapisano": "2026-12-16T14:08:22Z",
+      "pullRequest": 57,
+      "naglowekWZrodle": "2026-12-01 22:46",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "37bcc14fd0d1ea982c6c5b9539072cc1ffe63781ac5ef32bf0f632b4cae7e79a"
+    },
+    {
+      "poprzedniNaglowek": "2026-12-01 22:45",
+      "naglowek": "2026-12-15 00:07",
+      "commit": "983965b1548351ca79d5bb6ab25e55390c0750bb",
+      "zapisano": "2026-12-14T23:07:29Z",
+      "pullRequest": 57,
+      "naglowekWZrodle": "2026-12-01 22:45",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "5280b5075adc8274d5d375f048a590e2edb66de16f2e2f7e39ddf4c7f948f113"
+    },
+    {
+      "poprzedniNaglowek": "2026-12-01 22:44",
+      "naglowek": "2026-12-14 23:50",
+      "commit": "b48a256f41c64d352d93af9a9344b03a048320ac",
+      "zapisano": "2026-12-14T22:50:56Z",
+      "pullRequest": 57,
+      "naglowekWZrodle": "2026-12-01 22:44",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "5b4edab0d31b536a844de5efe092145b487879149d7aa5b0af2a3bb21cddb100"
+    },
+    {
+      "poprzedniNaglowek": "2026-12-01 22:43",
+      "naglowek": "2026-12-13 13:23",
+      "commit": "40c52804fa61cc2e4808ee096f5d8567e9b35ccc",
+      "zapisano": "2026-12-13T12:23:19Z",
+      "pullRequest": 57,
+      "naglowekWZrodle": "2026-12-01 22:43",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "afba562a077531bcce826d305cafe1812dc85dc6691a8fad31f4392fb5bc9902"
+    },
+    {
+      "poprzedniNaglowek": "2026-12-01 22:42",
+      "naglowek": "2026-12-07 21:30",
+      "commit": "68406eeb92d8e4584a14336f1818b85eaea29b57",
+      "zapisano": "2026-12-07T20:30:22Z",
+      "pullRequest": 57,
+      "naglowekWZrodle": "2026-12-01 22:42",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "60c03879c897db1d7e3acbde12bd7413fbb674192981f1d689ef1a5507126d4b"
+    },
+    {
+      "poprzedniNaglowek": "2026-12-01 22:41",
+      "naglowek": "2026-12-07 21:24",
+      "commit": "375a85a68d55dcc7646e1e8b781fd68f9e351ba5",
+      "zapisano": "2026-12-07T20:24:27Z",
+      "pullRequest": 57,
+      "naglowekWZrodle": "2026-12-01 22:41",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "b035ebe87b4272a4aa99780b2726fc3eaf8bd1ff4d190d25e3778b75bb73c882"
+    },
+    {
+      "poprzedniNaglowek": "2026-12-01 22:40",
+      "naglowek": "2026-12-05 11:45",
+      "commit": "7ce3e5b3e4d2e0bddfb968b6531088a2ac6f41dc",
+      "zapisano": "2026-12-05T10:45:33Z",
+      "pullRequest": 57,
+      "naglowekWZrodle": "2026-12-01 22:40",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "2bd2a5d25cb0d3d680221d773a5951920d8d0c1cda5ce1982cb2d4773610abe8"
+    },
+    {
+      "poprzedniNaglowek": "2026-12-01 22:39",
+      "naglowek": "2026-12-01 22:41",
+      "commit": "a2aa14b42455b86ac6d6c413be37aada34f59642",
+      "zapisano": "2026-12-01T21:41:22Z",
+      "pullRequest": 57,
+      "naglowekWZrodle": "2026-12-01 22:39",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "cb5dcda908809d34bf1096fc1bc548700388d92f917c423c1f763d7a0398698a"
+    },
+    {
+      "poprzedniNaglowek": "2026-12-01 22:37",
+      "naglowek": "2026-12-01 22:38",
+      "commit": "0772e21564ef1983f9ed16d1ea39b2e360bfbcc9",
+      "zapisano": "2026-12-01T21:38:49Z",
+      "pullRequest": 57,
+      "naglowekWZrodle": "2026-12-01 22:37",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "397912ebdaa0c0f1dc080c62fc5822e76f176895155ae72a9234ccf8f4892655"
+    },
+    {
+      "poprzedniNaglowek": "2026-12-01 22:33",
+      "naglowek": "2026-12-01 22:35",
+      "commit": "b3b56a0ddc13eb2fd90dc46d26979bd8461dac27",
+      "zapisano": "2026-12-01T21:35:23Z",
+      "pullRequest": 57,
+      "naglowekWZrodle": "2026-12-01 22:33",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "cd96fc3552b6767585c79d74574a01d2dcc693506fbb97fe579d8bd89a034387"
+    },
+    {
+      "poprzedniNaglowek": "2026-12-01 22:31",
+      "naglowek": "2026-12-01 22:32",
+      "commit": "bc37b27781fc44934b2b6bcf51e56906cc9e8606",
+      "zapisano": "2026-12-01T21:32:21Z",
+      "pullRequest": 57,
+      "naglowekWZrodle": "2026-12-01 22:31",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "5c0f59d0e1c5bbd35930f8955fa537063e01245a5d7751c8250d2f96d750c323"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-27 21:45",
+      "naglowek": "2026-11-29 21:47",
+      "commit": "001007c24c05128739f626a8e33e446356b54bc3",
+      "zapisano": "2026-11-29T20:47:32Z",
+      "pullRequest": 54,
+      "naglowekWZrodle": "2026-11-27 21:45",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "d2caf380694fefc95224a17791534107185060d320477f4e09b9357ea631f4b1"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-27 18:22",
+      "naglowek": "2026-11-27 18:25",
+      "commit": "25980fbe362b0ad74f5cd4a14390cac696b6a087",
+      "zapisano": "2026-11-27T17:25:25Z",
+      "pullRequest": 52,
+      "naglowekWZrodle": "2026-11-27 18:22",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "af16efe5956a452ebd1d3fa721a368d151de887ad31825e420ad3b36c45e8dde"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-25 20:24",
+      "naglowek": "2026-11-25 20:29",
+      "commit": "615b9d866fede8dc4fced5a34fdd11e2d6addba3",
+      "zapisano": "2026-11-25T19:29:58Z",
+      "pullRequest": 52,
+      "naglowekWZrodle": "2026-11-25 20:24",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "5c978e661643fedc0c68a72fb615d270829701eeab829938dbcbf3b2b9289ad1"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-25 20:21",
+      "naglowek": "2026-11-25 20:22",
+      "commit": "80426c750faed52a1fc55926a91f1b5061aeb04c",
+      "zapisano": "2026-11-25T19:22:14Z",
+      "pullRequest": 52,
+      "naglowekWZrodle": "2026-11-25 20:21",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "bff9eeea04328e545797760a59087fd0f2e212dc7ee53eaf325bd846b28692bf"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-25 20:18",
+      "naglowek": "2026-11-25 20:20",
+      "commit": "85c0be5e44447f0c8fa78521aac9edf1fc3803ff",
+      "zapisano": "2026-11-25T19:20:13Z",
+      "pullRequest": 52,
+      "naglowekWZrodle": "2026-11-25 20:18",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "c691dc5ec02878541e1f3c9ffe4d30ac045e23a5b61bd0ff35abd593146b8508"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-25 20:04",
+      "naglowek": "2026-11-25 20:04",
+      "commit": "bc3d42c28cae8a21341b5a57d49c4b610b0ce7c6",
+      "zapisano": "2026-11-25T19:04:28Z",
+      "pullRequest": 52,
+      "naglowekWZrodle": "2026-11-25 20:04",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "b12a52ca8f46a620ccc1cde130f396936b8f653d474b9e7536c76bffa164bcbe"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-25 19:59",
+      "naglowek": "2026-11-25 20:04",
+      "commit": "bc3d42c28cae8a21341b5a57d49c4b610b0ce7c6",
+      "zapisano": "2026-11-25T19:04:28Z",
+      "pullRequest": 52,
+      "naglowekWZrodle": "2026-11-25 19:59",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "aa9c97a3f42df33cd44853a1a8a9980029a1616ab637b9dbb887fe119b150f42"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-25 19:55",
+      "naglowek": "2026-11-25 19:56",
+      "commit": "4506f1fa7a58df6134c41597208176074670ec47",
+      "zapisano": "2026-11-25T18:56:39Z",
+      "pullRequest": 52,
+      "naglowekWZrodle": "2026-11-25 19:55",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "33d92ee4351ed5bbe514801637de1ad605c7408d94620c3617764633aea194ca"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-25 18:20",
+      "naglowek": "2026-11-25 19:20",
+      "commit": "0e47668fdd9f6d72aadd6939bcb8c52a015fa0d7",
+      "zapisano": "2026-11-25T18:20:59Z",
+      "pullRequest": 51,
+      "naglowekWZrodle": "2026-11-23 23:56",
+      "metoda": "earlier-identical-body",
+      "sha256Tresci": "56e6df2fc1a571a6504c29b6457c027a64220bda0fa0056011f830c574ff4ad8"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-24 00:10",
+      "naglowek": "2026-11-24 09:05",
+      "commit": "63a1bad83d0bb01f4e3530ed763f1cab61f157d9",
+      "zapisano": "2026-11-24T08:05:15Z",
+      "pullRequest": 51,
+      "naglowekWZrodle": "2026-11-24 00:10",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "db400543897beb53db9dd2799151d5e42c869d0ef9f71a9b709233411982fea2"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-23 23:55",
+      "naglowek": "2026-11-24 08:48",
+      "commit": "98a4ba0fe551180e72f7e69b7f0635b4820394b2",
+      "zapisano": "2026-11-24T07:48:35Z",
+      "pullRequest": 51,
+      "naglowekWZrodle": "2026-11-23 23:55",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "0ba44fb1efdadb2d8c2ee1f20f6bed2446abcc778dfd2de4a034c3cd5eb4e51b"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-23 23:50",
+      "naglowek": "2026-11-24 08:45",
+      "commit": "efecf3bdf726308ce270abfa21e61113951186e5",
+      "zapisano": "2026-11-24T07:45:54Z",
+      "pullRequest": 51,
+      "naglowekWZrodle": "2026-11-23 23:50",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "3661af779f02d56e1105200f1502270e1284de6ebeef5f418e0b432657d5f9ab"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-23 23:36",
+      "naglowek": "2026-11-24 00:45",
+      "commit": "605a32b90a86a3301e6d2c250a68ad501b4a1101",
+      "zapisano": "2026-11-23T23:45:09Z",
+      "pullRequest": 51,
+      "naglowekWZrodle": "2026-11-23 23:36",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "49bf0d648628f3b54578ecf6858b89ba7d5ac11e7b59af2d863bee237bb630af"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-22 22:30",
+      "naglowek": "2026-11-23 19:17",
+      "commit": "883ab837cc56dd2c85ca2c1dfbfaeb2c967b65cd",
+      "zapisano": "2026-11-23T18:17:07Z",
+      "pullRequest": 50,
+      "naglowekWZrodle": "2026-11-22 22:30",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "b0eb34f6155d9837477eb5bef41eeb843b39dd540d1515ded0d9154e8ec75f68"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-22 21:20",
+      "naglowek": "2026-11-22 21:32",
+      "commit": "2468b7815b683478773f0082490dac23edc92571",
+      "zapisano": "2026-11-22T20:32:33Z",
+      "pullRequest": 50,
+      "naglowekWZrodle": "2026-11-22 21:20",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "14292a9d9e3d9baae7c6913511abbe4f7262584d8c9eafe420399dd8d1a23b8b"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-22 21:05",
+      "naglowek": "2026-11-22 20:32",
+      "commit": "58a5202654bc85e307bb986e05ea2449ed7ac932",
+      "zapisano": "2026-11-22T19:32:15Z",
+      "pullRequest": 49,
+      "naglowekWZrodle": "2026-11-22 21:05",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "0de4837290e614dcf1246feff0bb3d211b1cee630c81addf3462dd04d03589b4"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-22 20:40",
+      "naglowek": "2026-11-22 20:27",
+      "commit": "8f9652b84dd02543559267a032dc54e4f1063ef3",
+      "zapisano": "2026-11-22T19:27:10Z",
+      "pullRequest": 49,
+      "naglowekWZrodle": "2026-11-22 20:40",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "3c1e8dbaa59b4dfc563ea421bf95c3590b1a17c4e065223b6648159ed5c88823"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-22 20:10",
+      "naglowek": "2026-11-22 20:24",
+      "commit": "c5cf3f0e2ab91c2c3744120b4a00e8420c62f800",
+      "zapisano": "2026-11-22T19:24:21Z",
+      "pullRequest": 49,
+      "naglowekWZrodle": "2026-11-22 20:10",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "beaf13c09edd4b296d5d75aacef2c3891d3917881911f4417c4057714250ba02"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-21 01:10",
+      "naglowek": "2026-11-21 21:03",
+      "commit": "1c6a05c803f751d24d0f8789bf2520c3844bfe7f",
+      "zapisano": "2026-11-21T20:03:47Z",
+      "pullRequest": 49,
+      "naglowekWZrodle": "2026-11-21 01:10",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "4d3d93bee28322395297123db0881f547dee3268ce9b1f8ca8cd60ed8da681ed"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-21 00:45",
+      "naglowek": "2026-11-21 20:47",
+      "commit": "7710fe8437cabbde6d3f316749e94826a271a01c",
+      "zapisano": "2026-11-21T19:47:13Z",
+      "pullRequest": 49,
+      "naglowekWZrodle": "2026-11-21 00:45",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "5427f27bd6f649ac9e859f86b31b382a47fac1e4e16ab02b0bd563dc9b043851"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-21 00:20",
+      "naglowek": "2026-11-21 20:42",
+      "commit": "81c03e4c7102bae4bc0657a046973c0d5e40d620",
+      "zapisano": "2026-11-21T19:42:37Z",
+      "pullRequest": 49,
+      "naglowekWZrodle": "2026-11-21 00:20",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "7546baafb4b4506a9a9a3ea63fa0707afe98026db9b712c80abc9c6244a2602e"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-20 23:45",
+      "naglowek": "2026-11-21 11:16",
+      "commit": "755cfc85eba9672cb1d7122387ac55e25d92ea2c",
+      "zapisano": "2026-11-21T10:16:15Z",
+      "pullRequest": 49,
+      "naglowekWZrodle": "2026-11-20 23:45",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "7fe6aff6ed1a122105843de594cd4e68e0f37f66770bdde5c6d95b121b2c7a96"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-20 23:05",
+      "naglowek": "2026-11-20 22:52",
+      "commit": "d3b984ecc2cc8de2ee0abbc34473baa00bec08ce",
+      "zapisano": "2026-11-20T21:52:11Z",
+      "pullRequest": 49,
+      "naglowekWZrodle": "2026-11-20 23:05",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "4b7d784e665901faa0fd9d4ea6df24110a1dcff00decc07a893372f8e4a45fdc"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-20 22:55",
+      "naglowek": "2026-11-20 22:42",
+      "commit": "fd18377c16e69e6ed733d3f152f73a75b766fc76",
+      "zapisano": "2026-11-20T21:42:02Z",
+      "pullRequest": 49,
+      "naglowekWZrodle": "2026-11-20 22:55",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "1cbca6e32439cc4cbbecdcae9ea3ac5835964a1e52cbf8ffecebc85b5b87c40c"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-20 22:45",
+      "naglowek": "2026-11-20 22:37",
+      "commit": "233c10756fa703d04bec3497b2aaee8fc98e3641",
+      "zapisano": "2026-11-20T21:37:48Z",
+      "pullRequest": 49,
+      "naglowekWZrodle": "2026-11-20 22:45",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "f19ff5d6cd1335ce09ca8f0869cc324766f48943f5c43d2f31ee2147b87b24f7"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-20 22:40",
+      "naglowek": "2026-11-20 22:36",
+      "commit": "f246f5915ef5de058c4983667bae9e70d4928f56",
+      "zapisano": "2026-11-20T21:36:28Z",
+      "pullRequest": 49,
+      "naglowekWZrodle": "2026-11-20 22:40",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "0fc124b9575bba59031651e367078ffcb8887b2b539dabcccb13f770f65799cd"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-20 22:35",
+      "naglowek": "2026-11-20 22:33",
+      "commit": "4361ee6eb5e19747f3b13d1fcdd5689ffe98c6a6",
+      "zapisano": "2026-11-20T21:33:29Z",
+      "pullRequest": 49,
+      "naglowekWZrodle": "2026-11-20 22:35",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "6abf6153d8ebef1e2d454615be8139fcb4c7b17eeeff6b667cb714aeb2be38c1"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-20 22:10",
+      "naglowek": "2026-11-20 22:09",
+      "commit": "d7316f935ab25a17bc7c54812957e55cba48061c",
+      "zapisano": "2026-11-20T21:09:16Z",
+      "pullRequest": 49,
+      "naglowekWZrodle": "2026-11-20 22:10",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "f64c872683f05864b70a0940578e09f4155dac4fe3d00796868a8657d51f95cf"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-20 21:58",
+      "naglowek": "2026-11-20 22:03",
+      "commit": "127adcdf818c421711d49944e71f2e436426775d",
+      "zapisano": "2026-11-20T21:03:39Z",
+      "pullRequest": 49,
+      "naglowekWZrodle": "2026-11-20 21:58",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "a7603cabee8b9e3af07c918f7e214d16d86f1602e0bf147aa6310fde2893239e"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-20 00:20",
+      "naglowek": "2026-11-20 21:47",
+      "commit": "fe2bdffaed8be2eb5d675fcd254b16f91a5d4720",
+      "zapisano": "2026-11-20T20:47:52Z",
+      "pullRequest": 48,
+      "naglowekWZrodle": "2026-11-20 00:20",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "af36f5e0fa00c1fcebfe7cb70cee1c0608fc255ae98668ea363fc8a65676afc3"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-19 22:45",
+      "naglowek": "2026-11-20 21:18",
+      "commit": "87555835036d7f728f89a400e6b80aefed45c327",
+      "zapisano": "2026-11-20T20:18:58Z",
+      "pullRequest": 48,
+      "naglowekWZrodle": "2026-11-19 22:45",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "064a1403dcd742ae9a7dffb55c564b934f281df4df27be9c1f18bc62069fa14a"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-19 22:10",
+      "naglowek": "2026-11-20 14:14",
+      "commit": "ab87b8f1f49278305acb02c41593542022523061",
+      "zapisano": "2026-11-20T13:14:03Z",
+      "pullRequest": 48,
+      "naglowekWZrodle": "2026-11-19 22:10",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "425d30f8708abeeabfbe1ef475a4ad9708094f86b7f4d30b72398cb06e9e3830"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-19 21:20",
+      "naglowek": "2026-11-19 18:21",
+      "commit": "5a99076522854064692e2cf105c54032acbf3a4e",
+      "zapisano": "2026-11-19T17:21:21Z",
+      "pullRequest": 48,
+      "naglowekWZrodle": "2026-11-19 21:20",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "08e43a2a6114eee4c2804bbcc88f36d3fcc3020cf38b4e97dd55e2291a401359"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-19 20:55",
+      "naglowek": "2026-11-19 18:13",
+      "commit": "d69d37ba74ab31ec6d16c0e87eab0b6e306a1234",
+      "zapisano": "2026-11-19T17:13:23Z",
+      "pullRequest": 48,
+      "naglowekWZrodle": "2026-11-19 20:55",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "77ad903dba4ec6b7c5dc699880cb0787c9847ebdc7eee6115964045615aa008e"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-19 20:30",
+      "naglowek": "2026-11-19 18:07",
+      "commit": "66dd418c89ebb4d0eeaed599555d1f44faffc911",
+      "zapisano": "2026-11-19T17:07:51Z",
+      "pullRequest": 48,
+      "naglowekWZrodle": "2026-11-19 20:30",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "29315c026ccd86d5a85472d44f10cbb0f9ebbae36e4153ced0b0d80fb10a946f"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-19 20:00",
+      "naglowek": "2026-11-19 17:41",
+      "commit": "4cfb39fc0acf6965ebd3954e2875fe855c91ffed",
+      "zapisano": "2026-11-19T16:41:02Z",
+      "pullRequest": 48,
+      "naglowekWZrodle": "2026-11-19 20:00",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "d3e498992d31c33c3ce19b30687263c746dd8fd0a033e9e164ed57e8ba839b11"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-19 19:35",
+      "naglowek": "2026-11-19 17:39",
+      "commit": "ef271067c516fce57d4067c72828c5fffbb71202",
+      "zapisano": "2026-11-19T16:39:07Z",
+      "pullRequest": 48,
+      "naglowekWZrodle": "2026-11-19 19:35",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "641b9023378193d4168a2c502d08a74f36dfbbc2cdc1a22832bb02756208f0d4"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-19 19:05",
+      "naglowek": "2026-11-19 17:37",
+      "commit": "8a98e6597f07485578ba15f570aaf986912e5132",
+      "zapisano": "2026-11-19T16:37:05Z",
+      "pullRequest": 48,
+      "naglowekWZrodle": "2026-11-19 19:05",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "f87d081b164712bb2d2dc162cb5aba60423484cc1adb45061c22b280c6d6e3e7"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-19 18:40",
+      "naglowek": "2026-11-19 17:34",
+      "commit": "7c859506637b91f218c32262f6fe33ecefcba700",
+      "zapisano": "2026-11-19T16:34:41Z",
+      "pullRequest": 48,
+      "naglowekWZrodle": "2026-11-19 18:40",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "699940905ba64a14b1ea26c366725746bcc89e2b51e257cc3e130d4b36e64d7b"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-19 18:05",
+      "naglowek": "2026-11-19 17:31",
+      "commit": "ca4326918838ab64f95bb0dde74e7f9b73836af5",
+      "zapisano": "2026-11-19T16:31:53Z",
+      "pullRequest": 48,
+      "naglowekWZrodle": "2026-11-19 18:05",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "9318da404c89b4cb458ffeb362c9f5c474104e6cb7da34d5e1c38868849a8189"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-19 16:12",
+      "naglowek": "2026-11-19 16:14",
+      "commit": "44b2f3df2df6017f12b697ff7066fe88b6e93931",
+      "zapisano": "2026-11-19T15:14:15Z",
+      "pullRequest": 46,
+      "naglowekWZrodle": "2026-11-19 16:12",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "16de89d5cd33220101b94a02d52cafebeaadfae8f657b65764d10ddac3414e37"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-19 16:04",
+      "naglowek": "2026-11-19 16:05",
+      "commit": "32092d2ef5d530350a184903187a69b39fdd0500",
+      "zapisano": "2026-11-19T15:05:24Z",
+      "pullRequest": 46,
+      "naglowekWZrodle": "2026-11-19 16:04",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "cb6d267cfbfffee13596c219528e9d674c990cc61fe0d36d592d152140d0df19"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-19 15:50",
+      "naglowek": "2026-11-19 15:52",
+      "commit": "1866f6feecbc36298573ccb44d69cf32d60e38ff",
+      "zapisano": "2026-11-19T14:52:32Z",
+      "pullRequest": 46,
+      "naglowekWZrodle": "2026-11-19 15:50",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "313062813983dbad0cca889858d1f8d18adb6591ebfbca63643e22c2315623ef"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-19 15:36",
+      "naglowek": "2026-11-19 15:41",
+      "commit": "09352dd3f666479a678aa2080468cec0db3bb8ff",
+      "zapisano": "2026-11-19T14:41:11Z",
+      "pullRequest": 46,
+      "naglowekWZrodle": "2026-11-19 15:36",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "c7bfaca58c4fc37d8de53f4b90666f25c77442041d7dae04f1e7e97a29c7c675"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-19 15:19",
+      "naglowek": "2026-11-19 15:21",
+      "commit": "8edf51c20079e7a9953130c6173a7f3f05305e63",
+      "zapisano": "2026-11-19T14:21:18Z",
+      "pullRequest": 46,
+      "naglowekWZrodle": "2026-11-19 15:19",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "f1875d34a3b14666dec54638c164ee00d8e32601e2a4adaf23ca20a7f5309e8c"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-18 15:43",
+      "naglowek": "2026-11-18 15:45",
+      "commit": "58722c2649ae7db2144242910f64ca884b8e1a29",
+      "zapisano": "2026-11-18T14:45:52Z",
+      "pullRequest": 44,
+      "naglowekWZrodle": "2026-11-18 15:43",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "4a2f351b152d19e82cd3b6364da02a43f1bbea07ba022d1a9a22b240b1c47a48"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-18 15:40",
+      "naglowek": "2026-11-18 15:42",
+      "commit": "051e82c36b4179e1f33abba0f465b4a698c69f79",
+      "zapisano": "2026-11-18T14:42:42Z",
+      "pullRequest": 44,
+      "naglowekWZrodle": "2026-11-18 15:40",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "7019fcba7f6fdd526e84f0cfeb061092538981e1e003c65fcb8f1f9e7a52dd66"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-18 15:39",
+      "naglowek": "2026-11-18 15:40",
+      "commit": "84b655fda317399283b928f5a4609d870d82e3b2",
+      "zapisano": "2026-11-18T14:40:22Z",
+      "pullRequest": 44,
+      "naglowekWZrodle": "2026-11-18 15:39",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "4855d72a383f6ceb97e20e9c6493575f4120b15527c3cfdd4df33d4d4038e137"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-18 15:37",
+      "naglowek": "2026-11-18 15:38",
+      "commit": "4c1c210820d550605618a3a3169d81fd0565a60c",
+      "zapisano": "2026-11-18T14:38:27Z",
+      "pullRequest": 44,
+      "naglowekWZrodle": "2026-11-18 15:37",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "67c288061f9f7718a86c26517dfc68a57753413e4fc9a551caeb5f75be0ca916"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-18 14:20",
+      "naglowek": "2026-11-18 14:20",
+      "commit": "b619bbb58503803a39f821ee9b408f7a4c3c2b91",
+      "zapisano": "2026-11-18T13:20:19Z",
+      "pullRequest": 42,
+      "naglowekWZrodle": "2026-11-18 14:20",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "426f240e3aaa35990d5f50faacaedaf1da8a6be153dacd9b1c6b7400bd601401"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-18 14:15",
+      "naglowek": "2026-11-18 14:15",
+      "commit": "8607eaff9d6785266ed7fc3787381e15672031df",
+      "zapisano": "2026-11-18T13:15:24Z",
+      "pullRequest": 42,
+      "naglowekWZrodle": "2026-11-18 14:15",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "36db6139ef85ff8e7e34df969de31394f0c7e4bbee8a0f37342b7248c4f28f51"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-18 11:22",
+      "naglowek": "2026-11-18 12:23",
+      "commit": "6456ec2572751339405b0065f22e657da84e5cab",
+      "zapisano": "2026-11-18T11:23:50Z",
+      "pullRequest": 41,
+      "naglowekWZrodle": "2026-11-18 11:22",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "19c92f269f9cf09798ff4ec21a80611bf5f34db925766d724d16b5530dbf80cb"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-18 08:30",
+      "naglowek": "2026-11-18 09:31",
+      "commit": "fa87c43ab1461aaae4eed903b1515578ca1e768f",
+      "zapisano": "2026-11-18T08:31:55Z",
+      "pullRequest": 41,
+      "naglowekWZrodle": "2026-11-18 08:30",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "c804d3209f0f9f8ba352c0b563f9609cd87824fbe4a62f5fb9e703f92cce6ce2"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-17 20:57",
+      "naglowek": "2026-11-17 20:58",
+      "commit": "ebe7731dd3bf85796d819d9faca13036a4edd600",
+      "zapisano": "2026-11-17T19:58:39Z",
+      "pullRequest": 41,
+      "naglowekWZrodle": "2026-11-17 20:57",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "0306e35589dc694ccc62b5a6819304d9b29ecead2936be19cdfed3dcf7a1faeb"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-17 20:35",
+      "naglowek": "2026-11-17 20:37",
+      "commit": "1683add067fb06fbb8f4337fab3f9a254408073c",
+      "zapisano": "2026-11-17T19:37:18Z",
+      "pullRequest": 41,
+      "naglowekWZrodle": "2026-11-17 20:35",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "b861c45a1e599b2905318afe7a140cacd7bc5b1dfc6067599739a28b5d81d296"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-17 20:32",
+      "naglowek": "2026-11-17 20:33",
+      "commit": "bbfbb754ff24b4e1740a2c78d6fd543b9c20ca99",
+      "zapisano": "2026-11-17T19:33:26Z",
+      "pullRequest": 41,
+      "naglowekWZrodle": "2026-11-17 20:32",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "704fce4b0ce30f2a614222d51605a395da4474dcc0d531843df52ac7f8399f72"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-17 18:05",
+      "naglowek": "2026-11-17 19:13",
+      "commit": "312df8fee0b7aeffb2d8ef21db489881c443cbeb",
+      "zapisano": "2026-11-17T18:13:16Z",
+      "pullRequest": 39,
+      "naglowekWZrodle": "2026-11-17 18:05",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "a4eeb94eedb5396491a64d1cae012fe594be37636a964197c2551a3dda313dcc"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-17 18:27",
+      "naglowek": "2026-11-17 18:29",
+      "commit": "7931d388ee8de742df62a879a921141567336bca",
+      "zapisano": "2026-11-17T17:29:40Z",
+      "pullRequest": 38,
+      "naglowekWZrodle": "2026-11-17 18:27",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "8532db764d3789746f767927acaec1309cbe4487939871eef21396c0d21b7163"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-17 15:52",
+      "naglowek": "2026-11-17 15:51",
+      "commit": "d2808f7a1edde029c38b5ebfb8c6d196b7d3a210",
+      "zapisano": "2026-11-17T14:51:43Z",
+      "pullRequest": 38,
+      "naglowekWZrodle": "2026-11-17 15:52",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "a47947f7024c580351338d3a23f27aeb234957c6829e2d1755601857624d291d"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-16 18:12",
+      "naglowek": "2026-11-16 18:14",
+      "commit": "e3aa90439234dce0d9eb2ea7cf66162b15fb9b02",
+      "zapisano": "2026-11-16T17:14:17Z",
+      "pullRequest": 38,
+      "naglowekWZrodle": "2026-11-16 18:12",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "2f9db7745a8ae62e0a8a8092d9b479b6dc6c7682a293a8f9b1b6d30bbaedb1aa"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-16 18:04",
+      "naglowek": "2026-11-16 18:06",
+      "commit": "8d631f9f19adfcd619ca343b09d05982ff4c9a1b",
+      "zapisano": "2026-11-16T17:06:52Z",
+      "pullRequest": 38,
+      "naglowekWZrodle": "2026-11-16 18:04",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "fe61535c4460137217dbf942da3c731e7fa46dc356f4c1ab0ad42cf64430f309"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-16 17:53",
+      "naglowek": "2026-11-16 17:56",
+      "commit": "b641274572435f7fcda892f64412a2d8549c4048",
+      "zapisano": "2026-11-16T16:56:45Z",
+      "pullRequest": 38,
+      "naglowekWZrodle": "2026-11-16 17:53",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "51bfa2e15b6e4355b9dbdbacf661b7329e9583cd963b85e39cb987c59b8d0fa5"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-16 14:20",
+      "naglowek": "2026-11-16 15:01",
+      "commit": "495d7b797a4c4a696becd225d39f1cfbd23e34e5",
+      "zapisano": "2026-11-16T14:01:34Z",
+      "pullRequest": 37,
+      "naglowekWZrodle": "2026-11-16 14:20",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "00eb110e327bc68343c4ae0798b2c62f7b7b93ed5511dbc6cd796a26ce85ecda"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-16 10:40",
+      "naglowek": "2026-11-16 10:48",
+      "commit": "9641d2566d13b10764f6226634634bfaae3dfbee",
+      "zapisano": "2026-11-16T09:48:59Z",
+      "pullRequest": 37,
+      "naglowekWZrodle": "2026-11-16 10:40",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "90ab20279fda3872a504ecffc783ba12ecd5cd1ff0e29658be05d56e67c57b22"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-16 09:05",
+      "naglowek": "2026-11-16 09:07",
+      "commit": "63a4dabdeeca43cc12e2b1b62d4c06b9052da6e7",
+      "zapisano": "2026-11-16T08:07:59Z",
+      "pullRequest": 37,
+      "naglowekWZrodle": "2026-11-16 09:05",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "f66ddb8795d27ee7fec90a1a710e39b8cd38fb0640a3f23171deb0889af45a48"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-16 00:20",
+      "naglowek": "2026-11-15 22:44",
+      "commit": "15f989edd9ebd6f799b06e4e5e3a6bc645685779",
+      "zapisano": "2026-11-15T21:44:29Z",
+      "pullRequest": 37,
+      "naglowekWZrodle": "2026-11-16 00:20",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "f5f4f4213a14e461bcc2fe63b15147e6798a9e6a9853a091277a30c856f1d06f"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-15 23:50",
+      "naglowek": "2026-11-15 21:54",
+      "commit": "dc307bb4e6e74948bb1c5acc4d5abbde71e1fd52",
+      "zapisano": "2026-11-15T20:54:59Z",
+      "pullRequest": 37,
+      "naglowekWZrodle": "2026-11-15 23:50",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "8354e6ea577de0cc9d5a80801b238757714dc87b0db7ca975e9e79068fed1c4c"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-15 23:30",
+      "naglowek": "2026-11-15 21:48",
+      "commit": "8046586182572eeb0cc0e720fd29a685956e4e5f",
+      "zapisano": "2026-11-15T20:48:02Z",
+      "pullRequest": 37,
+      "naglowekWZrodle": "2026-11-15 23:30",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "0ba8391e006a126e9dcf7b459fb848e3f5ffe45b9fbaeffbae605ecb329bbdc6"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-15 23:10",
+      "naglowek": "2026-11-15 21:43",
+      "commit": "79dbc55fbf6cbfc5a2c38b0214b8385dd36ce401",
+      "zapisano": "2026-11-15T20:43:19Z",
+      "pullRequest": 37,
+      "naglowekWZrodle": "2026-11-15 23:10",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "ed8157328eeba59072c5bdcab9fb05643362a303895a6f2bf1ac1ecddb8bf417"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-15 21:40",
+      "naglowek": "2026-11-15 20:30",
+      "commit": "2c112e848bf8ae40a4c9e3fe83af53c17c9a7ab0",
+      "zapisano": "2026-11-15T19:30:23Z",
+      "pullRequest": 36,
+      "naglowekWZrodle": "2026-11-15 21:40",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "0479391661c3a0ccaf333c1c7684e0bb15a05cbe434f26e91a678841f0834a32"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-15 15:05",
+      "naglowek": "2026-11-15 15:56",
+      "commit": "2c4a86d773c06dcc02810469dced5c7eedb6dc4b",
+      "zapisano": "2026-11-15T14:56:50Z",
+      "pullRequest": 36,
+      "naglowekWZrodle": "2026-11-15 15:05",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "3af1e2391adb40551a41ad50492272fb284b1d272d0db200e16c2c35e7fb9096"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-14 14:22",
+      "naglowek": "2026-11-14 15:05",
+      "commit": "c1123944768f4f7f31553b19cdbce4de83b7543c",
+      "zapisano": "2026-11-14T14:05:57Z",
+      "pullRequest": 36,
+      "naglowekWZrodle": "2026-11-14 14:22",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "b6c58bf3ace7b57e77c90b28a96384d33a9be47bddacc27cca6059ec294be914"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-14 14:12",
+      "naglowek": "2026-11-14 15:05",
+      "commit": "65c9d0ce77459ed84ec54a905218ce7d41e4997c",
+      "zapisano": "2026-11-14T14:05:00Z",
+      "pullRequest": 36,
+      "naglowekWZrodle": "2026-11-14 14:12",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "a0daf887a59351e52a4dd56059fde9b72c3c3ae2923567cc497be95816462d0c"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-14 13:24",
+      "naglowek": "2026-11-14 14:29",
+      "commit": "857964eb4aeea4e9891cfa39c1c3fac39ca18bd0",
+      "zapisano": "2026-11-14T13:29:42Z",
+      "pullRequest": 36,
+      "naglowekWZrodle": "2026-11-14 13:24",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "518b7cae869386e8d0b04918c9275de7a97dc2c5b8553fec3f3392f53bb940eb"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-13 22:33",
+      "naglowek": "2026-11-13 23:34",
+      "commit": "ba849d97811325829a84599a1f57f570b5e25ea7",
+      "zapisano": "2026-11-13T22:34:15Z",
+      "pullRequest": 36,
+      "naglowekWZrodle": "2026-11-13 22:33",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "a0e8e8a1bb431990414b674a97a0a13233c9402d72c203ee3545dec51f61f517"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-13 22:16",
+      "naglowek": "2026-11-13 23:17",
+      "commit": "b29bd8a4e33feafc6806486b220f036d3b805817",
+      "zapisano": "2026-11-13T22:17:05Z",
+      "pullRequest": 36,
+      "naglowekWZrodle": "2026-11-13 22:16",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "d571e8de2a6262b32fd8e0834d7eb95ce7c94e2374641139e10c4b9c44a7bb17"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-13 22:12",
+      "naglowek": "2026-11-13 23:14",
+      "commit": "3c4bb54ec444f7e75478caab45e4c9f4eadd08f3",
+      "zapisano": "2026-11-13T22:14:42Z",
+      "pullRequest": 36,
+      "naglowekWZrodle": "2026-11-13 22:12",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "f2c6a7bd57dd091837024ca3589928b215d959f88d2623716e610b4b23e4887c"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-11 20:18",
+      "naglowek": "2026-11-11 18:05",
+      "commit": "c3b413bc84e43e61ca8307ada5cbadb0992692bd",
+      "zapisano": "2026-11-11T17:05:03Z",
+      "pullRequest": 35,
+      "naglowekWZrodle": "2026-11-11 20:18",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "e45a0ee9b78330636bbd64429f400911e40a202b771db5537519e94d15b81c27"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-11 20:05",
+      "naglowek": "2026-11-11 18:02",
+      "commit": "ebc59658bae6ac4420ba54496d4b961fbf2a7256",
+      "zapisano": "2026-11-11T17:02:50Z",
+      "pullRequest": 35,
+      "naglowekWZrodle": "2026-11-11 20:05",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "40996b0fbc65e218e8d2cea05938ab7a6ebf0e2476e9e16dbd184e4cf1701ea2"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-11 19:52",
+      "naglowek": "2026-11-11 17:55",
+      "commit": "bae2ec0468c51432365edb825de8dce65b7f3af6",
+      "zapisano": "2026-11-11T16:55:18Z",
+      "pullRequest": 35,
+      "naglowekWZrodle": "2026-11-11 19:52",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "dace07d72513177c385599c2c5dd86c7b91adef210d98d07cc9c45aa3a867a76"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-11 19:38",
+      "naglowek": "2026-11-11 17:49",
+      "commit": "fa0737bd5f81fc9b46f6803ca24cc922dd6bd3ea",
+      "zapisano": "2026-11-11T16:49:41Z",
+      "pullRequest": 35,
+      "naglowekWZrodle": "2026-11-11 19:38",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "792521361b8994638d7ce41bda5daff88c671b82650df772bdd987221e61c540"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-11 19:26",
+      "naglowek": "2026-11-11 17:48",
+      "commit": "280349046dbee7d79f406621acf4ef0311a35d24",
+      "zapisano": "2026-11-11T16:48:40Z",
+      "pullRequest": 35,
+      "naglowekWZrodle": "2026-11-11 19:26",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "8c7defb2a913fa2774bffb90c18686193a2b0479b805c0019d858c5f58bb2d17"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-11 19:14",
+      "naglowek": "2026-11-11 17:47",
+      "commit": "6c08cffc5555ea6f55332619503c606420ceefb1",
+      "zapisano": "2026-11-11T16:47:10Z",
+      "pullRequest": 35,
+      "naglowekWZrodle": "2026-11-11 19:14",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "a160d80691f3c417a0f3e71c19fdade9dd89b9383e1a5ec8530efd29a0ed0709"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-11 19:02",
+      "naglowek": "2026-11-11 17:44",
+      "commit": "81be3d154d252f6b84eea1ec4a4791e4fb1b7d0a",
+      "zapisano": "2026-11-11T16:44:06Z",
+      "pullRequest": 35,
+      "naglowekWZrodle": "2026-11-11 19:02",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "441c73abe00a6933d4d2451cd2033417d3424a89eb786a2a505325328b4d99b7"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-11 18:44",
+      "naglowek": "2026-11-11 17:40",
+      "commit": "b7ebf3fa1203239125d846e14c8c4244fcd0cd75",
+      "zapisano": "2026-11-11T16:40:50Z",
+      "pullRequest": 35,
+      "naglowekWZrodle": "2026-11-11 18:44",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "c70f0839b9bba3f9d38e0adc7f08ec2ececa80ce474d685e5917284c234b80af"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-11 18:31",
+      "naglowek": "2026-11-11 17:38",
+      "commit": "8986ecb5c2b8e32ccf9354787452a5c7ff7bf989",
+      "zapisano": "2026-11-11T16:38:55Z",
+      "pullRequest": 35,
+      "naglowekWZrodle": "2026-11-11 18:31",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "00f82065b8aac3a8da576a2947c3d8fed3c4044dc951e5aab608677363fa32bd"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-11 18:16",
+      "naglowek": "2026-11-11 17:37",
+      "commit": "2674e2ccde3b723e6906c81faf4d96ac345caae5",
+      "zapisano": "2026-11-11T16:37:47Z",
+      "pullRequest": 35,
+      "naglowekWZrodle": "2026-11-11 18:16",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "4600fd7ca999c823fffda59b665cabdfd01543d2a82fe9b85eaa82d60a97e011"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-11 18:04",
+      "naglowek": "2026-11-11 17:36",
+      "commit": "a404cca0aa7692817a3745e8ca581666322622eb",
+      "zapisano": "2026-11-11T16:36:06Z",
+      "pullRequest": 35,
+      "naglowekWZrodle": "2026-11-11 18:04",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "389bf0632fd98ee88e06fd128ca7c6c7051af0e89248aaf718ffb175b0f7db4b"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-11 17:52",
+      "naglowek": "2026-11-11 17:34",
+      "commit": "8bbff07c29f8886b79fb591ba992d93616161024",
+      "zapisano": "2026-11-11T16:34:05Z",
+      "pullRequest": 35,
+      "naglowekWZrodle": "2026-11-11 17:52",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "e7d320f803747c7b4379db85497aa788caade9a223f55e87065d0f5368cf5dbe"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-11 17:30",
+      "naglowek": "2026-11-11 17:31",
+      "commit": "aa7583cc677e56935657aa1a93fcb9bb9d02ff2d",
+      "zapisano": "2026-11-11T16:31:14Z",
+      "pullRequest": 35,
+      "naglowekWZrodle": "2026-11-11 17:30",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "eafe5e6b689b5c2f680ea16aaa91b550ebc52f6d49d3bfbc96cc8078ccd947bd"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-10 23:59",
+      "naglowek": "2026-11-10 23:53",
+      "commit": "71608f4a69013f91f3a36c234c6cbc9835a65a72",
+      "zapisano": "2026-11-10T22:53:15Z",
+      "pullRequest": 34,
+      "naglowekWZrodle": "2026-11-10 23:59",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "1983183817b981477aac603a974e6c6464ed70201cca3075390735545f9ab6d2"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-10 23:58",
+      "naglowek": "2026-11-10 23:48",
+      "commit": "6ca2c187681beb2d1bb3b1ae1ba509f7f5ea7733",
+      "zapisano": "2026-11-10T22:48:45Z",
+      "pullRequest": 34,
+      "naglowekWZrodle": "2026-11-10 23:58",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "ef72ae64259e42a8f365f29c49585875a99b6c7ce90cb0da0a9d4a181aa7e393"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-10 23:56",
+      "naglowek": "2026-11-10 23:48",
+      "commit": "6ca2c187681beb2d1bb3b1ae1ba509f7f5ea7733",
+      "zapisano": "2026-11-10T22:48:45Z",
+      "pullRequest": 34,
+      "naglowekWZrodle": "2026-11-10 23:58",
+      "metoda": "earlier-identical-body",
+      "sha256Tresci": "acc0f0cab74033aa600ca60d492388f110ea9df8ecbf343af57207f6826bbcc6"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-10 23:54",
+      "naglowek": "2026-11-10 23:46",
+      "commit": "6adb49790643737bc70f349229b011a3946a581b",
+      "zapisano": "2026-11-10T22:46:20Z",
+      "pullRequest": 34,
+      "naglowekWZrodle": "2026-11-10 23:57",
+      "metoda": "earlier-identical-body",
+      "sha256Tresci": "5df78f37fb0e1d3cff06e3725c0acea296e73790240faf9127d24c1684e2d0f1"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-10 23:52",
+      "naglowek": "2026-11-10 23:42",
+      "commit": "0614eb0619ade579eb430d5c9ead5a9757ca51ba",
+      "zapisano": "2026-11-10T22:42:25Z",
+      "pullRequest": 34,
+      "naglowekWZrodle": "2026-11-10 23:55",
+      "metoda": "earlier-identical-body",
+      "sha256Tresci": "c302928e07bd82f87d576844dd691cc6c3bccfc81c6694283632c2b250e40471"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-10 23:50",
+      "naglowek": "2026-11-10 23:38",
+      "commit": "be276d03e24633ac832a7142c09ea57632227bd3",
+      "zapisano": "2026-11-10T22:38:53Z",
+      "pullRequest": 34,
+      "naglowekWZrodle": "2026-11-10 23:50",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "85d89b7c67dce0e5b5191faee1e5dfbc6625780c3eeb234610c26beaaf45ff40"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-10 23:45",
+      "naglowek": "2026-11-10 23:34",
+      "commit": "eec1c7ca8e3825b9ea51474d9329039c8444a61e",
+      "zapisano": "2026-11-10T22:34:33Z",
+      "pullRequest": 34,
+      "naglowekWZrodle": "2026-11-10 23:45",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "eb048d1bdd38022205923fc5afb229c106cf4c7b3e131557a393d8fd09ac5715"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-10 23:05",
+      "naglowek": "2026-11-10 23:00",
+      "commit": "352ebb4e9f7760acb9a6c12455410f3d8394ce5a",
+      "zapisano": "2026-11-10T22:00:52Z",
+      "pullRequest": 33,
+      "naglowekWZrodle": "2026-11-10 23:05",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "17ead42f985f5e2f802cff8eec92b7a1c2060c9990175c76027376e74e058788"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-10 22:45",
+      "naglowek": "2026-11-10 22:42",
+      "commit": "7d40868b684b91038f84105f33f42d7400293ab0",
+      "zapisano": "2026-11-10T21:42:34Z",
+      "pullRequest": 33,
+      "naglowekWZrodle": "2026-11-10 22:45",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "bb04fe29b1ff5aeaf02ca62d79350d0a7451b2b2e37d7547bdefde47e2c0a1db"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-10 22:09",
+      "naglowek": "2026-11-10 22:15",
+      "commit": "ef8f0786184fb865632a19699fbed0b59b118a95",
+      "zapisano": "2026-11-10T21:15:23Z",
+      "pullRequest": 33,
+      "naglowekWZrodle": "2026-11-10 22:09",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "7bf84dd611c2595f62ca3fe869d312a486276042884da0dad1a1e17a15a10245"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-10 00:34",
+      "naglowek": "2026-11-10 00:34",
+      "commit": "ad721d6789e38106e66d571061a2a291de1ad4a5",
+      "zapisano": "2026-11-09T23:34:57Z",
+      "pullRequest": 33,
+      "naglowekWZrodle": "2026-11-10 00:34",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "d1d5e1b347be437b8e79dd8cd5413774f09676b0839e1fe650801207a39b24ad"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-10 00:31",
+      "naglowek": "2026-11-10 00:32",
+      "commit": "e2aa7177d157979b05dcbaea7e7e4722764c0fea",
+      "zapisano": "2026-11-09T23:32:35Z",
+      "pullRequest": 33,
+      "naglowekWZrodle": "2026-11-10 00:31",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "c6323d325b3b34a990dd65852885a1a19b45fee22d6b3ae062c74ed0be1cc315"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-09 18:30",
+      "naglowek": "2026-11-09 23:55",
+      "commit": "0d4cc1f353701bc1c7c48623f1235614f631a968",
+      "zapisano": "2026-11-09T22:55:20Z",
+      "pullRequest": 30,
+      "naglowekWZrodle": "2026-11-09 18:30",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "3f38b9f9406f5bc7230318886910909364699a4ccd426fa2fd3d8b0b792c321c"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-09 16:50",
+      "naglowek": "2026-11-09 16:51",
+      "commit": "3f37eb123746be035c2bf9671e96d50ec2fce9ba",
+      "zapisano": "2026-11-09T15:51:55Z",
+      "pullRequest": 30,
+      "naglowekWZrodle": "2026-11-09 16:50",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "477391a79d58f6d58308898508e46a89bb2896e8b4bfbc9108bcf280d18dec22"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-09 15:40",
+      "naglowek": "2026-11-09 15:25",
+      "commit": "437449450c58d93fa79fc65faac79bc3e86e45f3",
+      "zapisano": "2026-11-09T14:25:09Z",
+      "pullRequest": 30,
+      "naglowekWZrodle": "2026-11-09 15:40",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "687e5c9a2b3894ad3a287f5fa6d56b066afe7735f268eb6d8035ddc5660ad7bf"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-09 15:22",
+      "naglowek": "2026-11-09 15:22",
+      "commit": "9ae455a52ce1b3bc26dafde0a4fcbc9ff1bbc5d5",
+      "zapisano": "2026-11-09T14:22:47Z",
+      "pullRequest": 30,
+      "naglowekWZrodle": "2026-11-09 15:22",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "31a5394efc1d5bb0a76a43a6ff2eee9e29c28c730131d6651fdecb76b943472b"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-09 15:05",
+      "naglowek": "2026-11-09 15:20",
+      "commit": "70eb78199b2077f1fa7dc2517ba496d85432290e",
+      "zapisano": "2026-11-09T14:20:53Z",
+      "pullRequest": 30,
+      "naglowekWZrodle": "2026-11-09 15:05",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "da63a4b7631c92d0ecff31b6d499c8bce48e6863fa1c9c943fbe836d6ccb5c53"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-09 13:58",
+      "naglowek": "2026-11-09 14:42",
+      "commit": "70cf44f2768da53c220de669393c5b9fb285e07a",
+      "zapisano": "2026-11-09T13:42:22Z",
+      "pullRequest": 30,
+      "naglowekWZrodle": "2026-11-09 13:58",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "fadb1f5f0b97be96fb75ef3eea4c12d84a2a41dab1401da422254db8be6bee44"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-09 13:45",
+      "naglowek": "2026-11-09 14:36",
+      "commit": "8142f951167b865a0daecd01cc14b6a5586092b0",
+      "zapisano": "2026-11-09T13:36:48Z",
+      "pullRequest": 30,
+      "naglowekWZrodle": "2026-11-09 13:45",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "f4f56e486c76a0ab7e10c80fae3095ef8da3cfd25fb4acc70e49611eaf95e6e7"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-09 13:33",
+      "naglowek": "2026-11-09 14:34",
+      "commit": "b254d9976b874792c0621c388c0fef7b59489419",
+      "zapisano": "2026-11-09T13:34:25Z",
+      "pullRequest": 30,
+      "naglowekWZrodle": "2026-11-09 13:33",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "32c47bf9acadcaf7781370b0f5259c92becd9906a519efae37eef08ac0a2bbc5"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-09 12:56",
+      "naglowek": "2026-11-09 12:58",
+      "commit": "55ed9e4790790112f0360ec3459522c09a758cf5",
+      "zapisano": "2026-11-09T11:58:09Z",
+      "pullRequest": 29,
+      "naglowekWZrodle": "2026-11-09 12:56",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "f1d26659e9328c16734dc08fd98b27ac8795258f6801cf37040a7b0230fa8722"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-09 11:35",
+      "naglowek": "2026-11-09 12:04",
+      "commit": "b31d325ff7c96886f093b2d89354ee62361c9c5d",
+      "zapisano": "2026-11-09T11:04:54Z",
+      "pullRequest": 28,
+      "naglowekWZrodle": "2026-11-09 11:35",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "b246fa31f9f8b019c01f17418049a30bf5e577d0662d4370f650f4b1ad225456"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-09 11:27",
+      "naglowek": "2026-11-09 11:28",
+      "commit": "b2336e353a8de7b4e652cf3b3e12ceadae2ddf9e",
+      "zapisano": "2026-11-09T10:28:01Z",
+      "pullRequest": 27,
+      "naglowekWZrodle": "2026-11-09 11:27",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "9ee8c7480f7fcb47409468eb4983839deb8bdabccfe266ccd37683bdb80d3563"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-08 12:30",
+      "naglowek": "2026-11-08 13:13",
+      "commit": "070e5a245ffa4e32727ccf0dcc0527bf4dfa7c37",
+      "zapisano": "2026-11-08T12:13:25Z",
+      "pullRequest": 26,
+      "naglowekWZrodle": "2026-11-08 12:30",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "e45fa0232951d91fe8be30882f67d2ca8b0a0cc4e94f4f7dc273780c1c4b0f08"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-08 10:44",
+      "naglowek": "2026-11-08 10:45",
+      "commit": "40ba2446ed5b0edc1f8cf2fefb60e4bd9e0c5e22",
+      "zapisano": "2026-11-08T09:45:57Z",
+      "pullRequest": 25,
+      "naglowekWZrodle": "2026-11-08 10:44",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "5fab2697acf47733e27bc1159b37efbf3b79b5d89b350bbd1e99d3094bd3549d"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-08 10:30",
+      "naglowek": "2026-11-08 10:20",
+      "commit": "c31f120c18b862859f5895f41d16f9a8392e5bb8",
+      "zapisano": "2026-11-08T09:20:43Z",
+      "pullRequest": 24,
+      "naglowekWZrodle": "2026-11-08 10:30",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "a73668a9fb484b285fd8a7f9009eea2d177bd7041673d615e3face1143929f5b"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-07 21:55",
+      "naglowek": "2026-11-07 21:53",
+      "commit": "29b0d60aeb3d7797a778d526a16458180c20cfb9",
+      "zapisano": "2026-11-07T20:53:38Z",
+      "pullRequest": 24,
+      "naglowekWZrodle": "2026-11-07 21:55",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "889fb85625253f2bb3c3dee8f91e929eca090dfbbca5f3a55df905bf54612582"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-07 09:51",
+      "naglowek": "2026-11-07 09:51",
+      "commit": "4ac0a2da549ad969fe74c06a5ab8c567637255a5",
+      "zapisano": "2026-11-07T08:51:56Z",
+      "pullRequest": 22,
+      "naglowekWZrodle": "2026-11-07 09:51",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "3be077f80611f89a39b57507cbaaeb7710526c3c2af7e0e84904c7f9801c4515"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-07 09:35",
+      "naglowek": "2026-11-07 09:36",
+      "commit": "611a4113f5eb050bc84294f22587909cdc690772",
+      "zapisano": "2026-11-07T08:36:40Z",
+      "pullRequest": 22,
+      "naglowekWZrodle": "2026-11-07 09:35",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "7e7c7ff24ccdce9060b2843cc52c7127d71a3ac1f1215c475db8cf78083f6eba"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-05 19:05",
+      "naglowek": "2026-11-05 19:05",
+      "commit": "2d2b518db15a5c7574a6c2881d8081e5e04442cb",
+      "zapisano": "2026-11-05T18:05:21Z",
+      "pullRequest": 22,
+      "naglowekWZrodle": "2026-11-05 19:05",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "c34eaada8cc7fd41356e2ceb2a5bae4038f7e36326802f5222eccb2cb485b628"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-05 17:54",
+      "naglowek": "2026-11-05 18:55",
+      "commit": "455f7cd8fe012cd2bce432b2e7bce27fbb5cf09d",
+      "zapisano": "2026-11-05T17:55:24Z",
+      "pullRequest": 22,
+      "naglowekWZrodle": "2026-11-05 17:54",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "b7e2ea15c02948d442634fd7dba9d37602c215bb678988e329ed69e5de487578"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-02 13:47",
+      "naglowek": "2026-11-02 12:12",
+      "commit": "2a75f3cb8ab4f39d543de3a0963f6c2daa048b2e",
+      "zapisano": "2026-11-02T11:12:19Z",
+      "pullRequest": 22,
+      "naglowekWZrodle": "2026-11-02 13:47",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "e251f4f14dd5447871a2806dc28f6a7ced95106e2775d3af368818a846698ace"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-02 13:26",
+      "naglowek": "2026-11-02 12:10",
+      "commit": "1bf8c5304bdfaa9d77122bf588991f4bc2912663",
+      "zapisano": "2026-11-02T11:10:48Z",
+      "pullRequest": 22,
+      "naglowekWZrodle": "2026-11-02 13:26",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "811b65f7702489b1b33f73bf885dd171a3a75326cff364d768c95e21836b9aea"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-02 13:14",
+      "naglowek": "2026-11-02 12:10",
+      "commit": "f3cbd7e496c7bd77e16d566584d363c8c502a55f",
+      "zapisano": "2026-11-02T11:10:23Z",
+      "pullRequest": 22,
+      "naglowekWZrodle": "2026-11-02 13:14",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "b1b6c8366dde8aa2e81b7c3c28fecdb052fdc3fce56f9ef9573601d15622798b"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-02 12:52",
+      "naglowek": "2026-11-02 12:08",
+      "commit": "070c5a853c708992720f786ed5d3f37f2dbd7b32",
+      "zapisano": "2026-11-02T11:08:45Z",
+      "pullRequest": 22,
+      "naglowekWZrodle": "2026-11-02 12:52",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "1a6cdb1b68f5209c4d6385396d025eaeea6293118feea306f57b748f00c7dc9b"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-02 12:38",
+      "naglowek": "2026-11-02 12:08",
+      "commit": "5b41f82fa206324b702ce1d052114db600f65d88",
+      "zapisano": "2026-11-02T11:08:01Z",
+      "pullRequest": 22,
+      "naglowekWZrodle": "2026-11-02 12:38",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "d8310a87c72010787faa7c3c34808ce6219c1dfea2b24ee3387c745f4b0e1f14"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-02 12:26",
+      "naglowek": "2026-11-02 12:07",
+      "commit": "0870313f05addd2d268d52ad852c559d00f12af4",
+      "zapisano": "2026-11-02T11:07:26Z",
+      "pullRequest": 22,
+      "naglowekWZrodle": "2026-11-02 12:26",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "77f291ac7544c96290857bc77e56b9d59a1daf4cdf9e22726386fcf5c4e9964d"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-02 12:10",
+      "naglowek": "2026-11-02 12:05",
+      "commit": "89f4835b8d956d1037c10019a019092095257165",
+      "zapisano": "2026-11-02T11:05:50Z",
+      "pullRequest": 22,
+      "naglowekWZrodle": "2026-11-02 12:10",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "919305e7ab47b26ea3846bbc7581496dbce48645f87ac8e7317ac24e52ceb1db"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-01 19:43",
+      "naglowek": "2026-11-01 19:43",
+      "commit": "6dcd139cbc7f4c147ff0814b8a0ba62b55570dba",
+      "zapisano": "2026-11-01T18:43:29Z",
+      "pullRequest": 21,
+      "naglowekWZrodle": "2026-11-01 19:43",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "212c8b18bcd01fc9724b6edea4ad30e29021d4419a07cc5d9541b4639644aec1"
+    },
+    {
+      "poprzedniNaglowek": "2026-11-01 13:32",
+      "naglowek": "2026-11-01 13:33",
+      "commit": "a95d81c790cd4a1dda07e234b42c8ae96c883f57",
+      "zapisano": "2026-11-01T12:33:05Z",
+      "pullRequest": 21,
+      "naglowekWZrodle": "2026-11-01 13:32",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "d5ab0c239d9454616e53b3f720d4059b85eeb4f964748be0b6a003224c581316"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-29 14:10",
+      "naglowek": "2026-10-29 14:10",
+      "commit": "cc32e2a4a8e80f1c23d55774b18a53e5595d86b0",
+      "zapisano": "2026-10-29T13:10:47Z",
+      "pullRequest": 21,
+      "naglowekWZrodle": "2026-10-29 14:10",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "6136f42e943367251b1d255d4ed2fdc3aaebd6fd92c4d8b9fca85d41ff430550"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-29 12:44",
+      "naglowek": "2026-10-29 12:45",
+      "commit": "b270e5b07c2b328a230f7d160e154fe934179960",
+      "zapisano": "2026-10-29T11:45:25Z",
+      "pullRequest": 20,
+      "naglowekWZrodle": "2026-10-29 12:44",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "fc9ac6fdb862b9053e3ce069ce7a9ab988b0018b331f2d9c00a73638b1fdeaab"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-29 12:35",
+      "naglowek": "2026-10-29 12:36",
+      "commit": "e9c18e818c392f1306fd7a1edff4eb5cbd50345b",
+      "zapisano": "2026-10-29T11:36:01Z",
+      "pullRequest": 20,
+      "naglowekWZrodle": "2026-10-29 12:35",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "ce5df7bf0f929cb4531fd4deac62efc45bdf4f0b75c23e019d71cc694de6015d"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-29 12:40",
+      "naglowek": "2026-10-29 11:28",
+      "commit": "f5a6267f679eb1300b07ea42fa423cb3e446f32e",
+      "zapisano": "2026-10-29T10:28:47Z",
+      "pullRequest": 19,
+      "naglowekWZrodle": "2026-10-29 12:40",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "2c9dbfbc6e0eb1e7d280dc64ba1a75ea9d4917537116bed2a8ce1c2f2429bd8d"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-28 11:40",
+      "naglowek": "2026-10-28 11:05",
+      "commit": "74b13a53ec9d76eb4fa22f293e663a570ff64044",
+      "zapisano": "2026-10-28T10:05:23Z",
+      "pullRequest": 19,
+      "naglowekWZrodle": "2026-10-28 11:40",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "d20c76cfde4be2d79bfcbc30e6a77cefb3279e80265ee274a27a22ca27db9a41"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-28 11:12",
+      "naglowek": "2026-10-28 10:52",
+      "commit": "7f1da6205bd564c9e9503e1615eff0d1af7d52c3",
+      "zapisano": "2026-10-28T09:52:04Z",
+      "pullRequest": 19,
+      "naglowekWZrodle": "2026-10-28 11:12",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "4c52e5bace309009bd2f1b114bddd704dc7cf5c9637cbdc4f66f70f4b4b338b7"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-28 10:58",
+      "naglowek": "2026-10-28 10:46",
+      "commit": "91316e3e648f83560cf9eb2afba231dc9a2ee797",
+      "zapisano": "2026-10-28T09:46:18Z",
+      "pullRequest": 19,
+      "naglowekWZrodle": "2026-10-28 10:58",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "e56718631f35ac87aa588fc29f3355d4d37a34976936e1822c18117a21ff570f"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-28 10:45",
+      "naglowek": "2026-10-28 10:41",
+      "commit": "36d47919d391bd02c9c5d6a3ebf85b91ccd880b8",
+      "zapisano": "2026-10-28T09:41:25Z",
+      "pullRequest": 19,
+      "naglowekWZrodle": "2026-10-28 10:45",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "1f4b65beabd48288d91ce3e930fe03453d3ef41771468c7af31964a3062a472e"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-27 23:32",
+      "naglowek": "2026-10-27 23:35",
+      "commit": "354b7678e8470aa43f103a33973dddb90b9f17dd",
+      "zapisano": "2026-10-27T22:35:08Z",
+      "pullRequest": 18,
+      "naglowekWZrodle": "2026-10-27 23:32",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "92d7d0e12e1794a7e688491d5795ac9deb0f70b7ed9ed334cae436fc87883556"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-25 09:50",
+      "naglowek": "2026-10-25 10:51",
+      "commit": "90dc695f7d6c4ba1c6cdec10a18993aeb1bd09ce",
+      "zapisano": "2026-10-25T09:51:10Z",
+      "pullRequest": 18,
+      "naglowekWZrodle": "2026-10-25 09:50",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "f29744e1e5bfadbecfa1e45b31ac02ca8de3fb02c90106fab6d9758c2bd1c06d"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-25 00:37",
+      "naglowek": "2026-10-25 00:37",
+      "commit": "91a2ca5d05d26851b96ba501f6534550f256b8b2",
+      "zapisano": "2026-10-24T22:37:27Z",
+      "pullRequest": 17,
+      "naglowekWZrodle": "2026-10-25 00:37",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "0402f2c6fcac6570385eb17aab67ab4ef426f71e38159a1c7ee796678c2e8aed"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-25 00:30",
+      "naglowek": "2026-10-25 00:33",
+      "commit": "62cfe3b989579a6c2c65464ba9378fff982494ee",
+      "zapisano": "2026-10-24T22:33:44Z",
+      "pullRequest": 17,
+      "naglowekWZrodle": "2026-10-25 00:30",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "dfdf37c8be9329f17e9b6628619ffe6c7f24a706f5a8da58589ea7b5e0230e53"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-24 22:50",
+      "naglowek": "2026-10-24 22:52",
+      "commit": "b06567babcb1aa92c7fddc818afb6e791ebdb1d5",
+      "zapisano": "2026-10-24T20:52:05Z",
+      "pullRequest": 17,
+      "naglowekWZrodle": "2026-10-24 22:50",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "50423827ab62744c3d37f97f5080a8e02f1ae6007fac739c5f93c71feb2834ed"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-24 22:25",
+      "naglowek": "2026-10-24 22:22",
+      "commit": "9b24c1faaccf668552a0c3fd4a54aab698b7714a",
+      "zapisano": "2026-10-24T20:22:42Z",
+      "pullRequest": 16,
+      "naglowekWZrodle": "2026-10-24 22:25",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "14c5485c839b7c62cb2745e86da16421509db72dde34dd7fa24251c4f3e0a4f9"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-24 21:55",
+      "naglowek": "2026-10-24 21:56",
+      "commit": "f007a76b01f1a3ecd7893769aab8581c1a848692",
+      "zapisano": "2026-10-24T19:56:53Z",
+      "pullRequest": 16,
+      "naglowekWZrodle": "2026-10-24 21:55",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "a748dc4d522039a8efa449a80f39d268aac6d759d20ca81dcf2a844d6d1c1758"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-24 21:52",
+      "naglowek": "2026-10-24 21:54",
+      "commit": "056a0944b4e1ceeb3f6784d6ed82f03df006f99b",
+      "zapisano": "2026-10-24T19:54:31Z",
+      "pullRequest": 16,
+      "naglowekWZrodle": "2026-10-24 21:52",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "e7dc643a3332fe742abcdf479b77a0614cbda921d14018db38301a0324b394d1"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-24 21:48",
+      "naglowek": "2026-10-24 21:49",
+      "commit": "f1cec45a616dc45d0f05303fae15d92c685bb2d8",
+      "zapisano": "2026-10-24T19:49:43Z",
+      "pullRequest": 16,
+      "naglowekWZrodle": "2026-10-24 21:48",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "ad320be38069e26273b0ca7c8b7dd639f3adbd3118609186056de4a348e9cc4e"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-24 21:26",
+      "naglowek": "2026-10-24 21:33",
+      "commit": "9f28c9180475456505f6b4792900f5d3fd8c6329",
+      "zapisano": "2026-10-24T19:33:15Z",
+      "pullRequest": 15,
+      "naglowekWZrodle": "2026-10-24 21:26",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "8263230a98d1be5f75d895e42cfa23881238bb244ecbd175e6dfd0a06867e6f4"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-24 19:08",
+      "naglowek": "2026-10-24 21:09",
+      "commit": "be2c76dcc01d2138a99570c313e8d2918160e338",
+      "zapisano": "2026-10-24T19:09:08Z",
+      "pullRequest": 15,
+      "naglowekWZrodle": "2026-10-24 19:08",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "07232036e8898bdca6aa2f2a45fb3bb4d3f4cf61309e04a3fa8635587499fe5a"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-24 19:06",
+      "naglowek": "2026-10-24 21:07",
+      "commit": "44e3f4f6e64cf6c1c909e6e202244e5ccfeb23ab",
+      "zapisano": "2026-10-24T19:07:38Z",
+      "pullRequest": 15,
+      "naglowekWZrodle": "2026-10-24 19:06",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "a9cc9208a89161d2f29285ddd52b38567ebcf520a05b6ed83f9a64c68777d3f9"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-24 20:55",
+      "naglowek": "2026-10-24 20:57",
+      "commit": "d5b58160abe2752be7ba19c0d888eea5f230fd5e",
+      "zapisano": "2026-10-24T18:57:51Z",
+      "pullRequest": 14,
+      "naglowekWZrodle": "2026-10-24 20:55",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "e79fb93307aeb4447e56057f8ecabac4900fc4c731ade9f71290ff601273b162"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-24 11:47",
+      "naglowek": "2026-10-24 13:48",
+      "commit": "9f214bfc22d06125143126bed7b80d7c72568e00",
+      "zapisano": "2026-10-24T11:48:12Z",
+      "pullRequest": 14,
+      "naglowekWZrodle": "2026-10-24 11:47",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "dce64ca22674b4ebcccb06e3976deb25dadf781559a0d8a28870f31b798ed855"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-24 11:45",
+      "naglowek": "2026-10-24 13:45",
+      "commit": "5cf059e6220660020e9d3df4b481cee1a076bc13",
+      "zapisano": "2026-10-24T11:45:55Z",
+      "pullRequest": 14,
+      "naglowekWZrodle": "2026-10-24 11:45",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "23c0fd3b58f7bbea352a7bc432ed253b93e9df5a47efa60dc997e4c7b868e11b"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-24 11:41",
+      "naglowek": "2026-10-24 13:42",
+      "commit": "e63af05ca3fe762b2da3a3022a559dcd2ebe8a1f",
+      "zapisano": "2026-10-24T11:42:01Z",
+      "pullRequest": 14,
+      "naglowekWZrodle": "2026-10-24 11:41",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "35427a1106ecb938a95c0fa8157037ceabb417c9603d4bcd3a84c7ef54d2fe6a"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-24 11:40",
+      "naglowek": "2026-10-24 13:41",
+      "commit": "48119c6b1d22dd07ed6cb9d020d701b9538a8d00",
+      "zapisano": "2026-10-24T11:41:03Z",
+      "pullRequest": 14,
+      "naglowekWZrodle": "2026-10-24 11:40",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "583b9648925148cd2555f03567f5b1df6934c29b44deb70da7b465dbc528c19f"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-24 09:43",
+      "naglowek": "2026-10-24 09:44",
+      "commit": "a154522d03cc12a40506b1884cff2237c58ab12f",
+      "zapisano": "2026-10-24T07:44:04Z",
+      "pullRequest": 13,
+      "naglowekWZrodle": "2026-10-24 09:43",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "51959dcfb6d8885fc55d8882e31c8ca5ba161a9aad1d3f9f7173eacf85fc7f42"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-24 09:40",
+      "naglowek": "2026-10-24 09:41",
+      "commit": "d7220a82bec1b16ec64fda03b3ada29f4f7be4a0",
+      "zapisano": "2026-10-24T07:41:06Z",
+      "pullRequest": 13,
+      "naglowekWZrodle": "2026-10-24 09:40",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "f80566f5f38ba895517e0ede478684f84f9313519001795bb3681002ba3700e8"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-24 09:37",
+      "naglowek": "2026-10-24 09:38",
+      "commit": "c5e7a9702083eaf7b179d63dc938b0920f270980",
+      "zapisano": "2026-10-24T07:38:10Z",
+      "pullRequest": 13,
+      "naglowekWZrodle": "2026-10-24 09:37",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "aade66014e73fc094415727d5d20c288bf239837d34aba1f7f8f676bef325384"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-24 01:05",
+      "naglowek": "2026-10-24 00:50",
+      "commit": "420ab2592d1daeae5d8c3fce19ea49ce8c9a268d",
+      "zapisano": "2026-10-23T22:50:20Z",
+      "pullRequest": 13,
+      "naglowekWZrodle": "2026-10-24 01:05",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "b489752b26efd755be5c679328f70c12a3cd78c9913ea09b9707668d6eb92cf7"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-24 00:55",
+      "naglowek": "2026-10-24 00:48",
+      "commit": "d84e07fc4cc457d148889598803a7538fe5fb1ab",
+      "zapisano": "2026-10-23T22:48:00Z",
+      "pullRequest": 13,
+      "naglowekWZrodle": "2026-10-24 00:55",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "a8966442feca377ccaf8e6bcacb43e8e0182d841c62557e996a4135842a07e03"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-24 00:45",
+      "naglowek": "2026-10-24 00:41",
+      "commit": "c175550d431c54e03957c23542afba66f9180e75",
+      "zapisano": "2026-10-23T22:41:50Z",
+      "pullRequest": 13,
+      "naglowekWZrodle": "2026-10-24 00:45",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "194cf88ffb15a7db26e1af559b364d2c72f0e9423f2d7c5e29e96f9219bafdd3"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-24 00:40",
+      "naglowek": "2026-10-24 00:35",
+      "commit": "1606e27fd985f696721380b994d6eab52e88cb2f",
+      "zapisano": "2026-10-23T22:35:23Z",
+      "pullRequest": 13,
+      "naglowekWZrodle": "2026-10-24 00:40",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "87d9a85cc88b4ed53f0698a2fb7e4aeb30d480ba6f967c7a7e08d9eba72da1d9"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-23 20:13",
+      "naglowek": "2026-10-23 20:18",
+      "commit": "444e58a3af529c879c3219da0aa7289556b3f646",
+      "zapisano": "2026-10-23T18:18:09Z",
+      "pullRequest": 12,
+      "naglowekWZrodle": "2026-10-23 20:13",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "584a43ce2aad79ff952c68346c13a9e40ce3973ca65fda5dd4f5c8a293a7bac0"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-23 18:57",
+      "naglowek": "2026-10-23 18:59",
+      "commit": "ca46efed53f7dc2c03b432cacd976b4386c2fdc4",
+      "zapisano": "2026-10-23T16:59:50Z",
+      "pullRequest": 12,
+      "naglowekWZrodle": "2026-10-23 18:57",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "bdc48c48c0113a4f3fba1c788a70fb5051c94e2841c722c7e5073e18a8f0b12d"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-23 13:30",
+      "naglowek": "2026-10-23 13:30",
+      "commit": "43344d61f788a0d91888230a0c5a84ddba63bb24",
+      "zapisano": "2026-10-23T11:30:43Z",
+      "pullRequest": 11,
+      "naglowekWZrodle": "2026-10-23 13:30",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "90512fb1fae3717ab62db2767aa41fe11b7362901fffa3efe000e453f0879b9c"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-22 18:53",
+      "naglowek": "2026-10-22 18:54",
+      "commit": "beed3f727a75b564eba1016373f32dc5be57e43f",
+      "zapisano": "2026-10-22T16:54:05Z",
+      "pullRequest": 11,
+      "naglowekWZrodle": "2026-10-22 18:53",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "5d6d05d88b4040c8e549489a962cd38015c5d31d75ce138f557fc01f505c60ef"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-22 18:38",
+      "naglowek": "2026-10-22 18:34",
+      "commit": "6086f09c0f8b765c992d09edc184d6e16b061641",
+      "zapisano": "2026-10-22T16:34:56Z",
+      "pullRequest": 11,
+      "naglowekWZrodle": "2026-10-22 18:38",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "77614866624ad02c7d60804e56efc9b1509ee9a2de51049a6dddf3194586d0e7"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-22 18:37",
+      "naglowek": "2026-10-22 18:34",
+      "commit": "296aaf8626537e35aa42fed6fa56bfe52d7f7edc",
+      "zapisano": "2026-10-22T16:34:29Z",
+      "pullRequest": 11,
+      "naglowekWZrodle": "2026-10-22 18:37",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "0d67808335d8340fd3ae7fec884a6b72af1395cabeec67aa4b7a1715e002f6a1"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-22 18:35",
+      "naglowek": "2026-10-22 18:33",
+      "commit": "f963a9db868decadee64709a3e9def0246a271ef",
+      "zapisano": "2026-10-22T16:33:47Z",
+      "pullRequest": 11,
+      "naglowekWZrodle": "2026-10-22 18:35",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "607e89443379e21788f7ddd1ef2404abc9e1d863f4cea6285d54212736f68dfa"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-22 18:34",
+      "naglowek": "2026-10-22 18:33",
+      "commit": "7c01c6872b7eb8a8bdcf57958fbbf6e9a478881e",
+      "zapisano": "2026-10-22T16:33:23Z",
+      "pullRequest": 11,
+      "naglowekWZrodle": "2026-10-22 18:34",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "45152fd12078ddc1bd750bff41b3bf88a2f0a955a5b72348fc6ade3c802fb3c9"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-22 18:32",
+      "naglowek": "2026-10-22 18:32",
+      "commit": "8f6533887c3b3faf9d9aeb17e9a89b8a1262b4f3",
+      "zapisano": "2026-10-22T16:32:51Z",
+      "pullRequest": 11,
+      "naglowekWZrodle": "2026-10-22 18:32",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "1200a1af5c452494c2421785566f8bfe0ee1ceecea1843e27a7f2d3cf75e842e"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-22 18:31",
+      "naglowek": "2026-10-22 18:32",
+      "commit": "fe107b1c43a0aa102032b3959ffb20a72955a7a1",
+      "zapisano": "2026-10-22T16:32:16Z",
+      "pullRequest": 11,
+      "naglowekWZrodle": "2026-10-22 18:31",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "ce7829f5490b43a347d6e8a99eeed0015a3c0f99c6e179f3789dd6e135e3df1f"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-22 18:14",
+      "naglowek": "2026-10-22 18:16",
+      "commit": "550b9f2686cbd771611f4bc3790b3de4eac6f176",
+      "zapisano": "2026-10-22T16:16:55Z",
+      "pullRequest": 10,
+      "naglowekWZrodle": "2026-10-22 18:14",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "44cb2898ebb8fda2abf9ada8909afd14690fed40eba29b451d67aa2c82711bc5"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-22 15:26",
+      "naglowek": "2026-10-22 15:27",
+      "commit": "04b9ed405257a7a8bf79045a6eecf8eee3c71b31",
+      "zapisano": "2026-10-22T13:27:48Z",
+      "pullRequest": 10,
+      "naglowekWZrodle": "2026-10-22 15:26",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "60732fbf7d325a0de547fb1175b2e718a6f243485e20e966b79435dd78d7ca02"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-22 15:20",
+      "naglowek": "2026-10-22 14:32",
+      "commit": "fe8c4a691d6d7da576c4455438017872d4d0f6fd",
+      "zapisano": "2026-10-22T12:32:20Z",
+      "pullRequest": 9,
+      "naglowekWZrodle": "2026-10-22 15:20",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "3d270a90564c2c5b184c64e6cb0ccc2315a0662a10977b658db25627ebd6bd6b"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-22 14:05",
+      "naglowek": "2026-10-22 13:51",
+      "commit": "60d892c69d28c0723ea3a9fe3e48e153a2d27ea1",
+      "zapisano": "2026-10-22T11:51:13Z",
+      "pullRequest": 9,
+      "naglowekWZrodle": "2026-10-22 14:05",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "fbe182aaed9dc28f78647041539c3bfc3e52c57726ec17ee42d77d07a723370f"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-22 12:20",
+      "naglowek": "2026-10-22 13:35",
+      "commit": "1baaca13d380ae5edaccbdbb1bf9892e1ccac082",
+      "zapisano": "2026-10-22T11:35:08Z",
+      "pullRequest": 9,
+      "naglowekWZrodle": "2026-10-22 12:20",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "ba6d23e474e188028e274130ece34277df42b27c47fc14d0bf62710c22d8b24f"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-22 07:40",
+      "naglowek": "2026-10-22 09:10",
+      "commit": "4d2bd354fa8bd37c8da6a983863188d2ea2dd967",
+      "zapisano": "2026-10-22T07:10:17Z",
+      "pullRequest": 9,
+      "naglowekWZrodle": "2026-10-22 07:40",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "85f22ec947848afaea8bd3731700a01d1da3abfe75834169ffd5966917e4434b"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-22 00:40",
+      "naglowek": "2026-10-22 08:49",
+      "commit": "b5a10901cd19ef88387a87e40cd8bbbf7118d7c0",
+      "zapisano": "2026-10-22T06:49:00Z",
+      "pullRequest": 9,
+      "naglowekWZrodle": "2026-10-22 00:40",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "744d5e3b115599442351975c845fbc55792effea66dfc51a969d3abe38b009d3"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-21 21:43",
+      "naglowek": "2026-10-21 21:44",
+      "commit": "2525920874b4979311d889cf7ca85b48e785ff9d",
+      "zapisano": "2026-10-21T19:44:09Z",
+      "pullRequest": 8,
+      "naglowekWZrodle": "2026-10-21 21:43",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "77d2b8fc4c732b941639852345afb1f74bce86faac549c9b950085d6f7b2267a"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-21 14:05",
+      "naglowek": "2026-10-21 19:26",
+      "commit": "92c52478eee14cb233b9aa0206a8dbc8f29663c4",
+      "zapisano": "2026-10-21T17:26:31Z",
+      "pullRequest": 7,
+      "naglowekWZrodle": "2026-10-21 14:05",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "ffa7c0f39c853d1c602737a3c5f19926b7bc694292947c12ea13f023546fe435"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-21 13:50",
+      "naglowek": "2026-10-21 19:11",
+      "commit": "1af8e3d6dbb3d75ec573924355c8500b4fbc28ab",
+      "zapisano": "2026-10-21T17:11:48Z",
+      "pullRequest": 7,
+      "naglowekWZrodle": "2026-10-21 13:50",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "cffb08db750872ec44dfc9d764483163cd2f93274ae471ff68935a8ea444c610"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-21 13:30",
+      "naglowek": "2026-10-21 13:25",
+      "commit": "f3f7fab1d882196d1170399e6067cbb70d0bb253",
+      "zapisano": "2026-10-21T11:25:50Z",
+      "pullRequest": 7,
+      "naglowekWZrodle": "2026-10-21 13:30",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "9320fafbbf4180d1ef7788773557bc364259f8a471689f2a0ec803ca27ab151f"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-21 01:12",
+      "naglowek": "2026-10-21 00:27",
+      "commit": "6ed48b5ca718a4aa1f4f6fd324133e3caea80461",
+      "zapisano": "2026-10-20T22:27:38Z",
+      "pullRequest": 7,
+      "naglowekWZrodle": "2026-10-21 01:12",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "f945b15dae85e05f23fe125f7c3bcda0c1bedde1fb4192990613d36828913494"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-21 00:58",
+      "naglowek": "2026-10-21 00:25",
+      "commit": "1b55878b2dc2156632a54cb0fb9e08fce614c4e3",
+      "zapisano": "2026-10-20T22:25:27Z",
+      "pullRequest": 7,
+      "naglowekWZrodle": "2026-10-21 00:58",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "c0bb26d3a742d9c349b6cb556fc3fdbe56428f8e1b9e6123b7e9deb00ac0867e"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-21 00:12",
+      "naglowek": "2026-10-21 00:12",
+      "commit": "95b1a928fa35160e11294c05048e2fb47c261f89",
+      "zapisano": "2026-10-20T22:12:10Z",
+      "pullRequest": 7,
+      "naglowekWZrodle": "2026-10-21 00:12",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "2ef7c1f8687a89bbe64bce4a6907bb940bdbb7d248065b026c0320af140fbfe0"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-20 23:50",
+      "naglowek": "2026-10-20 23:50",
+      "commit": "899c39a0aa2a9b37e2a671a4b4770aa17092d354",
+      "zapisano": "2026-10-20T21:50:40Z",
+      "pullRequest": 7,
+      "naglowekWZrodle": "2026-10-20 23:50",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "3b11bb1c63692b73b176e93e778f68c6d9e5e4f62347f709baefa9c41f405d54"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-20 23:44",
+      "naglowek": "2026-10-20 23:44",
+      "commit": "ea601d860f2a8ebcbfac9b6388d5c3b98678dab2",
+      "zapisano": "2026-10-20T21:44:52Z",
+      "pullRequest": 7,
+      "naglowekWZrodle": "2026-10-20 23:44",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "0be544d215561c0624a297cbcda13d189c6c4144f377057ecd06045b32ec3081"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-20 21:00",
+      "naglowek": "2026-10-20 23:00",
+      "commit": "bd9927a0e3860a8b7b5f0e89d365e8a855f42bd2",
+      "zapisano": "2026-10-20T21:00:56Z",
+      "pullRequest": 6,
+      "naglowekWZrodle": "2026-10-20 21:00",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "011204d3bce1406d03bb7df3ed73f12dfce201bef0c539fc14584dc3e09802c3"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-20 19:55",
+      "naglowek": "2026-10-20 21:55",
+      "commit": "34eb0ab83e050ea3d12f8e16c88f22394ee339b6",
+      "zapisano": "2026-10-20T19:55:49Z",
+      "pullRequest": 6,
+      "naglowekWZrodle": "2026-10-20 19:55",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "2428b5b294e5c3ee5a36fe4cccfd7ffde4e52c3ea02fd94a784c04bea5490097"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-20 19:48",
+      "naglowek": "2026-10-20 21:48",
+      "commit": "3522d7016e192e1e752cb201fab0afaa8511b2e1",
+      "zapisano": "2026-10-20T19:48:19Z",
+      "pullRequest": 6,
+      "naglowekWZrodle": "2026-10-20 19:48",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "637ef7c25f7b34a96d852c57500eb15418ff1c5d69f7d9a23136c31018c56ef9"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-20 18:29",
+      "naglowek": "2026-10-20 20:29",
+      "commit": "62b7222dede1ccd96a4ca0bd911fb9c21342194a",
+      "zapisano": "2026-10-20T18:29:46Z",
+      "pullRequest": 6,
+      "naglowekWZrodle": "2026-10-20 18:29",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "8bed584563c3aed2d22622a81c009518d5ac6dbbfe7801cf5a671e9d95cb1435"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-20 18:06",
+      "naglowek": "2026-10-20 20:07",
+      "commit": "8d021b724b522fd6cccb112e2c1d3e1bf77e4a85",
+      "zapisano": "2026-10-20T18:07:10Z",
+      "pullRequest": 6,
+      "naglowekWZrodle": "2026-10-20 18:06",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "0404d2c785535478be3266fb3b269de00d6900cbe2d220b82f10b3e0fbb02f13"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-20 17:08",
+      "naglowek": "2026-10-20 19:08",
+      "commit": "55472dcaf462542a2bd9796ec92fdfb2695a05a3",
+      "zapisano": "2026-10-20T17:08:51Z",
+      "pullRequest": 6,
+      "naglowekWZrodle": "2026-10-20 17:08",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "aaeb7783bf6c7cb0e2c09a8164f87afd62c3e0cab22133e973ca1ce8ba06e480"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-19 23:15",
+      "naglowek": "2026-10-19 23:15",
+      "commit": "514d95deabf0d97635ef96fa781836e9bb108953",
+      "zapisano": "2026-10-19T21:15:12Z",
+      "pullRequest": 6,
+      "naglowekWZrodle": "2026-10-19 23:15",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "536f5715c315359a3e8f6d6946d4d2519807ef52c5504640a9f2a53a579ba334"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-19 23:14",
+      "naglowek": "2026-10-19 23:14",
+      "commit": "7597191aa3651d01dafd576f7c5e8fa7ebf70656",
+      "zapisano": "2026-10-19T21:14:28Z",
+      "pullRequest": 6,
+      "naglowekWZrodle": "2026-10-19 23:14",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "659b52ae05b30f5a5dd1e02452d3d9f68732a27f2f2e79b250ddedc7541c3c2b"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-19 23:13",
+      "naglowek": "2026-10-19 23:14",
+      "commit": "7de90e3ca79edee16ae902ad8b615fcec8028b23",
+      "zapisano": "2026-10-19T21:14:05Z",
+      "pullRequest": 6,
+      "naglowekWZrodle": "2026-10-19 23:13",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "5a33cf49df0fd8e20d4729103f259149c10da7292b5f62c4096151a16ac20874"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-19 23:10",
+      "naglowek": "2026-10-19 23:11",
+      "commit": "777bb7576740af0293fb580c1505c04605c0b2f9",
+      "zapisano": "2026-10-19T21:11:59Z",
+      "pullRequest": 6,
+      "naglowekWZrodle": "2026-10-19 23:10",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "8a89539086c1d91c35478df58d87a2877b560839e5fb42d87b3cff8de53b50a3"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-19 22:57",
+      "naglowek": "2026-10-19 23:00",
+      "commit": "66855228b1fe4bd55d4010a74ef0667ada10925d",
+      "zapisano": "2026-10-19T21:00:29Z",
+      "pullRequest": 5,
+      "naglowekWZrodle": "2026-10-19 22:57",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "3ca1f2b9dbd45c54dd3af32970eb50c42aedcfcb5fab5be43a4555f8e87a43d4"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-19 19:10",
+      "naglowek": "2026-10-19 19:12",
+      "commit": "e7170c34bc3c5099f640a88ded997c3d905ecf24",
+      "zapisano": "2026-10-19T17:12:51Z",
+      "pullRequest": 5,
+      "naglowekWZrodle": "2026-10-19 19:10",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "f5289fcba1390df9f7783d1a1d1895cf1b33b16c29486da50d1d25a709336860"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-17 23:55",
+      "naglowek": "2026-10-18 00:03",
+      "commit": "14c999e404db92816e3cbc17295e464300752efd",
+      "zapisano": "2026-10-17T22:03:52Z",
+      "pullRequest": 4,
+      "naglowekWZrodle": "2026-10-17 23:55",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "21f47b89df58860547e08ba1abc160ba38c3c25ac96ba7d14cf4f564672ebaca"
+    },
+    {
+      "poprzedniNaglowek": "2026-10-17 23:28",
+      "naglowek": "2026-10-18 00:03",
+      "commit": "14c999e404db92816e3cbc17295e464300752efd",
+      "zapisano": "2026-10-17T22:03:52Z",
+      "pullRequest": 4,
+      "naglowekWZrodle": "2026-10-17 23:28",
+      "metoda": "first-heading-in-history",
+      "sha256Tresci": "6aef3d4d5b37b79bcaf490d99c209de50dcc14910039cfc0cb232a208fe55d7a"
+    }
+  ]
+}

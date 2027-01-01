@@ -17,6 +17,8 @@ Była żołnierka Sił [[nowa-federacja-ziemska|Nowej Federacji Ziemskiej]]. Ma 
 Była operatorka okrętowa Sił [[nowa-federacja-ziemska|Nowej Federacji Ziemskiej]] i jedna z garstki ocalałych z [[31-samodzielny-korpus|31. Samodzielnego Korpusu]], która po odejściu z wojska nie odstępuje [[novey-dickens|Noveya Dickensa]]. W [[srw-y-ep1-misja-4-drzwi-staja-otworem|misji „Drzwi stają otworem”]] trafia z nim na mostek [[a-advent|A. Adventu]] podczas bitwy z [[val-x|VAL-X]] pod Tokio; na rozkaz swojego byłego kapitana błyskawicznie opanowuje obsługę zautomatyzowanych systemów okrętu, raportuje nagły wzrost mocy o 20% i aktywację wcześniej nieużywanego uzbrojenia, a na koniec starcia potwierdza zniszczenie wszystkich wrogich jednostek.
 
 W sali odpraw reaguje z wyczuwalną rezerwą na próbę omówienia warunków umowy przez [[echika-y-franburnett|Echikę]], pytając, czy jako pracodawczyni zamierza ingerować w ich życie prywatne, a [[cross-tsukinowa|Crossowi]] zwraca uwagę, by nie nazywał jej „tą małą”. Mimo ostrego tonu broni dyscypliny i taktu, upominając Noveya zarówno za niezręczne uwagi przy Echice, jak i za lekkomyślne komentarze po rozpadzie [[nowa-federacja-ziemska|Nowej Federacji Ziemskiej]].
+
+W [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym zaufano”]] melduje, że przeciwnik obrał za cel A. Advent, następnie wykrywa wzrost mocy okrętu. Po walce potwierdza zniszczenie wszystkich wrogich jednostek w tym starciu, nie upadek całego Imperium Yoma.
 }}
 
 {{menu gra=srw-y

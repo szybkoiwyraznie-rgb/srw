@@ -28,6 +28,10 @@ Gdy [[mquve|M'Quve]] odpala [[h-bomb-missile|pocisk termojądrowy]], Bright wyko
 W [[srw-oe-ep2-w-poscigu-za-zanzibarem|pościgu przed spotkaniem z Connect]] nie ukrywa wątpliwości: [[connect-force|Connect]] to organizacja cywilna i nie wiadomo, jak zachowa się w starciu z [[zeon|Zeonem]]. Gdy [[tokwan|Tokwan]] łamie rozejm, rozkazuje przechwycić [[bigro|mobile armora]], a po walce przyjmuje od [[seishiro|Seishira]] przydział okrętu do [[connect-force|Connect Force]] i zachowuje dowodzenie [[13-samodzielny-oddzial|13. Samodzielnym Oddziałem]].
 
 W [[srw-oe-ep4-szpony-invaderow|scenie „Szpony Invaderów”]] Bright przyjmuje podział sił zaproponowany przez [[jeffrey-wilder|Jeffreya]]: sam formuje oddział desantowy i ląduje na Marsie, a po zniszczeniu bramy [[mucus-gate-s-in|Mucus Gate]] odsyła jednostki na okręt i zostawia zbieranie próbek [[connect-force|Connect]].
+
+W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] dowodzi [[white-base|White Base]] przeciw ukrytemu [[pancernik-kosmiczny-klasy-lesrion|pancernikowi Balarantu]]. Nakazuje nie dopuścić małych AT do kadłuba. Po zwycięstwie nie lekceważy niedobitków: przyjmuje propozycję Mirai, by poprosić rząd Frontier o pomoc, i czeka z okrętem na wsparcie.
+
+W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] prowadzi White Base w szpicy odsieczy dla [[republika-helic|Helic]]. Po alarmie na orbicie Zi zarządza gotowość wszystkich okrętów i cząstki Minovsky’ego do stężenia bojowego. Włącza okręt do walki, osłania swoich, a po zniknięciu sygnałów przeciwnika zbiera jednostki i nakazuje lądowanie.
 }}
 
 {{skrypt gra=srw-y

@@ -95,7 +95,7 @@ test('skład misji 4-4 trafia do sceny, epizodu i pól pilotów', () => {
     'l-gaim': ['daba-myroad', 'lilis-faw'],
     'novel-d-sserd': ['gaw-ha-leccee'],
     turner: ['mirawoo-kyao'],
-    'bat-shu': ['zolnierz-posaydala'],
+    'bat-shu': ['zolnierz-posaydala', 'gavlet-gablae'],
   };
   for (const [mech, pilots] of Object.entries(zalogi)) {
     const strona = bySlug.get(mech);
@@ -158,7 +158,7 @@ test('Misja 4-4: dostawa ilustracji (2026-11-27) przypisuje dziewięć plików j
       assert.ok(body.indexOf('## Ilustracje') < body.indexOf('## Parametry'), `${slug}: galeria przed parametrami`);
     }
   }
-  assert.deepEqual(manifest.encje['suzaku-kururugi'], ['characters/Zero.png'], 'Zero z SRW Y zostaje przy Suzaku');
+  assert.ok(manifest.encje['suzaku-kururugi'].includes('characters/Zero.png'), 'Zero z SRW Y zostaje przy Suzaku także po kolejnych dostawach');
   // Żołnierz Posaydala nie ma portretu w tej dostawie.
   assert.equal(manifest.encje['zolnierz-posaydala'], undefined);
 });

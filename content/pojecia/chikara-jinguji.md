@@ -13,6 +13,8 @@ utworzono: 2026-11-09
 {{skrypt gra=srw-y
 
 Podczas parady cesarza [[lelouch-vi-britannia|Leloucha]] [[hyoma-aoi|Hyoma]] mówi, że nie mają wyjścia — choćby dla Jingujiego, „który oddał życie w tej walce”. Chwilę wcześniej [[chizuru-nambara|Chizuru]] przypomina, że w [[imperium-yoma|Imperium Yoma]] wciąż pozostał cesarz [[barao|Barao]].
+
+W [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym zaufano”]] jego śmierć nadal ciąży na Akirze. Reiko przywołuje go jako przykład towarzysza, którego wsparcie pomagało chłopcu walczyć, a Tetsuya obiecuje w myślach, że nie zmarnuje tej ofiary. Nie jest żywym uczestnikiem obrony Mutropolis.
 }}
 
 {{zrodlo gra=wspolne

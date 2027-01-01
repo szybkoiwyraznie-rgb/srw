@@ -27,6 +27,8 @@ W [[srw-oe-ep1-sledztwo-pod-przykrywka|scenie „Śledztwo pod przykrywką”]] 
 Podczas [[srw-oe-ep2-czarny-labor|przeszukiwania poligonu]] wspiera [[noa-izumi|Noę]] z wozu dowodzenia jadącego około dwustu metrów za jej maszyną. Po pojawieniu się [[griffon|Griffona]] nakazuje jej współpracować z drugą jednostką, a po jego ucieczce chce całkowicie rozebrać wraki bezzałogowych Laborów, by nie ruszyły ponownie.
 
 W [[srw-oe-ep2-ryk-dziczy|ćwiczeniach w kosmosie]] przypomina Noi, że Labory mogą poruszać się wyłącznie po pokładzie. Po zajęciach chwali moc Dancougi, choć jeszcze przed treningiem nie dowierzał, że jako lokalni urzędnicy trafią w kosmos.
+
+W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] przypomina [[noa-izumi|Izumi]], że małe [[armored-trooper|AT]] pozostają sprzętem wojskowym. Po bitwie jest pod wrażeniem Sheryl, ale od razu dostrzega praktyczne zadanie: podczas trasy koncertowej z Connect będą ochroną piosenkarek.
 }}
 
 {{zrodlo gra=wspolne

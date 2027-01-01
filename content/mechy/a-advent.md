@@ -21,6 +21,17 @@ W [[srw-y-ep1-misja-2a-przebudzenie-niebianskiego-demona|misji „Przebudzenie n
 W [[srw-y-ep1-misja-3a-smok-z-polaczenia|„Smoku z połączenia”]] kopuła zatrzymuje kaiju, które przedostały się do wnętrza miasta. [[cross-tsukinowa|Cross]] każe [[echika-y-franburnett|Echice]] otworzyć jej część, żeby [[dynazenon|Dynazenon]] mógł wyrzucić potwory na zewnątrz, a do zniszczonej dzielnicy mieszkalnej rusza sekcja techniczna i ratownicy. Po walce Echika dziękuje obrońcom i prosi czwórkę pilotów Dynazenona o użyczenie siły okrętowi; [[gauma|Gauma]] zgadza się od razu, a [[chise-asukagawa|Chise]] dołącza jako rezerwowa. Wtedy też po raz pierwszy spotykają się przy jednym stole władca kaiju, drużyna [[getter-arc|Gettera]] i [[ninja|NINJA]].
 
 W [[srw-y-ep1-misja-4-drzwi-staja-otworem|misji „Drzwi stają otworem”]] A. Advent płynie ku Tokio na rozmowy po wezwaniu rządu Japonii do bezwarunkowego udostępnienia okrętu. Podczas ataku [[val-x|VAL-X]] dowodzenie bojowe przejmuje sprowadzony przez Crossa były komandor porucznik [[novey-dickens|Novey Dickens]], a stery systemów obejmuje [[mina-narive|Mina Narive]] — wtedy moc okrętu nagle rośnie o 20% i odblokowuje się wcześniej nieużywane uzbrojenie, a [[heero-yuy|Heero]] słyszy ostrzeżenie Zero Systemu wskazujące okręt jako centrum nadchodzących wydarzeń. Po ogłoszeniu rozpadu [[nowa-federacja-ziemska|Nowej Federacji Ziemskiej]] Echika wybiera drogę niezależnego mobilnego miasta-państwa i powołuje straż obywatelską [[yz-next|Yz-Next]].
+
+W [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym zaufano”]] okręt dociera do Mutropolis w celu sprzedaży energii, ale na rozkaz Echiki przystępuje do obrony bazy. W trakcie walki moc rośnie; Annina tylko przypuszcza, że przyczyną jest obecność Yoma. Po bitwie Wren melduje napełnienie magazynów odbiorcy do 62％, z docelowym 90％ przewidywanym na następny ranek. A. Advent otrzymuje amunicję i zaopatrzenie zamiast zapłaty za walkę.
+}}
+
+{{skrypt gra=srw-y
+
+## Rozmowy pokładowe
+
+W [[srw-y-ep2-rozmowy-pokladowe-o-rozwoju-a-adventu|rozmowach pokładowych]] rozwój okrętu jest zarazem rozwojem państwa i jego wspólnoty. Nira-Kana-I rejestruje dokonania i na ich podstawie tworzy wsparcie, którym zarządza Annina. Potencjał kraju osiąga [[ranga-oddzialu|rangę F]], a łączny dorobek przekracza 30 000 [[mxp|MXP]] i milion przychodów. Nie są to bieżące salda punktów ani pieniędzy: wydatki państwa są jeszcze większe niż przychody.
+
+Annina zarabia także na zgromadzonych danych. Zapowiada poszukiwanie informacji o [[relikty-pradawnych-supercywilizacji|reliktach]], a Echika deklaruje gotowość skierowania okrętu ku takim obiektom. Nie oznacza to jeszcze rozpoczętej wyprawy.
 }}
 
 {{menu gra=srw-y

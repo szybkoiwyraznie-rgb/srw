@@ -22,6 +22,8 @@ Podczas [[srw-oe-ep1-szalejacy-labor-powraca|obrony wielkiego placu budowy]] kla
 W [[srw-oe-ep2-grozba-pod-ziemia|scenie „Groźba pod ziemią”]] klasa podejmuje w [[akademia-hinobori|Akademii Hinobori]] [[saurersi|Saurersów]] (w dyskusji obok stałych uczestników biorą udział [[akira-imamura|Akira Imamura]], [[aiko-shimada|Aiko Shimada]] i [[daisuke-sato|Daisuke Sato]]), wysyła [[raijin-oh|Raijin-Oha]] pod ziemię przeciw [[mechabestia|mechabestiom]], [[invader-ground|Invaderom]] i [[nekton-assault|Nekton Assault]], a po bitwie poznaje tajemnicę [[mucus|Mucus]] oraz przybyłą z innego wszechświata [[gurren-team|drużynę Gurren]], obiecując dalszą pomoc [[connect-force|Connect]] na Ziemi.
 
 Po walce w [[srw-oe-ep2-klasa-obrony-leci-w-kosmos|„Klasie Obrony leci w kosmos”]] [[jin-hyuga|Jin]] zgłasza klasę do wyprawy [[connect-force|Connect Force]] w imieniu drużyn Eldrana, obok [[gurren-lagann|Gurren Laganna]]. [[saurersi|Saurersi]] zostają tymczasem na Ziemi, aby bronić jej przed [[mechabestia|mechabestiami]], a klasa ma przesyłać im dane z kosmosu. Drużyny [[ganbaruger|Ganbarugera]] i [[daiteioh|Daiteioha]] także wzmacniają obronę planety.
+
+Przed [[srw-oe-ep5-viral-zwierzoczlowiek|wylotem do układu Frontier]] [[yoko|Yoko]] oficjalnie zostaje wychowawczynią klasy w kosmosie, na wcześniejszą prośbę [[shinoda|Shinody]]. [[aiko-shimada|Love]] przyznaje, że uczniowie nadal sami wiele jej tłumaczą, a Yoko prosi o cierpliwość. [[kirara-haruno|Kirara]] zauważa szacunek chłopców do nowej opiekunki, natomiast [[miki-mano|Miki]] zastanawia się, jaka będzie, gdy się zezłości.
 }}
 
 {{zrodlo gra=wspolne

@@ -19,6 +19,8 @@ Główny pilot [[gurren-lagann|Gurren Laganna]] i kopacz należący do [[gurren-
 Po wyjściu na powierzchnię jest wstrząśnięty widokiem rozległego miasta wokół [[akademia-hinobori|Akademii Hinobori]]. W szkolnej klasie z niedowierzaniem patrzy na otaczające budynek miasto pod gołym niebem i dowiaduje się od [[seishiro|Seishira]], że najpewniej planeta z innego wszechświata — jego świat — połączyła się z Ziemią. Razem z Kaminą i Yoko przyjmuje propozycję dołączenia do [[connect-force|Connect]] i zwiedza okolicę szkoły na zaproszenie [[hiromi-tachibana|Hiromiego]].
 
 Po decyzji o wyprawie w [[srw-oe-ep2-klasa-obrony-leci-w-kosmos|scenie „Klasa Obrony leci w kosmos”]] towarzyszy załodze [[white-base|White Base]] w drodze na [[stacja-mars|Stację Mars]]: w [[srw-oe-ep3-kryjowka-piratow|scenie „Szturm na kryjówkę piratów”]] jako pierwszy dostrzega w dole asteroidy otwór portu prowadzący do ukrytej kryjówki piratów.
+
+W [[srw-oe-ep5-brama-warp|„Bramie warp”]] Simon nie podziela entuzjazmu [[kamina|Kaminy]] przed skokiem: obawia się, że gdziekolwiek trafią, znów czeka ich walka. [[himari-yaegaki|Himari]] pociesza go, przypominając dobre chwile i poznanych ludzi. Podczas ataku [[mucus|Mucus]] Simon rozpoznaje [[viral|Virala]], który lekceważy go i wolałby zmierzyć się z Kaminą. Zachęcony przez Kaminę i [[yoko|Yoko]] Simon podejmuje wyzwanie. Później zgadza się ruszyć w [[gurren-lagann|Gurren Lagannie]] za Viralem ku [[ark-ship|Ark Shipowi]], gdy [[bright-noa|Bright]] bierze na siebie dalszą obronę stacji.
 }}
 
 {{zrodlo gra=wspolne

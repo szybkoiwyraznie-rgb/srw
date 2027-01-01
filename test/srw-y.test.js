@@ -146,6 +146,8 @@ test('SRW Y: epizod wskazuje grę, skrypt i komplet dostarczonych relacji', () =
     // Lelouch mówi w SRW OE (jako Zero), więc jego strona jest postacią i w SRW Y
     // trafia do obsady, choć tu jest tylko wspominany (decyzja właściciela o Zero, 2026-11-27).
     'lelouch-vi-britannia',
+    // Akira w 2-1 staje się postacią; wcześniejsza wzmianka zachowuje ten sam slug.
+    'akira-hibiki',
   ]);
   assert.deepEqual(epizod.mechy, [
     ...MECHY, 'dynazenon', ...FORMY_PO_TRANSFORMACJI, 'shalbandes',

@@ -19,6 +19,8 @@ Młody mężczyzna od dawna bez pracy. Nie ma żadnych celów i wiedzie leniwe �
 W [[srw-y-ep1-misja-2a-przebudzenie-niebianskiego-demona|misji „Przebudzenie niebiańskiego demona”]] słucha na placu [[miasto-yagami|miasta Yagami]] trzech gwarancji [[echika-y-franburnett|Echiki]] i ku zaskoczeniu [[chise-asukagawa|Chise]] odpowiada, że może zostać na [[a-advent|A. Advencie]], jeśli pomogą mu znaleźć pracę.
 
 W [[srw-y-ep1-misja-3a-smok-z-polaczenia|„Smoku z połączenia”]] idzie z Chise zobaczyć unoszące się samochody, choć sam wolałby zostać. Kiedy [[dynazenon|Dynazenon]] wciąga go do środka, pozostaje w kontakcie z kuzynką.
+
+W [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym zaufano”]] porównuje nowy status A. Adventu do ruchomej kolonii i rozważa przyciągnięcie fabryk dzięki nadwyżkom energii. Podczas starcia reaguje na kolejny rodzaj wroga, demony, a w hangarze bardziej niż walka porusza go przybycie Akiry z dziewczyną.
 }}
 
 {{zrodlo gra=wspolne

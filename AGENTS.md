@@ -44,7 +44,7 @@ postaci/mechów podana w wiadomości). Wynik pracy:
    w treści. Bez nich wpis jest wyspą: nie pojawi się w „Powiązaniach" na stronie encji.
 4. **Analiza i komentarz** — gdzie wątek pochodzi z anime (seria + odcinek, jeśli wiadomo),
    co dodano, co zmieniono, czego zabrakło. Tabela `## Wątki fabularne` w treści epizodu.
-5. **Dziennik zmian** — nowy wpis na górze `content/co-nowego.md`, nagłówek `## RRRR-MM-DD GG:MM` (godzina publikacji, Europa/Warszawa).
+5. **Dziennik zmian** — nowy wpis na górze `content/co-nowego.md`, nagłówek `## RRRR-MM-DD GG:MM` (czas zapisu wpisu, `Europe/Warsaw`, ADR 0048). Datę odczytaj z zegara (`TZ=Europe/Warsaw date`), a nie z poprzedniego nagłówka; po commicie uzgodnij ją z pierwszym zapisem w Git. Nie jest to czas wdrożenia witryny.
 6. **Zielono** — `npm test` i `npm run build` muszą przejść. Build nie wypuści artefaktu
    z martwym wikilinkiem, brakującym odsyłaczem albo niepoprawnym oznaczeniem pochodzenia.
 

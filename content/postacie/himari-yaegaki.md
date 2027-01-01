@@ -39,7 +39,15 @@ W [[srw-oe-ep2-w-poscigu-za-zanzibarem|ostatniej misji epizodu]] to ona potwierd
 
 W [[srw-oe-ep4-szpony-invaderow|scenie „Szpony Invaderów”]] Himari melduje w sterowni [[stacja-mars|Stacji Connect w sektorze Marsa]] [[promienie-gettera|promienie Gettera]] na Marsie o wzorcu pasującym do [[invaderzy|Invaderów]] — pierwszy sygnał, że brama [[mucus|Mucus]] osadziła się na planecie.
 
-W [[srw-oe-ep5-brama-warp|scenie „Brama warp”]] słyszy zbliżający się głos [[vasage|Vasage]], zanim dowiaduje się od Seishira o jego istnieniu. Później określa kierunek i odległość nadciągających Mucus szybciej niż czujniki Connect oraz zauważa zmianę ich głosów po przybyciu [[viral|Virala]]. Próbuje nakłonić zwierzoczłowieka do oszczędzenia bramy. Gdy rój atakuje [[ark-ship|Ark Ship]], odbiera wezwanie Vasage i przekonuje Seishira, że trzeba pokonać Virala.
+W [[srw-oe-ep5-brama-warp|scenie „Brama warp”]] słyszy zbliżający się głos [[vasage-postac|Vasage]], zanim dowiaduje się od Seishira o jego istnieniu. Później określa kierunek i odległość nadciągających Mucus szybciej niż czujniki Connect oraz zauważa zmianę ich głosów po przybyciu [[viral|Virala]]. Próbuje nakłonić zwierzoczłowieka do oszczędzenia bramy. Gdy rój atakuje [[ark-ship|Ark Ship]], odbiera wezwanie Vasage i przekonuje Seishira, że trzeba pokonać Virala.
+
+W [[srw-oe-ep5-viral-zwierzoczlowiek|dalszym starciu z Viralem]] Himari odbiera ostrzeżenie [[vasage|Vasage]] i radzi nie wysuwać się naprzód przed jego wielkim wyładowaniem. Nie potrafi jednak dokładnie wyjaśnić, co słyszy. Po walce martwi się tym, że odbiera głosy jego i [[mucus|Mucus]]. [[seishiro|Seishiro]] wyznaje, że nikt w Connect dotąd z Vasage nie rozmawiał, i zachęca ją do próby po jego przebudzeniu. Himari odzyskuje pogodę ducha i prosi partnera o pomoc w raporcie. Kilka dni później znów cieszy się na warp, gdy [[ark-ship|Ark Ship]] rozpoczyna podejście do bramy.
+
+Po [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] wyjaśnia cel podróży [[ranka-lee|Ranki]] i [[sheryl-nome|Sheryl]] z [[connect-force|Connect Force]]: oprócz wspierania walczących śpiewem obie mają występować na koncertach dobrej woli wszędzie, dokąd dotrą.
+
+W [[srw-oe-ep6-flota-isto|„Flocie ISTO”]] cieszy się z jednego skoku z Frontier do [[strefa-zoidow|Strefy Zoidów]] i chciałaby zobaczyć dzikie Zoidy. Przyjmuje ostrzeżenie Seishira, że nie są na wycieczce. W walce z flotą ISTO odpowiada mu, że się postara.
+
+W [[srw-oe-ep6-operacja-przeciac-szlak-warp|„Operacji: przeciąć szlak warp”]] pyta, czy po rozbiciu bazy ISTO przeciwnik nie zbuduje następnej gdzie indziej. Odpowiedź Seishira kieruje ją ku pytaniu o stałe miejsca łatwiejszego łączenia wszechświatów; przyjmuje wyjaśnienie o dawnych danych i wraca do przygotowania do walki.
 }}
 
 {{zrodlo gra=srw-oe

@@ -12,6 +12,8 @@ utworzono: 2026-11-09
 {{skrypt gra=srw-y
 
 Cesarz [[imperium-yoma|Imperium Yoma]]. Podczas parady cesarza [[lelouch-vi-britannia|Leloucha]] [[chizuru-nambara|Chizuru]] przypomina, że [[campbellianie|Campbellian]] odparto, ale „w Imperium Yoma wciąż pozostał cesarz Barao”.
+
+W [[srw-y-ep2-misja-1-bohaterowie-ktorym-zaufano|misji „Bohaterowie, którym zaufano”]] Akira oczekuje jego osobistego ataku po pokonaniu braci Furii i Baragorna. Cesarz nie pojawia się na polu bitwy. Po zwycięstwie Reiko uznaje, że czeka na właściwy moment, i postanawia osobno zbadać powód zwłoki.
 }}
 
 {{zrodlo gra=wspolne

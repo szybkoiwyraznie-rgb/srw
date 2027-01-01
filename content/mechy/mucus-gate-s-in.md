@@ -21,6 +21,8 @@ W [[srw-oe-ep4-szpony-invaderow|„Szponach Invaderów”]] brama wyrasta na Mar
 
 ## Pozostałe jednostki Mucus Gate
 
+- [[mucus-gate-s|Mucus Gate S]] — mała brama uczestnicząca w natarciu Mucus na bramę warp.
+
 - [[mucus-gate-s-mc|Mucus Gate S MC]] — bliźniacza mała brama podprzestrzenna sprowadzająca [[mechabestia|mechabestie]] [[mechanization-empire|Imperium Mechanizacji]].
 }}
 

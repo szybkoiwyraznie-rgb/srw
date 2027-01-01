@@ -19,6 +19,8 @@ Operator na pokładzie [[white-base|White Base]]. Wykrywa zbliżający się obie
 Rozpylenie [[minovsky-particles|cząstek Minovsky’ego]] ogłasza jako stężenie bojowe, a w powietrzu rozpoznaje Zaku i [[dopp|Doppy]]. Po walce melduje opanowanie bazy wroga. W ostatniej misji Odessy wykrywa kolejne siły, a po przechwyceniu [[h-bomb-missile|pocisku termojądrowego]] potwierdza brak reakcji jądrowej.
 
 W [[srw-oe-ep4-szpony-invaderow|scenie „Szpony Invaderów”]] Marker po walce na Marsie melduje, że poza zniszczoną bramą [[mucus-gate-s-in|Mucus Gate]] nie ma już sygnałów [[invaderzy|Invaderów]].
+
+W [[srw-oe-ep6-rodzima-planeta-vajra|„Rodzimej planecie Vajra”]] rozpoznaje [[armored-trooper|Armored Troopery]] i wyjaśnia, że małe cele ukryte w strumieniach i wśród skał trudno wykryć. Po bitwie melduje o zniszczeniu albo poddaniu się wszystkich celów; Bright mimo tego zarządza sprawdzenie terenu.
 }}
 
 {{zrodlo gra=wspolne

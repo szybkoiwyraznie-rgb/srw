@@ -97,7 +97,8 @@ export function wczytajCoNowego({ root = '.' } = {}) {
     if (data && linia.trim() !== '') bufor.push(linia);
   }
   zamknij();
-  // najnowsze pierwsze: data, potem godzina publikacji (brak godziny = 00:00)
+  // Najnowsze pierwsze: data i godzina zapisu wpisu, Europe/Warsaw (ADR 0048).
+  // Brak godziny w archiwalnym wpisie nie dowodzi północy; 00:00 służy tylko sortowaniu.
   return wpisy.sort((a, b) => `${b.data} ${b.czas ?? '00:00'}`.localeCompare(`${a.data} ${a.czas ?? '00:00'}`));
 }
 

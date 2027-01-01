@@ -124,7 +124,9 @@ test('hasła misji 4-1 oddzielają materiał scen od pierwowzorów', () => {
   assert.match(balarant.body, /Galaktyki Astragius/);
   assert.match(balarant.body, /ukraść \[\[brama-warp\|bramę warp\]\]/);
   assert.match(balarant.body, /\[\[zwiazek-gilgamesh\|Związkiem Gilgamesh\]\]/);
-  assert.doesNotMatch(balarant.body, /Fyana|Chirico|Scopedog/, 'postacie z VOTOMS poza rozegranym materiałem');
+  // 5-4 ujawnia Chirico i Scopedogi; wcześniejszy rozdział nadal ich nie wyprzedza.
+  assert.doesNotMatch(balarant.body, /Fyana/, 'nadal poza rozegranym materiałem');
+  assert.doesNotMatch(bySlug.get('srw-oe-ep4-atak-na-okret-gradosu').body, /Fyana|Chirico|Scopedog/);
 
   const pentagona = bySlug.get('pentagona');
   assert.ok(pentagona.zrodla?.includes('https://en.wikipedia.org/wiki/Heavy_Metal_L-Gaim'),

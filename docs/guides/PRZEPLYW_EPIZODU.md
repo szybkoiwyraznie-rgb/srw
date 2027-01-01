@@ -165,8 +165,12 @@ Zdanie w opisie („W … serię reprezentują…”) pisze się ręcznie: każd
 
 ## 6. Dziennik zmian
 
-Wpis na górze `content/co-nowego.md` z nagłówkiem `## RRRR-MM-DD GG:MM` (godzina publikacji): co doszło do bazy w tej sesji
-(epizod, nowe encje, pogłębione wpisy). Krótko, rzeczowo, po polsku.
+Wpis na górze `content/co-nowego.md` z nagłówkiem `## RRRR-MM-DD GG:MM` (czas zapisu wpisu, `Europe/Warsaw`, ADR 0048): co doszło do bazy w tej sesji
+(epizod, nowe encje, pogłębione wpisy). Krótko, rzeczowo, po polsku. Datę odczytaj z zegara (`TZ=Europe/Warsaw date`),
+nie kopiuj jej ani nie zwiększaj minuty poprzedniego wpisu. Po pierwszym commicie
+uzgodnij nagłówek z czasem tego zapisu w Git. Nie nazywaj go czasem publikacji:
+wdrożenie następuje osobno po scaleniu. Przy odtwarzaniu historii sięgaj także
+do oryginalnych commitów PR sprzed squasha; nie wymyślaj czasu, którego nie znasz.
 
 ## 7. Kontrola i commit
 
@@ -185,3 +189,12 @@ parzystość skryptów i wpisów, brak duplikatów slugów. Zielony wynik = comm
 - Nie tworzyć encji „na przyszłość" — wpis bez materiału źródłowego zwykle okazuje się błędny.
 - Nie wyrównywać stylu starych wpisów do nowych. Różnorodność jest zaletą, dopóki trzymają się
   zasady pochodzenia i graf.
+
+### Techniczne identyfikatory a kronika (korekta właściciela, L40)
+
+Numery flag z katalogów nie są warunkami fabularnymi i nie trafiają do opisów,
+publikowanych tabel ani `w_gre`. Oryginał dostawy zachowuje je bez zmian.
+Przykład: od operacji OE 6-4 Quarter dysponuje Śpiewem; identyfikator 1129
+nie jest ograniczeniem tej zdolności. Nie pomijaj jej ani nie nazywaj
+„warunkową” na podstawie samego numeru. Znane, rzeczywiste warunki rozgrywki
+(np. koszt EN, próg morale) nadal należą do parametrów.

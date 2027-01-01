@@ -18,6 +18,8 @@ Pilot [[gundam-exia|Gundam Exia]], który pojawia się nad [[wyspy-kurylskie|Wys
 
 Obrońcy nie zdążą się dowiedzieć, kim jest: na pytania [[koji-kabuto|Kojiego]] i [[seishiro|Seishira]] Setsuna nie odpowiada ani słowem. [[alan-igor|Alan]] ocenia, że on i drugi pilot są zupełnie inną ligą niż wszystko, co dotąd widzieli na tym polu bitwy. W [[srw-oe-ep3-skradajacy-sie-cien|„Skradającym się cieniu”]] tłumaczy, że placówka prowadziła eksperymenty na ludziach, a po pojawieniu się [[invader-ground|Invaderów]] walczy z nimi u boku Connect Force i [[heero-yuy|Heero]].
 
+
+W [[srw-oe-ep5-viral-zwierzoczlowiek|obronie bramy warp]] Setsuna przybywa wcześniej niż uzgodniono i zaskakuje [[viral|Virala]] atakiem [[gundam-exia|Exii]]. Ogłasza, że zgodnie z paktem broni bazy [[connect-force|Connect]], oraz informuje o oddzielnym oddziale wysłanym w stronę planetoid. W rozmowie z Viralem wyjaśnia, że walczy, aby wykorzenić wojnę. Po odwrocie zwierzoczłowieka docenia sprawność jego wycofania. Mimo pomocy nie dołącza bezpośrednio do Connect Force: Exia obejmuje obronę ziemskiego oddziału Connect, zamiast lecieć z wyprawą do Frontier.
 }}
 
 {{zrodlo gra=wspolne

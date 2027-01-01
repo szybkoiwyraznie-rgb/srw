@@ -16,8 +16,16 @@ const KATALOG = 'dostawy/srw-oe';
 /** Pliki dostaw w kolejności chronologicznej (prolog przed numerowanymi). */
 export function plikiDostaw() {
   return fs.readdirSync(KATALOG)
-    .filter((p) => /^dostawa_.*\.txt$/.test(p))
-    .sort((a, b) => (a.includes('epizod_0') ? -1 : b.includes('epizod_0') ? 1 : a.localeCompare(b, 'pl', { numeric: true })));
+    .filter((p) => /^dostawa_.*\.txt$/.test(p) || /^OE_\d+_\d+\.(txt|md)$/.test(p))
+    // Prefiks i rozszerzenie nie wyznaczają chronologii: OE_5_3.md jest po
+    // dostawa_5_1.txt i OE_5_2.txt, a nie przed nimi alfabetycznie.
+    .sort((a, b) => {
+      const kolejnosc = (p) => p.includes('epizod_0') ? [0, 0]
+        : (p.match(/(?:dostawa|OE)_(\d+)_(\d+)/)?.slice(1).map(Number) ?? [0, 0]);
+      const [ae, am] = kolejnosc(a);
+      const [be, bm] = kolejnosc(b);
+      return ae - be || am - bm || a.localeCompare(b, 'pl', { numeric: true });
+    });
 }
 
 /** Wiersze tabeli markdown zaczynające się od numeru slotu, bez skrajnych rurek. */
@@ -61,7 +69,7 @@ export function ostatnieBlokiDuchow() {
     const tekst = fs.readFileSync(path.join(KATALOG, plik), 'utf8').replace(/\r/g, '');
     for (const m of tekst.matchAll(/^#{3,4} ([^\n]+)\n([\s\S]*?)(?=^#{3,4} |$(?![\s\S]))/gm)) {
       const wiersze = blokDuchow(m[2]);
-      if (wiersze) ostatnie.set(m[1].trim(), { plik, wiersze });
+      if (wiersze) ostatnie.set(m[1].trim(), { plik, wiersze, przeciwnik: /\*\*Przekierowanie po stronie gracza/.test(m[2]) });
     }
   }
   return ostatnie;
@@ -84,7 +92,7 @@ export function ostatnieBlokiUmiejetnosci() {
     const tekst = fs.readFileSync(path.join(KATALOG, plik), 'utf8').replace(/\r/g, '');
     for (const m of tekst.matchAll(/^#{3,4} ([^\n]+)\n([\s\S]*?)(?=^#{3,4} |$(?![\s\S]))/gm)) {
       const wiersze = blokUmiejetnosci(m[2]);
-      if (wiersze) ostatnie.set(m[1].trim(), { plik, wiersze });
+      if (wiersze) ostatnie.set(m[1].trim(), { plik, wiersze, przeciwnik: /\*\*Przekierowanie po stronie gracza/.test(m[2]) });
     }
   }
   return ostatnie;

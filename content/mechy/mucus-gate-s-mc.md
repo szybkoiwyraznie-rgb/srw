@@ -21,6 +21,8 @@ W [[srw-oe-ep4-przybysz-z-innego-czasu|misji „Przybysz z innego czasu”]] Muc
 
 ## Pozostałe jednostki Mucus Gate
 
+- [[mucus-gate-s|Mucus Gate S]] — mała brama uczestnicząca w natarciu Mucus na bramę warp.
+
 - [[mucus-gate-s-in|Mucus Gate S IN]] — bliźniacza mała brama podprzestrzenna wykorzystywana przez [[invaderzy|Invaderów]].
 }}
 

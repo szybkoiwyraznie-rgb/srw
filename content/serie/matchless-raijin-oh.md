@@ -16,6 +16,8 @@ utworzono: 2026-10-23
 {{menu gra=srw-oe
 
 W [[srw-oe|Super Robot Wars OE]] serię reprezentują [[raijin-oh|Raijin-Oh]] wraz z formą połączenia [[god-raijin-oh|God Raijin-Oh]] oraz klasa [[klasa-obrony-ziemi|Obrony Ziemi]] z [[akademia-hinobori|Akademii Hinobori]]: [[jin-hyuga|Jin Hyuga]], [[asuka-tsukishiro|Asuka Tsukishiro]] i [[koji-hoshiyama|Koji Hoshiyama]] za sterami maszyny, a także [[maria-shiratori|Maria Shiratori]], [[tsutomu-kojima|Tsutomu Kojima]], [[kirara-haruno|Kirara Haruno]], [[yoko-kuriki|Yoko Kuriki]], [[aiko-shimada|Aiko Shimada]], [[daisuke-sato|Daisuke Sato]] i [[akira-imamura|Akira Imamura]] po stronie dowodzenia, łączności, techniki i obserwacji. W [[srw-oe-ep2-klasa-obrony-leci-w-kosmos|scenie „Klasa Obrony leci w kosmos”]] głos zabierają także [[hidenori-kondo|Hidenori Kondo]], [[hiroshi-takamori|Hiroshi Takamori]], [[miki-mano|Miki Mano]], [[orie-ishizuka|Orie Ishizuka]] („Potato”) i [[yu-izumi|Yu Izumi]] z tej samej klasy, a na koniec sam [[eldran|Eldran]], którego słownik postaci gry także zalicza do tej serii.
+
+W [[srw-oe-ep6-operacja-przeciac-szlak-warp|„Operacji: przeciąć szlak warp”]] [[jin-hyuga|Jin]] narzeka na nudę i zapowiada, że da wrogom fory. Jego brawura współbrzmi z lekceważącą oceną Shinga, którą studzą Killy i Remy.
 }}
 
 {{zrodlo gra=wspolne
